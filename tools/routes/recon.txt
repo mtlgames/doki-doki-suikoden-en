@@ -1,0 +1,26 @@
+# Cold boot. Title and school mode.
+900 -
+6 start
+240 -
+6 start
+180 -
+5 circle
+180 -
+5 circle
+180 -
+# Family name, then given name. OSK uses circle to type and Start to finish.
+6 circle
+40 -
+6 start
+120 -
+6 circle
+90 -
+6 circle
+40 -
+6 start
+120 -
+# Confirmation defaults to No.
+6 left
+20 -
+6 circle
+1200 -

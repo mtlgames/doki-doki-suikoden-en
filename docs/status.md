@@ -1,8 +1,8 @@
 # Status
 
-- **Phase:** 1. Research and recon pending. Only the original Japanese PSP disc has been tested (2026-12-28).
-- **Done:** Phase 0 passed all ten doctor checks. The hook rejects a failing test, the guard blocks the canary and the ISO matches `rom.sha1`. Local tools include PPSSPPHeadless qa-4, PPSSPP v2.0.2 and xdelta3 v3.1.0.
-- **Boot proof:** The headless self-check compared idle and Start at frame 1146 in `work/qa/setup/`. Pressing Start at frame 900 reaches the title in `work/qa/smoke/Doki Doki Suikoden/final.png`. In the GUI, F2 wrote `ULJS00380_1.02_0.ppst` in the local memstick. The hidden GUI window did not confirm an in-game Start press. Use headless routes for gameplay tests.
-- **Next:** Research prior releases and document PSP disc layout, encoding, pointers, text ranges, free space and graphics text in `docs/re/`. Set a reproducible phase 1 check in `docs/status.json`. Scope and review settings are in `docs/decisions.md`.
-- **Open bugs:** None identified during setup. No English build yet.
+- **Phase:** 2. Debug tool pending (2026-12-28). Only the Japanese UMD has been tested.
+- **Done:** Setup passed all ten doctor checks. Phase 1 passed `python -X utf8 tools/recon.py check`. The [research index](re/README.md) covers 152 scripts, 224 branch targets, 17 BDPC tables, the ELF, install map and XapA compression. The survey lists 326 text and candidate images at 484 disc locations.
+- **Boot proof:** PPSSPPHeadless qa-4 reached the title, both name inputs, prologue, first episode card and first narration in 3,374 frames. See [route and screenshots](re/graphics.md), `work/qa/survey/` and `work/states/survey.ppst`. The original setup self-check and smoke shots remain in `work/qa/setup/` and `work/qa/smoke/`.
+- **Next:** Build the scene warp and in-box string viewer. Start with the observed script pointer at 0x09d9a864 and [first-dialogue RAM map](re/text.md#first-dialogue-in-memory-verified). Recheck with `python -X utf8 tools/survey_state.py`. Generate proof states from cold boot. Confirm font use, installation behavior and the 164 [other resource paths](re/additional.tsv) on reachable screens. Repeat the survey with markers. See [decisions](decisions.md) for scope.
+- **Open bugs:** No English build yet. Preserve the original dangling byte in system_load member 0 row 78 during extraction.
 - **Waiting on the user:** None.
