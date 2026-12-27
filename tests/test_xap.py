@@ -3,7 +3,7 @@ import struct
 
 import pytest
 
-from tools.xap import directory, pack, payload, unpack
+from tools.xap import directory, pack, payload, repack, unpack
 
 
 @pytest.mark.parametrize("data", [
@@ -34,7 +34,15 @@ def test_offsets_include_alignment_gaps():
     blob = (struct.pack("<4sHHII", b"XapA", 2, 4, 0, 48)
             + struct.pack("<4sIII", b"TAD0", 4, 4, 48)
             + struct.pack("<4sIII", b"MIG2", len(enc), len(data), 64)
-            + b"abcd" + bytes(12) + enc)
+            + b"abcd" + b"padding here" + enc)
     assert [payload(blob, entry) for entry in directory(blob)] == [b"abcd", data]
+    assert repack(blob + b"tail") == blob + b"tail"
     with pytest.raises(ValueError):
         list(directory(blob[:-1]))
+
+
+def test_repack_rejects_overlap():
+    blob = (struct.pack("<4sHHII", b"XapA", 2, 4, 0, 48)
+            + struct.pack("<4sIII", b"TAD0", 4, 4, 48) * 2 + b"abcd")
+    with pytest.raises(ValueError, match="overlapping"):
+        repack(blob)

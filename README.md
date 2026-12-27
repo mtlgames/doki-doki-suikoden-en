@@ -16,6 +16,13 @@ python -X utf8 tools/check_rom.py
 python -X utf8 tools/check.py
 ~~~
 
+## Rebuild the Japanese disc
+
+`python -X utf8 build.py` checks the dump, then writes `build/identity.iso`.
+This is an unchanged Japanese image. The test suite builds a separate temporary copy and
+compares every byte with the original. To run just that test, use
+`python -X utf8 -m pytest -q tests/test_identity.py`. Allow about 782 MB per copy.
+
 ## Boot test on Windows x64
 
 Install the [translate-retro-game skill](https://github.com/mtlgames/translate-retro-game).
@@ -27,7 +34,11 @@ The GUI build is optional for this test.
 python -X utf8 tools/skill.py fetch_emu.py ppsspp-headless --dest ./tools --version qa-4
 python -X utf8 tools/skill.py fetch_emu.py ppsspp --version v2.0.2
 python -X utf8 tools/smoke.py
+python -X utf8 tools/smoke.py build/identity.iso
 ```
+
+The rebuilt disc's smoke test saves the title screen in
+`work/qa/smoke/identity/final.png`.
 
 ## Support
 

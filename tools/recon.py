@@ -5,15 +5,11 @@ from hashlib import sha256
 from pathlib import Path
 import re
 import struct
-import sys
 import tempfile
 
 import check_rom
-from skill import SCRIPTS
-import xap
-
-sys.path.append(SCRIPTS)
 import iso9660
+import xap
 
 DOC = Path("docs/re")
 DATA = "/PSP_GAME/USRDIR/data/"

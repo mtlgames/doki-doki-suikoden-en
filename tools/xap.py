@@ -89,3 +89,20 @@ def payload(data, entry):
     if tag.endswith(b"2"):
         return unpack(raw, size)
     raise ValueError(f"unknown XapA method {tag!r}")
+
+
+def repack(data):
+    """Rebuild the XapA directory around the original stored streams."""
+    entries = list(directory(data))
+    end = 16 * (1 + len(entries))
+    out = bytearray(data[:16]) + bytearray(end - 16)
+    for i, (tag, stored, size, offset) in enumerate(entries):
+        if offset < end:
+            raise ValueError(f"overlapping or unordered XapA entry {i}")
+        out.extend(data[end:offset])
+        end = offset + stored
+        member = data[offset:end]
+        struct.pack_into("<4sIII", out, 16 + i * 16, tag, len(member), size, len(out))
+        out.extend(member)
+    out.extend(data[end:])
+    return bytes(out)
