@@ -7,7 +7,7 @@ Read the translate-retro-game skill before ROM, text or QA work. `python tools/s
 - Check: `python -X utf8 tools/check.py` (enable on commit with `git config core.hooksPath tools/hooks`).
 - Recon: `python -X utf8 tools/recon.py check` with pyeboot. See `docs/re/README.md` for the text map and graphics survey.
 - Smoke: `python -X utf8 tools/smoke.py` boots the original. Pass the built ISO path explicitly to test changes.
-- Warp: planned for phase 2 via PPSSPP. Never ask the user to play to a scene.
+- Warp: `python -X utf8 tools/debug/scene_states.py regen tools/debug/scenes.tsv --resume`. See [scene names, viewer and limits](docs/re/debug.md). Never ask the user to play to a scene.
 - Release: `python -X utf8 tools/release.py --version 1.0` (planned for phase 9, local verification only). Never publish or change visibility.
 - Clean: `python -X utf8 tools/skill.py clean.py` lists rebuildable files after publication.
 
