@@ -1,0 +1,4 @@
+# Skip the opening movie and wait for Press Start.
+900 -
+6 start
+240 -

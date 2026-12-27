@@ -6,9 +6,11 @@ decision replaces one, mark the old one "replaced by D<n>" instead of deleting i
 
 | # | Date | Question | Options offered | Decision and reason |
 |---|---|---|---|---|
-| D1 | <yyyy-mm-dd> | Honorifics and name order | keep (-san), drop; JP or Western order | <...> |
-| D2 | <yyyy-mm-dd> | Romanization source for names | official art, earlier patch, Hepburn | <...> |
-| D3 | <yyyy-mm-dd> | Credits | stay Japanese, translate | <...> |
-| D4 | <yyyy-mm-dd> | Abbreviations | engine work first (default), abbreviate | <...> |
-| D5 | <yyyy-mm-dd> | Graphics text left in Japanese | none (default), list | <...> |
-| D6 | <yyyy-mm-dd> | Specs and plans | need approval, pre-approved | <...> |
+| D1 | 2026-12-28 | Honorifics and name order | Keep or drop suffixes, family or given name first | The owner chose hyphenated honorifics and Western order, given name first. |
+| D2 | 2026-12-28 | Romanization | Official English, earlier fan patch, Hepburn | Follow the owner's priority in that order. Omit macrons for Hepburn. |
+| D3 | 2026-12-28 | Credits | Japanese or English | The owner wants English credits. |
+| D4 | 2026-12-28 | Abbreviations | Adjust layout or shorten terms | Use the skill default to preserve full names and terms. Flag unavoidable abbreviations. |
+| D5 | 2026-12-28 | Graphics | Translate all or retain selected art | Translate all graphics text. The owner's sole exception is the Japanese logo if no official English version exists. |
+| D6 | 2026-12-28 | Specs and plans | Review or pre-approve | Pre-approved for unattended work. Complete one phase per run and push to main. Stop at the verified local zip. |
+| D7 | 2026-12-28 | Starting saves | Existing saves or cold boots | None supplied. Build the scene tool from cold boot for reproducible QA. |
+| D8 | 2026-12-28 | Independent reviews | Default reviewer or harness selection | The harness selects `antigravity:gemini-helium-high` via `review_agent.py`. Follow its current selection on later runs. |
