@@ -92,10 +92,10 @@ def popup_width(data):
           0x1000fff1, 0x34050001)) # b 92fd0 / ori a1,zero,1
 
 
-def patch(files):
+def patch(files, output=ROM):
     """Use existing allocations where possible. Append growing files sector-aligned."""
-    ROM.parent.mkdir(exist_ok=True)
-    with TemporaryDirectory(dir=ROM.parent) as tmp:
+    output.parent.mkdir(exist_ok=True)
+    with TemporaryDirectory(dir=output.parent) as tmp:
         temp = Path(tmp)/"marker.iso"
         shutil.copyfile(ISO, temp)
         with temp.open("r+b") as disc:
@@ -115,7 +115,7 @@ def patch(files):
             disc.truncate(end)
             disc.seek(iso9660.PVD+80)
             disc.write(iso9660._both(end//2048))
-        temp.replace(ROM)
+        temp.replace(output)
 
 
 def marker(r, code, kind, limit):

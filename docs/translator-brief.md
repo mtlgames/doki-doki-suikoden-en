@@ -1,0 +1,11 @@
+# Translating Doki Doki Suikoden
+
+English name input intentionally asks for the given name FIRST, then family name, reversing both JP prompts and keyboard titles. The game prints the two buffers in that order on confirmation and in the speaker tag. The insertion adapter must map author @pl (given) to engine @p (first buffer), author @p (family) to engine @pl (second buffer). Keep script tokens in their original semantic roles.
+
+The following compact forms are flagged for fit checks in phase 7. The two 16-cell name windows cannot take a space before SDR in Chinatsu HinoSDR (the source also joins it). Rep Shirt and Rep Coat use Rep for committee representative so the season and color remain distinct in 16 cells, with the full committee description in the details. In the 8-cell filter, Top Gear and Low Gear denote accessories on the upper and lower body. The 14-cell skill name Principal Rule represents the principal's order prohibiting a skill.
+
+Read glossary.md, docs/style-reference.md and docs/synopsis.md. Read long files in parts with Get-Content -Encoding utf8 ... | Select-Object -Skip N -First 50. Work only on assigned batches. Do not merge or commit. The controller handles the build, reviews and status.
+
+Each work/tl/bNNN.tsv has five columns (id, speaker, window, size, Japanese). Write work/tl/bNNN.out.tsv with apply_patch only. Use two tab-separated columns, **1-based row number within this batch** and English, in order, no header. Full id in place of number also works. Read the whole scene. Adjoining choices and replies are alternatives. Keep exact placeholders @p (surname), @pl (given name), @c1, printf and so on. Use ordinary ASCII punctuation including commas. The fitter handles comma encoding and line breaks, so write paragraphs with no manual breaks, except credits where {lf} and blank rows must match. Use concise idiomatic English and all the important beats. Size is cells x rows, e.g. 48x3 allows 48/48/45. Each player name takes up to 8 cells. Keep explicit dialogue quotes. Prefer contractions.
+
+Run python -X utf8 tools/batches.py check bNNN bMMM ... until OK. Report batches, new terms and unresolved issues or short forms only. Never alter another batch, shared tools, script, glossary or docs.

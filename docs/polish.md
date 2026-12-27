@@ -1,0 +1,319 @@
+# English polish
+
+## Pilot
+
+- [ ] main_start:21 - Reduce repeated “already” in the opening.
+- [ ] main_start:23 - Vary “eyes open” and use “up late” for 夜遅くまで.
+- [ ] main_start:24 - Narrow “grew up” to living there as a child.
+- [ ] main_start:25 - Bring the boxes into view without an active search.
+- [ ] main_start:26 - Consider less specific wording than “Dad's job” and restore trailing hesitation.
+- [ ] main_start:45 - Check age of the academy against “within ten years”.
+- [ ] main_start:47 - Consider “notice” for the communication from school.
+- [ ] main_start:48 - Confirm the time alone carries the contrast after revisions.
+
+## Independent passes
+
+- [ ] rei_01:100, satuki_03:135, satuki_04:153 - Capitalize School Store consistently when naming the shop.
+- [ ] db:card_param_event:2:1c - `全員攻撃力アップ` (attack up for all units) - `Everyone's Attack Up` reads slightly awkwardly as an effect label. - `All-Unit Attack Up`
+- [ ] db:card_param_event:23:14 - `１ターンの間指定ユニットのスキルを禁止する` (prevents the chosen unit from using skills for one turn) - Switches verb from `Prevents` (used in 21:14 and 22:14) to `Stops`. - `Prevents the chosen unit from using skills for one turn.`
+- [ ] db:card_param_event:34:14 - `対象ユニットが攻撃対象にならない` (target cannot be targeted by attacks) - `singled out for an attack` is wordy and narrows the phrasing slightly. - `Prevents the target from being targeted by attacks.`
+- [ ] db:card_param_event:34:1c - `攻撃されない` (not attacked) - `Safe from Attacks` could suggest immunity to all damage rather than targeting protection (cf. 34:14). - `Can't Be Targeted`
+- [ ] db:card_param_event:37:14 - `もし当たりを食べると、あまりの暑さに耐えきれずに{lf}全部の服を自分で脱いでしまう。` (if you eat the hit, the heat is too much and you take off all your clothes yourself) - Drops `eat` and intensifies `脱ぐ` to `tear off`; `so hot` works well for the JP `暑さ`. - `Eat the lucky one and it's so hot you'll strip off every last stitch!`
+- [ ] db:card_param_event:53:14 - `味方メンバーの集中力を5ポイント増加` (increases an allied member's Focus by 5) - Uses `Restores` (matching `回復` in 54:14 and 55:14) instead of `Increases` (`増加`); worth aligning only if Focus can exceed a cap. - `Increases an allied member's Focus by 5.`
+- [ ] db:card_param_event:56:14 - `敵メンバーの集中力を5ポイント減少させる` (reduces an enemy member's Focus by 5; same wording issue in 57:14 and 58:14) - `Drains` can imply siphoning Focus to the user. - `Reduces an enemy member's Focus by 5.` (and 10 / 25 in 57:14 / 58:14)
+- [ ] db:card_param_event:65:14 - `50％の確率でいずれかの装備が破壊。破壊された場合はこのターンの攻撃力が1.5倍になる。メンバーのみ対象。` (50% chance to break random gear; if broken, Attack is 1.5x this turn; members only) - `item of gear` breaks consistency with `piece of gear` (44-46, 59-61), and `rises by 50%` is clearer than `rises 50%`. - `Members only. 50% chance to break a random piece of gear. If it breaks, Attack rises by 50% this turn.`
+- [ ] db:card_param_event:85:14 - `高値で売れるかも？` (might sell for a good price?; same in 86:14-90:14) - Changes the trailing `?` into `!`, slightly shifting the uncertain tone. - `??? Allied members only. Might fetch a good price?`
+- [ ] `db:card_param_equip:42:24` - `汗をよく吸い取る素材` (sweat-absorbing material) - "moisture-wicking" technically describes pulling sweat away rather than absorbing it - `* Softball uniform with a sweat-absorbing undershirt.`
+- [ ] `db:card_param_equip:55:24` - `図書委員のユニフォーム` (library committee uniform; also `56:24`-`58:24`, `96:24`-`98:24`, `166:24`, `175:24`) - committee names are lowercased mid-sentence while club names are capitalized (`Calligraphy Club`, `Cooking Club`, `Gardening Club`, `Naginata Club`, `Manga Club`, `Newspaper Club`) - capitalize committee names consistently (e.g., `Library Committee`, `Cleaning Committee`, `Discipline Committee`).
+- [ ] `db:card_param_equip:81:24` - `妖艶な魅力` (bewitching/alluring charm; also `82:24`, `83:24`) - "glamour" softens the seductive nuance of `妖艶` - `A red cheongsam. A long side slit adds a touch of allure.`
+- [ ] `db:card_param_equip:93:24` - `ウェアの下にはアンダースコートを着用している` (undershorts worn under the outfit) - adds "matching", which is not in the JP - `* Tennis uniform with shorts worn under the skirt.`
+- [ ] `db:card_param_equip:110:24` - `赤色のはちまき` (red hachimaki; also `111:24`) - reuses "headband", the same term used for `カチューシャ` in `106:24`-`109:24`, even though they are distinct accessories - `* A red cloth headband issued to the red team on sports day.` (or `hachimaki`).
+- [ ] `db:card_param_equip:124:24` - `絆創膏{lf}ちょっぴり少年気分が味わえる` (adhesive bandage; feel a little like a boy) - "sticking plaster" is British English, inconsistent with American spellings elsewhere (`gray`, `favorite`, `sweater vest`, `undershirt`) - `An adhesive bandage. Brings out the little boy in you.`
+- [ ] `db:card_param_equip:167:24` - `刃先は丸められている` (the blade edge is rounded off) - "tip is blunt" narrows the meaning to just the tip - `* A naginata. The blade is rounded off, but a whack still hurts.`
+- [ ] `db:card_param_equip:171:24` - `毎年この毛筆を使用した書道大会が開催されている` (calligraphy contest held every year using this brush) - omits "calligraphy" from `書道大会` - `* The Calligraphy Club's giant brush. Used in its own calligraphy contest every year.`
+- [ ] `db:card_param_equip:173:24` - `かなり大きなハリセン` (very large harisen) - "paper fan" can suggest a flat/round fan rather than a folded comedy slap fan - `A huge folded paper fan. Use it to smack your comedy partner on cue.`
+- [ ] `main_start:222` - そういうと遥先生はお願いしますね、と微笑んだ (asking him politely to call her Seki-sensei) - `"Promise?"` is slightly free and childish for a teacher's polite `お願いしますね`. - `"All right?" Haruka-sensei gave me a smile.`
+- [ ] `main_start:274` - でも先輩、男運悪いのよねぇ (aside that Senpai has bad luck with men) - `"that kind of luck"` lacks a `"luck"` antecedent in `main_start:272` (which mentions grades and enrollment), and turns a blunt aside into a wish. - `"...Still, Senpai has terrible luck with men..."`
+- [ ] `main_start:414` - さつき。あったばかりの男子といきなりハグなんて、関心できない (Rei scolding Satsuki for hugging a boy she just met) - `"I hardly think it's appropriate..."` is slightly wordy for Rei's clipped style. - `"...Satsuki. Hugging a boy you just met... I can't approve."`
+- [ ] `main_start:607` - ハイゼルさんの頭につけている髪飾りのことだけど (asking about the hair accessory/ornament on her head) - Substitutes `"antennae"` for JP `髪飾り` (hair accessory); smooths over Hizel's `main_start:623` `"What antennae?"` slip, but adds a word not in this source line (note if intentional). - `"Hey, Hizel-san, about that hair accessory you're wearing...?"`
+- [ ] `db:skilll_parameter:7:1c` - `家庭科の教科書` (home economics textbook) - narrows home economics to sewing; fits gear repair but loses the broader subject name - `Home Ec Textbook`
+- [ ] `db:skilll_parameter:10:1c` - `やせ我慢` (putting on a brave face out of pride) - uses shorthand `&` - `Grin and Bear It`
+- [ ] `db:skilll_parameter:13:1c` - `魔球一号　紅` (magic/demon pitch no. 1, crimson) - drops the `魔球` trope flavor - `Crimson Magic Pitch I`
+- [ ] `db:skilll_parameter:14:1c` - `魔球二号　蒼` (magic/demon pitch no. 2, azure) - drops the `魔球` trope flavor - `Azure Magic Pitch II`
+- [ ] `db:skilll_parameter:13:14` - `最上段の装備に対してのみダメージを与える` (damages only the top layer of gear) - omits `のみ` (only) - `Hits the 2 spaces ahead at 60% power. Damages only the top layer of gear.`
+- [ ] `db:skilll_parameter:13:3c` - `最上段の装備に対してのみダメージを与える` (damages only the top layer of gear) - omits `のみ` (only) - `Hits the 2 spaces ahead at 60% power. Damages only the top layer of gear.`
+- [ ] `db:skilll_parameter:15:14` - `最上段の装備に対してのみダメージを与える` (damages only the top layer of gear) - omits `のみ` (only) - `Hits only the top layer of gear on the enemy front row at 60% power.`
+- [ ] `db:skilll_parameter:15:3c` - `最上段の装備に対してのみダメージを与える` (damages only the top layer of gear) - omits `のみ` (only) - `Hits only the top layer of gear on the enemy front row at 60% power.`
+- [ ] `db:skilll_parameter:17:14` - `最上段の装備に対してのみダメージを与える` (damages only the top layer of gear) - omits `のみ` (only) - `Hits only the top layer of gear on the enemy front row at 50% power.`
+- [ ] `db:skilll_parameter:17:3c` - `最上段の装備に対してのみダメージを与える` (damages only the top layer of gear) - omits `のみ` (only) - `Hits only the top layer of gear on the enemy front row at 50% power.`
+- [ ] `db:skilll_parameter:19:14` - `最上段の装備に対してのみダメージを与える` (damages only the top layer of gear) - omits `のみ` (only) - `Hits only the top layer of gear on all enemies at 40% power.`
+- [ ] `db:skilll_parameter:19:3c` - `最上段の装備に対してのみダメージを与える` (damages only the top layer of gear) - omits `のみ` (only) - `Hits only the top layer of gear on all enemies at 40% power.`
+- [ ] `db:skilll_parameter:21:1c` - `熱血教師の指導` (hot-blooded teacher's coaching) - drops the teacher reference and hot-blooded flavor - `Passionate Coaching`
+- [ ] `db:skilll_parameter:26:1c` - `歯には歯を` (a tooth for a tooth) - reads awkwardly as a standalone fragment when viewed separately from `25:1c` (`An Eye...`) - `A Tooth for a Tooth` (with `25:1c` as `An Eye for an Eye`)
+- [ ] `db:skilll_parameter:42:1c` - `早弁常習犯` (habitual early-lunch eater) - drops `常習犯` (serial/habitual offender), breaking the set parallel with `51:1c` (`Serial Flunker`) - `Serial Early Lunch`
+- [ ] `db:skilll_parameter:43:1c` - `居眠り常習犯` (habitual class napper) - drops `常習犯`, breaking the set parallel with `51:1c` - `Serial Napper`
+- [ ] `db:skilll_parameter:46:18` - `１ターンランダムで相手スキルを使用不可` (disable 1 random enemy skill for 1 turn) - uses `Blocks` instead of `Disables` (used in `46:14`, `46:3c`, `58:18`) and omits the trailing period - `Disables 1 random enemy skill for 1 turn.`
+- [ ] `db:skilll_parameter:47:1c` - `恩師の言葉` (mentor's/revered teacher's words) - loses the `恩師` nuance - `Mentor's Words`
+- [ ] `db:skilll_parameter:48:18` - `１ターン全スキルを使用不可。行動不能` (disable all skills for 1 turn; skip next) - uses `Blocks` instead of `Disables` and omits `for` - `Disables all skills for 1 turn. Skip next.`
+- [ ] `db:skilll_parameter:54:1c` - `愛の告白` (love confession) - uses a spoken phrase rather than a noun phrase parallel with `53:1c` (`One Umbrella`) - `Love Confession`
+- [ ] `db:skilll_parameter:58:18` - `相手スキルの１つを選択して使用不可` (choose and disable 1 enemy skill) - omits the trailing period, inconsistent with `44:18`–`57:18` - `Disables an enemy skill of your choice.`
+- [ ] `db:cmn_param:0:8` - 無効なキャラ - JP says キャラ (character), not student - `Invalid Character` (17 chars) or keep if intentionally themed/capped
+- [ ] `db:cmn_param:85:8` - 夏制服上着 - adds `Red` though JP omits the color (unlike `92` 冬制服上着：赤) - confirm against sprite art
+- [ ] `db:cmn_param:91:8`, `98:8`, `151:8` - 中学夏制服上着 / 中学冬制服上着 / 中学制服スカート - inconsistent shortening (`Junior High` vs `Junior`) and drops season/uniform qualifiers - harmonize if field width allows
+- [ ] `db:cmn_param:110:8` - 冬服ラフ：グレー - drops 冬 (Winter) - confirm whether winter context is needed
+- [ ] `db:cmn_param:119:8` - 胴着 - adds `Naginata`, which is not in the JP (`胴着` is a generic martial arts gi) - confirm against sprite/user, else `Martial Arts Gi` / `Gi Top`
+- [ ] `db:cmn_param:122:8`–`123:8` - スクール水着：紺/白 - drops スクール (school) - acceptable for 16 chars unless widened
+- [ ] `db:cmn_param:147:8` - 文化部ズボン - narrows 文化部 (cultural clubs) to `Arts Club` - `Culture Club Pants` if widened
+- [ ] `db:cmn_param:228:8` - ハイソックス：縞 - drops the knee-high distinction (`Knee`) used in `225`–`227` - `Striped Knee Socks` if widened
+- [ ] `db:cmn_param:246:8`–`247:8` - バット / ラケット - adds `Softball` / `Tennis` not present in JP - confirm against sprites
+- [ ] `db:cmn_param:249:8` - リボン：新体操 - loses rhythmic-gymnastics specificity - `Rhythmic Ribbon` (15 chars)
+- [ ] `db:cmn_param:258:8` - 本 - narrows generic 本 (book/books) to `Textbooks` - `Books`
+- [ ] `db:cmn_param:267:8` - 携帯ミシン - slightly loose phrasing for sewing machine - keep or `Mini Sewing Mach.` (no, prefer widening if changed)
+- [ ] `db:cmn_param:280:8` - 野伏せの計 - flattens the field-ambush stratagem nuance - keep `Ambush` or `Ambush Stratagem` (16 chars)
+- [ ] `db:cmn_param:281:8` - 超人気マンガ誌 - adds `Weekly`, though idiomatic - fine to keep
+- [ ] `db:cmn_param:283:8`, `317:8` - 濃縮ミョウガエキス / 濃縮ニンニクエキス - drops 濃縮 (concentrated) - note if space allows
+- [ ] `db:cmn_param:286:8`–`287:8` - デッキ回復(装備) / デッキ回復(イベント) - omits `Deck` compared to `285` (`Restore Deck`) - fine for 16 chars if tooltip clarifies
+- [ ] `db:cmn_param:297:8` - ロシアンタコ焼き - loses the Russian-roulette gag and is inconsistent with `325` (`ロシアンギョーザ` -> `Gyoza Roulette`) - `Russian Takoyaki` (16 chars)
+- [ ] `db:cmn_param:301:8` - 熱意革命ソング - drops ソング (song), unlike `303` (`Fight Song`) - `Passionate Song` or widen if needed
+- [ ] `db:cmn_param:307:8` - 高級な針と糸 - drops `& Thread` compared to `304` (`Needle & Thread`) - widen if possible
+- [ ] `db:cmn_param:311:8`–`312:8` - おいしいヤカンの水 / 伝説のヤカンの水 - `Brew` shifts 水 (water) toward tea/beer vs `310` (`Kettle Water`) - keep for humor or `Fine/Epic Kettle Water` if widened
+- [ ] `db:cmn_param:314:8`–`315:8` - ローヤル蜂蜜レモン / ゴッド蜂蜜レモン - flattens the comedic `Royal` / `God` tier escalation to `Plus` / `Max` - widen for `Royal/God Honey Lemon` if possible
+- [ ] `db:cmn_param:316:8` - ニンニク臭エキス - drops エキス (extract), breaking the parallel with `317` (`Garlic Extract`) - `Garlic Scent Ext.` (avoid abbreviation; widen instead)
+- [ ] `db:cmn_param:319:8`–`321:8` - 弱酸性ペイント玉 / 酸性ペイント中玉 / 強酸性ペイント大玉 - drops `Paint` on `319`/`321` and 中 (medium) on `320` - keep if concise or harmonize if widened
+- [ ] `db:cmn_param:329:8` - 携帯連射ボタン - drops 携帯 (portable) - fine for 16 chars
+- [ ] `elf:16b95c` - `着替えさせる生徒を選択してください` (pick a student to dress) - slightly awkward "student to change clothes" - `Choose a student to dress.`
+- [ ] `elf:1727c8` - `小計コスト` (subtotal cost) - drops "Cost" - `Subtotal Cost`
+- [ ] `elf:1728b4` - `スキル選択` (select skills) - inconsistent verb compared to `Select Members` (`elf:1738bc`) and `Select` (`elf:1728c0`) - `Select Skills`
+- [ ] `elf:176044` - `文化部校舎` (cultural club building) - drops "cultural" - `Cultural Club Wing`
+- [ ] `elf:176284` - `…%dKB以上の空き容量がある記録メディアが必要です…` (save space prompt) - clipped telegraphic tone compared to `elf:176670`, drops "storage media" - `Saving requires at least %d KB free on the storage media. Saves load at startup. Restart to load from other media. Continue?`
+- [ ] `elf:176384` - `セーブデータのロードができませんでした。…` (load failed prompt) - clipped telegraphic tone matching `elf:176284` - `Could not load save data. Saves load at startup. Restart to load from other media. Start without loading?`
+- [ ] `elf:17688c` - `年目☆` (nth year label in save slot) - abbreviated `yr` reads like a duration (`1 yr ☆`) rather than an ordinal school year - verify layout with `elf:176884` (`%2d%s`); use ` Year ☆ ` or ordinal wording if space permits
+- [ ] `elf:1768d8` - `円` (currency unit) - missing leading space renders `100yen` via `elf:1768ac` (`%s%10d%s`) - ` yen`
+- [ ] `elf:1769a8` - `パック名` (default pack name prefix) - fullwidth `Ｐａｃｋ` differs from halfwidth `Pack` elsewhere; confirm intentional alignment with fullwidth `１`/`２` (`elf:1769b4`–`1769b8`) - `Pack` (if halfwidth fits cleanly)
+- [ ] `elf:1906e8` - `茶道部員` (tea ceremony club member) - drops "Ceremony" - `Tea Ceremony Club Member`
+- [ ] `date_har_01:42` - `のんびりとハイゼルに突っ込みをいれている。` - `"telling Hizel off"` sounds harsher than a leisurely correction/comeback. - `She took her sweet time correcting Hizel.`
+- [ ] `date_har_01:54` - `「～遥先生じゃなく～関先生～…」` - Adds `"dear"`, which is not in the JP and nudges her weary correction toward doting. - `"That's Seki-sensei... Not Haruka-sensei..."`
+- [ ] `date_har_01:91` - `「クリスマスイブってさ、{lf}二人でデートするものなの？」` - Slightly stiff phrasing (`"are two people supposed to"`). - `"Hey, are you supposed to go on a date on Christmas Eve?"`
+- [ ] `date_har_01:212` - `絶対遥先生の私物の機械類も、` - Softens `私物の機械類` (personal machines/gadgets) to `"personal stuff"`. - `(All of them...? I bet she's keeping her own gadgets at school too.)`
+- [ ] `date_har_01:221` - `４等分で十字切りっと。` - `"Two cuts down the middle"` is slightly ambiguous for a cross cut (`十字切り`). - `Eh, close enough. I'll just cut it in quarters.`
+- [ ] `date_har_01:238` - `「１個余っちゃったわね～」` (plus `01:74, 148, 283, 306`; `02:24, 123`) - Haruka's vowel stretching is heavier than the style guide's `"sparingly"` cue (~25+ stretched words across three scenes), led by repeated invented `"Ohhh"`/`"Oooh"` openers absent in JP (`01:238, 283, 306`; `02:123`). - Cut the unprompted `"Ohhh"`/`"Oooh"` fillers and dial back elongation on routine lines so key beats stand out.
+- [ ] `date_har_01:356` - `すぐさま遥先生の舌が僕の唇をなめる。` - Softens `なめる` (`lick`) to `"brushed"` right before `"Lick, lick, lick..."`. - `Right away, Haruka-sensei's tongue licked my lips.`
+- [ ] `date_har_01:436` - `いい手ごたえだ…！` - Flattens the tactile massage pun in `手ごたえ`. - `(Hit the right spot...!)`
+- [ ] `date_har_01:480:2` - `…胸元が気になる…` - Literal calque `"I wonder about her neckline"` reads like a fashion critique instead of eyeing her chest. - `...Can't take my eyes off her neckline...`
+- [ ] `date_har_03:155` - `「わかりました」` - `"I'll do it"` is slightly over-specific before he knows what the spell entails. - `"All right."`
+- [ ] `date_sat_00:184` - `白い目で見られてる` (skeptical/cold look) - "dirty look" reads slightly harsher/angrier than the skeptical look prompted by his bragging - `I had a feeling she was giving me a skeptical look.`
+- [ ] `date_sat_00:216` - `息を止めさせて、足を伸ばす…` (action narration) - shifts to bare imperative/infinitive ("Have her hold...") amid past-tense narration (`date_sat_00:212`–`214`, `222`) - `I had her hold her breath and stretch her leg...`
+- [ ] `date_sat_00:251` - `ふくらみをそっとなでて、確認する…` (suggestively vague massage gag) - adding "of her calf" slightly flattens the deliberate double-entendre phrasing leading into `257`–`265` - `I gently ran my hand over the curve to check it...`
+- [ ] `date_sat_00:383` - `今日は本当によく歩かされた。` (causative-passive: she made me walk a lot) - drops the playful blame on Satsuki for the gate-hopping detour - `She'd sure made me do a lot of walking today. I was going to be sore tomorrow.`
+- [ ] `date_sat_02:98` - `とりあえず急いでこの場を去らないと面倒だ。` (escape before trouble) - tense mismatch between `I'd better` and past `got` - `First things first. I'd better get out of here before I get into trouble.`
+- [ ] `date_sat_02:159` - `とりあえず急いでこの場を去らないと面倒だ。` (duplicate branch of `date_sat_02:98`) - same `I'd better` / `got` tense mismatch - `First things first. I'd better get out of here before I get into trouble.`
+- [ ] `date_sat_03:232` - `「ごめん、もうどこにも行かないよ」` (reassuring promise not to leave again) - "not going anywhere anymore" reads slightly clunky - `"I'm sorry. I'm not going anywhere again."`
+- [ ] `haruka_01:142` - 「……２学期になりましたので。…席替えしたい……です」 - Adding "Please." softens Rei's clipped phrasing slightly beyond the JP. - `"...It's the second term now. We'd like to... change seats."`
+- [ ] `haruka_01:176` - 「よろしく、@p君！」 - Pads the short greeting with "Hi there, neighbor!" not present in the JP. - `"Good to sit by you, @p-kun!"` (or `"Looking forward to it, @p-kun!"`)
+- [ ] `haruka_01:317` - グラウンドから実験室に電気が灯っているのが確認できる。 - Adds "adjoining" when the JP only says `実験室` (though it matches the lab mentioned in `haruka_01:302`). - `"From the field, I could see the lights on in the lab."`
+- [ ] `haruka_03:383` - 教壇で突っ伏している。 - `教壇` is the podium/lectern rather than her desk (minor; "her desk" still reads smoothly, and `haruka_03:392` repeats it). - `"slumping over the podium."`
+- [ ] `haruka_03:390` - これがリビドーという奴なんだろうか。 - Indefinite article in "what they call a libido?" reads slightly awkwardly. - `"(What's this feeling rising up inside me? Is this what they call libido?)"`
+- [ ] `haruka_04:55` - 学園長の後輩ということで - Assumes "at school" where `後輩` could also mean a workplace/earlier junior. - `"Haruka-sensei was her junior, so everyone started quizzing her..."`
+- [ ] `haruka_04:212` - 「@pl、欲情しちゃダメだろ？」 - "Keep it in your pants" is noticeably cruder/more explicit than `欲情しちゃダメだろ？`, though it plays well as Satsuki teasing him. - `"Come on, @pl. Don't get worked up like that, okay?"`
+- [ ] `haruka_bat_after:125` - 「…うふ～ん…」 - Flattens the teasing/giggling groan and duplicates the `"...Mmm..."` used for `「……ン」` at `haruka_bat_after:55`. - `"...Ooh-hoo..."` (or `"...Mmm-hmm..."`)
+- [ ] `haruka_bat_after:147` - もしかしなくてもこの状況…ぼ…俺の大勝利なんじゃないだろうか？ - Drops the abrupt `ぼ…俺` persona shift (unlike `haruka_bat_after:273`, which renders `俺…僕` as `"Yours truly... I mean, I"`). - `"(Wait a minute. Doesn't that mean I... Hell, yours truly just hit the jackpot!)"`
+- [ ] `date_hiz_00:192` - `遊び尽くすぞぉ！` (play to the fullest!) - `"Let's give it all we've got!"` loses the "play until we drop / try every last thing" nuance and the drawn-out `ぞぉ！` - `"Let's play it for all it's worth!"` or `"We're trying everything todayyy!"`
+- [ ] `date_hiz_00:214` - `男子が先にイッテヨシ！` (mock-official "cleared to go") - `"Boys first! Off you go!"` slightly flattens the katakana mock-command joke - `"Boys first! You're cleared for launch!"`
+- [ ] `date_hiz_00:368-370` - `滑り落ちる` / `滑り落ちていった` (slide down) - Repeats `"hurtled down the slide"` two lines apart - Vary `:370`, e.g. `"We tore down the slide without slowing a bit..."`
+- [ ] `date_hiz_00:474` - `いいんじゃないですか？` (it's fine, isn't it? / no need to apologize) - `"Oh, why bother?"` reads ambiguously in context as a reply to the principal's and Haruka-sensei's apologies - `"Oh, why bother apologizing?"` or `"Oh, don't sweat it."`
+- [ ] `date_hiz_00:484` - `狼藉ですから…記事にしてもいいかと思いますけどぉ？` (outrage/scandal worth an article) - `"And all that... there's a story in this, don't you?"` slightly softens `狼藉` and the playful drawn-out mock-threat `けどぉ？` - `"And all that scandal after you kicked me, too. Think it's worth a front-page story?"`
+- [ ] `date_hiz_01:106` - `それはどうかな……？` (I wonder about that...) - Trailing question mark on `"I don't know about that...?"` reads awkwardly in English - `"I don't know about that..."` or `"I wonder about that..."`
+- [ ] `date_hiz_01:139` - `これが僕の考え方だね` (that's how I think about it) - `"That's my take, anyway."` feels slightly flippant at the end of a sincere speech - `"That's how I see it, anyway."`
+- [ ] `date_hiz_01:154` - `女性記者の内面をあれこれ想像しちゃう` (fantasizing about a female reporter's inner self) - `"fantasize about what goes on inside a girl reporter"` sounds awkwardly literal/anatomical before the joke lands - `"fantasize about what goes on inside a girl reporter's head"`
+- [ ] `date_hiz_01:159` - `乙女チックなハイゼル` (girly/maidenly Hizel) - `"that softer side of Hizel"` slightly flattens the teasing tone of `乙女チック` - `"that girly side of Hizel"`
+- [ ] `ending:20` - `小田 嗣弘` (credits name; also `ending:24`) - `嗣弘` is commonly read `Tsuguhiro` as well as `Tsugihiro`; verify the credited staff member's preferred reading. - Keep `Tsugihiro Oda` if confirmed, otherwise `Tsuguhiro Oda`.
+- [ ] `ending:20` - `プログラムディレクション` / `アートディレクション` / `プランニングディレクション` (credits roles; also `ending:21`, `ending:24`) - Rendered as `Director` rather than `Direction` (matching `ending:13`'s `アートディレクター`), merging two distinct JP role labels. - `Programming Direction` / `Art Direction` / `Planning Direction`
+- [ ] `ending:30` - `諸岡 主有` (centered last credits line) - Leading centering spaces present in JP (and preserved on `ending:14`-`16`, `ending:29`, `ending:31`) are dropped in EN, leaving `Tomoari Morooka` flush left. - Pad with leading spaces to match the credits layout.
+- [ ] `main_start:212` - `親御さん` ("your parent(s)") - Narrowed to `your father` even though Haruka doesn't specify which parent in JP (narration only mentions Dad living with the protagonist). - `Didn't you read the instructions in the 'Guide for Transfer Students' we gave your dad yesterday?` (keep if intentional) or `...your parent yesterday?`
+- [ ] `main_start:222` - `お願いしますね` ("please do / I'm counting on you") - `"All right?"` repeats the check right after `"okay?"` in `main_start:221` and flattens Haruka's polite nudge. - `"I'm counting on you, okay?" Haruka-sensei gave me a smile.`
+- [ ] `main_start:540` - `農家のお爺ちゃん` ("the old farmer") - Adds `who grew that rice` without JP specifying rice (natural for a bento, but assumes the contents). - `"...The old farmer who grew that food would appreciate it if you'd chew it..."`
+- [ ] `main_start:607` - `ハイゼルさんの頭につけている髪飾り` ("the hair accessory Hizel-san is wearing") - Third-person direct address reads slightly calqued in English. - `"Hey, about that hair accessory you're wearing, Hizel-san...?"`
+- [ ] `main_start:773` - `記者さんなんだッ` ("He's a reporter!") - Adding `?` turns Hizel's eager exclamation into slight disbelief. - `"He's a reporter!"`
+- [ ] `main_start:824` - `火事場の馬鹿力って奴？` ("crisis super-strength, huh?") - Slightly stiff and wordy for casual dialogue. - `"Guess it was an adrenaline rush?"`
+- [ ] `date_hiz_02:240` - 「社交的になれ～社交的になれ～」 (internal self-talk inside dialogue) - Uses nested double quotes inside a double-quoted line instead of single quotes. - `"I wanted to be a reporter, so I kept telling myself, 'Be outgoing! Be outgoing!' I really worked at it.`
+- [ ] `date_hiz_02:273` - 「面倒なの嫌い……」 (I hate anything that's a hassle) - "going to any trouble" reads slightly stiff for Hizel's blunt self-criticism. - `"I hate dealing with any hassle..."`
+- [ ] `date_hiz_02:320` - 「こういうの含めてハイゼルと話をしているのは楽しい」 (talking to Hizel, all of this included) - "Even about stuff like this" narrows the meaning to the topic of conversation rather than accepting her flaws as a whole. - `"I like talking to you, Hizel—even with all of that."`
+- [ ] `date_hiz_02:370` - 「お詫びといってはなんだけど…」 (it's not much of an apology, but...) - "This isn't exactly an apology, but..." shifts the humble offering into a denial that it is an apology. - `"You've seen me at my worst so many times, @pl-kun. I know it's not much of an apology, but..."`
+- [ ] `date_hiz_03:304` - 「こんな私だけど@pl君の恋人にしてもらえますか？」 (even with someone like me, can I be your girlfriend?) - "Even after everything I've done" narrows her insecurity to the memory erasure, dropping the broader "someone like me (an alien/flawed)" nuance. - `"Even someone like me, @pl-kun... Can I be your girlfriend?"`
+- [ ] `db:cmn_param:232:8` - ニーソックス：縞 - singular `Sock` and uninflected `Stripe` break plural consistency with `228:8`–`231:8` (`... Socks`) to fit 16 chars - widen for `Striped Tall Socks` (18 chars) or `Striped Overknee`
+- [ ] `satuki_01:35` - 校門では、学園長が気勢をあげている。 - "shouting words of encouragement" clashes slightly with her stern threat in `:37` ("気勢をあげる" is raising fierce energy/spirit) - `"The principal was at the school gate, booming with energy."`
+- [ ] `satuki_bat_after:96` - 「いっ…」 - soft "Mm...!" dulls the sharp pinch wince - `"...Ow!"` or `"...Ngh!"`
+- [ ] `satuki_bat_after:108:3` - だいきょ…おっぱい！ - "Her pector..." is slightly clunky as a mid-word slip from 大胸筋 (pecs) - `"Her pecs... Her boobs!"`
+- [ ] `satuki_bat_after:120` - こ、これは新感覚ですな…！ - mock-connoisseur ですな register is slightly flattened (similarly `:121` ですよ…！) - `"N-now this is quite the novel sensation...!"`
+- [ ] `satuki_bat_after:133` - ね、寝言か…？ - uses parentheses for inner thought inconsistently with surrounding unmarked inner asides (`:75`, `:87`, `:98`, `:134`, `:149`) - `"W-was she talking in her sleep...?"`
+- [ ] `satuki_bat_after:142` - どーれ、どれくらい育ったのか調べてやろう。 - awkward mix of present "Let's see" and past perfect "she'd grown" - `"Let's see just how much she's grown."` (or `"I'd see just how much she'd grown."`)
+- [ ] `satuki_bat_after:187` - 足の指先までなめまわすように確認する。 - "drank in" is purely visual and drops the pretext of checking/inspecting (確認する) - `"I slowly lifted her leg and thoroughly inspected every inch of it, right down to the tips of her toes."`
+- [ ] `elf:173404` - confirm player name (`@c1%s　%s`) - comma removed as requested, though runtime arg order is not shown in the inputs - confirm code displays given name first (`First Last`)
+- [ ] `elf:176464` - autosave notice - toggle phrasing fixed, though compressed line omits "supports" and uses "shut down" - consider "power off" if space permits
+- [ ] hizel_bat_after:22 - ロクな事しないなぁ (he never does anything decent) - "He's always up to something" softens the negative complaint - `"He's never up to any good... @p-kun, get that lizard out of her clothes for her."`
+- [ ] hizel_bat_after:129 - もう手段を選んでいられない！ (can't afford to be picky about methods anymore) - "No more Mr. Nice Guy!" implies hostility toward the girl instead of desperate recklessness - `No more holding back! I made a serious attempt to pinch the lizard between my fingers.`
+- [ ] hizel_01:120 - `テニス部の後ろの` (behind the Tennis Club) - renders `テニス部` as plural `tennis courts`, diverging from `テニスコート` = `tennis court` in the glossary and `hizel_01:107` - `"...See that big lake... behind the Tennis Club?"` or `"...behind the tennis court?"`
+- [ ] hizel_02:60 - `と江口さんの突っ込みが入る` (Eguchi-san interjects with a sharp retort) - softens `突っ込み` (deadpan retort/quip) into simple agreement - `Eguchi-san chimed in deadpan.`
+- [ ] hizel_03:91 - `三年Ｄ組のナイト先輩` (Knight-senpai from Class 3-D) - accurately mirrors a JP source mismatch against `Class 3-B` at `hizel_03:133`, `hizel_04:59`, and `hizel_05:92` - keep or note for a source-consistency check (`Class 3-B`)
+- [ ] hizel_04:72 - `悪逆非道というレベルじゃない` (not truly heinous/wicked) - shifts severity/wickedness to intelligence with `criminal mastermind` - `"Hmm. He does some awful stuff, but he's hardly pure evil."`
+- [ ] hizel_05_op:23 - `時間（ターン）がかかってしまう` (takes time / turns) - adds `several`, which overstates if some outfits cost fewer turns - `Changing clothes takes time, though. It costs you turns.`
+- [ ] date_kim_02:27 - 堅苦しい作法については黙っておいてあげよう (won't call you out on strict etiquette) - slightly shifts "keep quiet about" to "spare you the finer points of" - I won't say a word about strict etiquette."
+- [ ] date_kim_02:303 - 「んふっ…」 (soft tickled breath/giggle) - "Mmph..." reads strained rather than softly amused - "Mmf..."
+- [ ] `elf:1769a8` - Pack name (`パック名`) - Uses full-width ASCII and drops "Name", inconsistent with half-width `Rename Pack` (`elf:172840`) and `Enter Pack Name` (`elf:1a31ac`) - `Pack Name` (or half-width `Pack` if used as a default name)
+- [ ] `elf:1768d8` - Currency suffix (`円`) - Placed after `%10d` in `elf:1768ac` with no leading space, rendering amounts like `1000yen` (unlike spaced `elf:17688c` ` yr ☆ `) - ` yen`
+- [ ] `elf:1750d8` - Blank name error (`空白文字のみの名前は使用できません`) - Says "Your name", awkward if reused on the pack-name keyboard (`elf:1a31ac`); adjacent `elf:175100` uses "This name" - `@c1A name can't consist only of spaces.`
+- [ ] `elf:16bd04` - Attack on leader (`リーダーへの攻撃`) - Capitalizes `Leader`, inconsistent with lowercase `leader` in `elf:16ba9c` and `elf:16be64` - `Attack on the leader`
+- [ ] db:card_param_equip:48:24 (and 49,50,81-83) - チャイナ服 - Descriptions use "cheongsam" while item names (db:cmn_param:132-134,165-167) use "Qipao". - Use "qipao" consistently across the matching descriptions.
+- [ ] db:card_param_equip:106:24 (and 107-109) - カチューシャ - Descriptions use "headband", colliding with はちまき (110-111), while names (db:cmn_param:190-193) use "Hairband". - `A red hairband. A cute accent for your hair.` (and matching colors)
+- [ ] db:card_param_equip:124:24 - 絆創膏 - Description uses UK "sticking plaster" while the name (db:cmn_param:208) is "Bandage" and the file uses US spelling. - `A bandage. Brings out the little boy in you.`
+- [ ] db:card_param_equip:152:24 (and 153) - スパッツ - Descriptions say "bike shorts" while item names (db:cmn_param:236-237) say "Leggings". - Align both item names and descriptions to the same garment term.
+- [ ] db:cmn_param:228:8 (and 232:8) - ハイソックス：縞 / ニーソックス：縞 - Entry 228 drops "Knee" from sibling entries 225-227, and 232 uses singular "Sock" vs plural "Socks" in 229-231. - `Striped Knee` (or `Stripe Knee Sock`) and pluralize if cell width allows.
+- [ ] db:card_param_event:6:14 (and 7,16,17,44-49,89:1c) - 耐久力 / 装備 - Uses lowercase "durability" and "gear" while db:skilll_parameter:7,57 capitalize "Durability" per the glossary. - Capitalize `Durability` (and `Gear` where used as a battle term) consistently.
+- [ ] db:card_param_event:83:14 (and 83:1c,84:14,84:1c) - 経験値 - Spells out "experience" while db:skilll_parameter:37-38 uses "EXP" in the same battle context. - Use `EXP` consistently on battle cards/effects (keeping spelled-out "experience" for prose).
+- [ ] db:skilll_parameter:20:18 - 全体攻撃。２装備。攻撃力３割。行動不能 - Mirrors the JP short-form omission of the 2-turn penalty shown in 20:14 and 20:3c. - `All, 2 layers, 30% power, skip 2`
+- [ ] date_har_01:287 - ダンディ/ダ・ン・ナ dog-name pun - "handsome little hunk" to "hunky little Hubby" weakens the sound-alike wordplay behind the dog's name - "He's so huggable, isn't he? My huggy little Hubby!"
+- [ ] haruka_bat_after:273 - 俺…僕は pronoun switch back - "Yours truly... I mean, I" introduces a tic never used during Knight-senpai's takeover in lines 147–235 (which shifted via "I... Hell, I've") - seed "yours truly" earlier around line 147 or match the existing register shift in line 273.
+- [ ] date_hiz_00:391, 426, 459, 466 - Haruka's lines with ～ (`い～や～`, `ごめんなさいねぇ～`, `大丈夫ですかぁ～`, `ごめんなさいねぇ～`) - Stretches vowels on every single line instead of sparingly per style guide - Keep "Noooo!" at 391 and trim the repeated vowel stretching on 426, 459, or 466 (e.g., "We're so sorry.", "So sorryyy.").
+- [ ] date_hiz_02:240 - Hizel quotes her inner pep talk (`社交的になれ～`) - Uses nested double quotes `"Be outgoing! Be outgoing!"` inside double-quoted speech - Change inner quotes to `'Be outgoing! Be outgoing!'`.
+- [ ] date_hiz_03:304 - Hizel asks to be his girlfriend (`こんな私だけど`) - "Even after everything I've done" narrows her insecurity to guilt over erasing his memories rather than who she is - "Even with someone like me, @pl-kun... Can I be your girlfriend?"
+- [ ] date_hiz_04:6, date_hiz_05:6 - Stub strings (`date_hiz_05`, `date_hiz_06`) - Untranslated off-by-one internal filenames from the JP source - Confirm these stubs are unreachable in-game before release.
+- [ ] kimika_01:103 - と、言っても何かあてがある訳ではない。 - Tense slip (`isn't`) inside past-tense narration (`had`) - `Which wasn't to say I had any leads.`
+- [ ] kimika_01:646 - 「ふふ、ごちそうさま」 - Slightly literal phrasing for the teasing "thanks for the show" idiom (Kimika did not eat) - `"Hehe... Thanks for the treat."`
+- [ ] kimika_02:175 - 先生たちの～記事 - `your teacher and your friends` overstates familiarity for 先生たち (Haruka and the other top-ranked girls) - `"That's riiight. You're writing about your teacher and the others, after all. Be a good boy and let us censor it."`
+- [ ] kimika_02:336 - す、済みませんでしたーっ！ - Adds `my lady` and starts the samurai register one line before JP shifts at `:340` - `"F-forgive me!"`
+- [ ] kimika_04:138 - 「完璧な頼りがいのある優等生！という切り口ではなく、そういった八雲先輩の新しい魅力を紹介させて…」 - drops the explicit "instead of that angle" contrast and paraphrases 魅力 as "side" - `Instead of the usual angle of Yakumo-senpai as the perfect honor student everyone can count on, I want to show off this appealing new side of you...`
+- [ ] date_nan_02:160 - charm that lets her do that - "made it come naturally" shifts the nuance from getting away with being overly touchy - "She had the kind of charm that let her get away with it..."
+- [ ] date_nan_03:115 - don't flirt in the classroom - repeats "Get a room, you two!" from date_nan_02:445 and drops the classroom setting - "Not in the classroom, you two!"
+- [ ] `nana_01:253` - あの子たち (ambiguous "them/those guys") - "those little ones" prematurely narrows the reference and feels odd once Anton and Kotetsu are terrifying enough to seem bear-like in `nana_03:349` - "As long as Nana can be with them, she's happy, meow!"
+- [ ] `nana_01:260` - あの子たち…？ (echoes `nana_01:253`) - "Little ones...?" carries the same narrowing - "Them...?"
+- [ ] `nana_01:296` - 「猫みたいに気まぐれ」 quoted inside dialogue - uses nested double quotes instead of single quotes - `'as fickle as a cat,'`
+- [ ] `nana_01:304` - フーッ！ quoted twice inside dialogue - uses nested double quotes instead of single quotes - `'Hiss!'`
+- [ ] `nana_03:39` - エースとしての自覚が足りない (lacks awareness/duty as the ace) - "Do you even realize you're the ace..." shifts nuance slightly toward forgetting - "Don't you take your role as the ace of the Newspaper Club seriously!?"
+- [ ] date_hiz_02:240 - Hizel quotes her self-pep-talk - double quotes nested inside outer speech quotes (`"Be outgoing! Be outgoing!"`) - `"I wanted to be a reporter, so I kept telling myself, 'Be outgoing! Be outgoing!' I really worked at it.`
+- [ ] `rei_01:100` - `売店で` (from the School Store) - glossary capitalizes `School Store` - `Hizel came running up the stairs with a sandwich and milk from the School Store.`
+- [ ] `rei_03:216` - `もう授業の時間過ぎています` (we're already past the start of class) - "should've started by now" adds modal uncertainty - `"We're already past the start of class." Eguchi-san went back to her desk, and the room finally returned to normal.`
+- [ ] `rei_04:146` - `見た目かなりアレな虫` (pretty nasty-looking bugs) - "very... odd things" softens the disgust slightly - `Thin red worms, earthworms, fat white grubs, things like centipedes... A whole lot of pretty nasty-looking things wriggling.`
+- [ ] `rei_bat_befor:194` - `服を脱がしてパッチを剥がしましょ` (let's take off her clothes and peel off the patch) - awkward repeated "off" - `I think there's a patch somewhere on her body that's causing this. Let's get her clothes off and peel it away.`
+- [ ] date_you_01:112 - continuation of split line after "but..." - capitalized "Pick" reads as a new sentence mid-clause - `pick out something you like. I'll buy it for you as a souvenir of today."`
+- [ ] date_you_01:118 - Yoko examining accessories - British phrasing "weighing up" mixes with US usage elsewhere (jewelry, center, neighborhood, savor) - `Yoko started carefully looking over her options.`
+- [ ] date_you_01:158 - narration of Yoko repeating "we match" - unattributed `"We match! We match!"` before `I couldn't help smiling` momentarily reads as the narrator speaking - `I couldn't help smiling at how excited Yoko was, repeating, "We match! We match!"`
+- [ ] hizel_03:91 - Knight-senpai is Class 3-D (`三年Ｄ組`) - contradicts Class 3-B (`三年Ｂ組`) in hizel_03:133, hizel_04:59, hizel_05:92, hizel_bat_befor:76 and hizel_bat_befor:328; source inconsistency faithfully translated - keep verbatim or confirm whether to unify to `Class 3-B`.
+- [ ] hizel_04:92 - Knight had been keeping quiet (`大人しくなっていたんだけどなぁ`) - `"he's been keeping pretty quiet"` slightly rubs against the principal's report of his relapse in hizel_03:158 - `"Still, ever since the principal took him in hand, he'd been keeping pretty quiet."`
+- [ ] hizel_05:47 - Knight's legs go numb fidgeting (`足がしびれて`) - follows running-laps orders in hizel_05:27; JP source quirk faithfully mirrored - no change needed.
+- [ ] hizel_bat_after:99-101 - Reply to choice 80:2 ("Go all out and grab it") - duplicates JP/EN lines from hizel_bat_after:60-62; source script copy-paste bug, not a translation error - keep as-is unless source bugs are patched.
+- [ ] hizel_bat_after:107-109 - Reply to choice 80:3 ("Blow on the lizard") - duplicates JP/EN lines from hizel_bat_after:68-70; source script copy-paste bug, not a translation error - keep as-is unless source bugs are patched.
+- [ ] main_02:6 - main_02 (and main_03:6, main_04:6, main_05:6) - raw untranslated scene ID strings left as narration lines - verify these are non-display stubs or hide them from players.
+- [ ] main_start:212 - "we gave your parent" (親御さんに渡した) - narrows gender-neutral JP to "your father"; fits Dad at main_start:26 and main_start:32 but assumes no mother exists - "we gave your parent yesterday"
+- [ ] `elf:1768d8` - Currency unit (`円`) - Placed directly after `%10d` in `elf:1768ac` with no space, rendering e.g. `1000yen` while ` yr ☆ `, `h `, and `m ` include spaces - ` yen`
+- [ ] `elf:1769a8` - Pack name label (`パック名`) - Rendered as fullwidth `Ｐａｃｋ` instead of ASCII/full label; verify if the input buffer requires fullwidth text and whether `Name` was intentionally dropped - `Pack Name`
+- [ ] ending:21 - アートディレクション - reuses "Art Director" from ending:13 (アートディレクター), blurring the `-ディレクション` wording seen across ending:20, ending:21, and ending:24 - Art Direction (with Programming Direction and Planning Direction in ending:20 and ending:24)
+- [ ] `satuki_03:135` - `購買` sandwich - uses lowercase `school store` instead of glossary `School Store` - `Hizel was busy stuffing her face with a sandwich from the School Store. As lively as ever.`
+- [ ] `satuki_04:153` - `購買` sandwich - uses lowercase `school store` instead of glossary `School Store` - `Hizel had gone to the School Store for a sandwich. Now she came running back.`
+- [ ] `date_sat_00:216` - hold breath and stretch leg - shifts out of Player's past-tense first-person narration into an imperative prompt - `I had her hold her breath and stretched her leg...`
+- [ ] `rei_01:79` - `竹刀を持った学園長` (Principal holding a bamboo sword) - omits "bamboo", making "sword-wielding" sound like a real sword - `bamboo-sword-wielding Principal`
+- [ ] `rei_02:49` - `先生に頼まれた本が意外と多い` (more books than expected that Sensei asked me to handle) - "had more books for me" reads like books given to her rather than a task - `Sensei asked me to carry more books than I expected`
+- [ ] `ending:21` - `アートディレクション` - Uses role noun "Art Director" instead of "Art Direction" (cf. `ending:13` `アートディレクター`) - `Art Direction`
+- [ ] `ending:24` - `プランニングディレクション` - Uses role noun "Planning Director" instead of "Planning Direction" - `Planning Direction`
+- [ ] `main_start:212` - `親御さん` (parent/parents) - Narrows gender-neutral JP to "your father" (fits the Dad context in `main_start:26,32`, though Haruka's JP wording does not specify) - `your parent` (optional)
+- [ ] `main_start:607` - `髪飾り` (hair ornament) - Translated as "antennae", smoothing a JP continuity slip before `main_start:623` asks `"What antennae?"` - Keep as-is (flagging intentional departure from literal JP)
+- [ ] `date_hiz_02:240` - 「社交的になれ～社交的になれ～って頑張ったけど」 - uses nested double quotes inside spoken dialogue instead of single quotes - `"I wanted to be a reporter, so I kept telling myself, 'Be outgoing! Be outgoing!' I really worked at it.`
+- [ ] `elf:17688c` - `年目☆` (Nth year ☆) - abbreviates "year" and reads like a duration (`1 yr`) rather than an ordinal year with `%2d%s` - ` year ☆ ` (or reorder to `Year %d` if code permits)
+- [ ] `elf:1768d8` - `円` (yen) - lacks a leading space when slotted into `elf:1768ac`'s `%s%10d%s`, rendering `1000yen` - ` yen` (if field width permits)
+- [ ] `kimika_05:290` - わたしは良く知っています ("I know him very well") - "I know him too well!" reads as sarcastic/negative in English, undermining Satsuki's defense of @pl - "I know him very well!"
+- [ ] `kimika_bat_after:262`, `kimika_bat_after:276` - 大丈夫ッスから / 自分、先輩の味方ッスから (protagonist's mock sporty underclassman gag speech) - flattened into neutral English, losing the `ッス`/`自分` comic register shift - e.g. `"You'll be fine, Senpai, promise!"` / `"Don't sweat it, Senpai! I'm totally in your corner!"`
+- [ ] `kimika_bat_after:522` - 呼び捨てでかまわないよ ("call me without an honorific") - "You may call me by my name." omits the no-honorific nuance of 呼び捨て - "You may call me by my name, no honorific needed."
+- [ ] `kimika_bat_befor:37` - というミもフタもない理由で ("for that bluntly unsubtle reason") - omits ミもフタもない, dulling the narrator's dry aside - "With that painfully blunt rationale, we were off to investigate the Tea Ceremony Club room."
+- [ ] `kimika_bat_befor:47` - 学園長 ("Principal") - lowercase "principal" instead of the glossary's capitalized "Principal" - "The Principal gave us the go-ahead to investigate any trouble involving Knight-senpai."
+- [ ] `nana_04:15` - 先日に引き続き昨日も - `先日` means "the other day" rather than specifically the day before yesterday, so "the second day in a row" over-specifies the timeline. - `Following the other day, I'd left Hizel in the lurch again yesterday.`
+- [ ] `nana_04:68` - あらためて…聞き込み調査をすることになった - "fresh round of interviews" implies earlier interviews about Nana-chan, whereas they only tailed her the previous day. - `So after school, we'd try again and ask around about Nana-chan.`
+- [ ] `nana_04:135` - 邪魔するにゃ！ - Drops both `にゃ` endings, losing the `邪魔するな`/`にゃ` pun on this line (`:130` immediately above has `meow`). - `Nana's doing just fine alone. Nana's busy, so quit getting in the way, meow!`
+- [ ] `nana_04:164` - わからないんだにゃっ！ - Drops Nana's `にゃっ` tic on an emotional outburst (understandable for tone, noted for voice consistency). - `"You don't know what it's like to be unwanted, Sensei, meow!"`
+- [ ] `nana_04:225` - 先生、教師失格かなぁ… - Drops Haruka's `先生` third-person self-reference ("your teacher"). - `But before I knew it, she was avoiding me, just like you saw... Maybe your teacher isn't cut out for this..."`
+- [ ] `nana_04:265` - 先生、顧問になりませんか？　って。 - Uses double quotes inside Haruka's continuing speech (opened at `:262`) instead of single quotes per style rules. - `'Sensei, would you be our adviser?' she asked. Now, some elementary schools might keep rabbits or parakeets...`
+- [ ] `youko_03:54` - Ｙｏｕｋｏ…「よう子」ちゃんか。 - reads tautologically as `(Yoko... Yoko-chan, huh?)` due to the glossary ban on `Youko` - `(Yoko... So she's Yoko-chan, huh?)`
+- [ ] `youko_03:115` - 「大学卒業＝大人」 - uses single quotes `'college graduate' equaled 'grown-up,'` instead of double quotes per the `「」` style rule - `I wasn't sure "college graduate" equaled "grown-up," but apparently it did in her book.`
+- [ ] `youko_bat_after:111:1` - 下の服を脱がそう… - rendered as `skirt` here while `youko_bat_after:123` uses `clothes` for the same JP `下の服` - `Pull down her bottoms...` (or match `123` to `skirt` if the art shows one)
+- [ ] `nana_bat_after:410` - `旧校舎で何をやっていても` - narrowing the subjectless clause to `what you're up to` loses the ambiguity covering Knight-senpai's own activity in the old building - `...maybe nobody'll notice whatever's going on in the old school building.'"`
+- [ ] `nana_bat_after:504` - `「八王子さんの猫は全部引き受けます！」` - nested quote uses double quotes instead of single quotes (unlike `nana_bat_after:410`) - `You said, 'I'll take in all of Hachioji-san's cats!' And you actually pulled it off!"`
+- [ ] `nana_bat_after:611` - `これよこれ！ かわいい制服！` - minor addition `I wanted` not in JP - `"Eeee! That's it! What a cute uniform!"`
+- [ ] `nana_bat_befor:137-139` - `うそにゃっ！…言ってたにゃ。…会えなくなるにゃ！` - all three `にゃ` endings dropped in one burst while adjacent lines keep `meow!` - `"Liar, meow! That Knight guy told me. If anybody finds out, they'll be put down.`
+- [ ] `rosanna_01:94` - gushing over Nana's cute soft round cheeks - Kansai cues (`むっちゃ`, `なぁ`, `わぁ`) absent, slightly neutral compared to `rosanna_01:153` and `rosanna_03` - `"Ain't ya just the cutest thing! Look how soft these cheeks are! Ahhh, so round! Sooo round!"`
+- [ ] `rosanna_01:109` - gushing over Nana's hug and smell - Kansai cue (`ええにおいやわぁ`) flattened to standard phrasing - `"You're so nice to hug! Ahhh, ya smell so good... Sooo good!"`
+- [ ] `rosanna_01:160` - starts patting/poking the cat-eared girl again (`ペタペタと触り始める`) - `"feeling her all over"` reads more suggestive than `"patting her all over"` used for the same phrase in `rosanna_01:92` - `"...patted the cat-eared girl on the head and started patting her all over again."`
+- [ ] `rosanna_01:343` - rough Kansai parting threat (`あんた～！ 覚えときや～！`) - `"You there!"` sounds stiff/formal for Rosanna's rough Kansai register - `"Hey, you! Remember this!"` or `"You! Just you wait!"`
+- [ ] `rosanna_03:93` - Satsuki teasing his yakisoba bun taste (`……やっすいなー`) - `"cheap date"` adds a faint romantic shade not in the JP - `"...Cheap tastes, huh."` or `"...Easy to please, huh."`
+- [ ] main_start:831 - Player brings up the hair thing that looks like antennae - mildly re-introduces the word after already saying "those antennae" in front of Hizel at main_start:607 - "Um... It's about those antennae in your hair..."
+- [ ] `date_hiz_02:273` - 「面倒なの嫌い……」 (hating anything bothersome/tedious as a flaw) - "going to any trouble" sounds slightly vague and can read like avoiding inconveniencing others rather than disliking effort - `"I hate anything that's a hassle..."`
+- [ ] `date_hiz_03:304` - 「こんな私だけど」 (someone like me / the way I am) - "Even after everything I've done" narrows this to guilt over past actions and sounds heavier than the JP - `"Even knowing what I'm like, @pl-kun... Can I be your girlfriend?"`
+- [ ] `nana_01:253` - あの子たち (them/those guys) - adds "little" (echoed at `nana_01:260`), assuming smallness before the rough dogs Anton and Kotetsu appear in `nana_03` - `"Shut up! As long as Nana can be with them, she's happy, meow!"` (and `"Them...?"` at `nana_01:260`)
+- [ ] `nana_02:334` - つまんにゃーい… (cat pun on つまらない, "boring") - flattens the pun to a plain trailing `, meow...` - `"I'm so bored right meow..."`
+- [ ] `date_mob_03:197` - これはもしかして振られたんだろうか…… - `just` sounds immediate after weeks of silence - `(...Did she turn me down?)`
+- [ ] `mob:266` - ……俺がどうやって盗撮の犯人だって証拠だよ！ - `proof that proves` is tautological - `"Heeey, hey, hey! ...Where's your proof I took those sneak shots!?"`
+- [ ] `mob:395` - ただ、もう怪我はしないように注意しなさい。 - `nobody else gets hurt` shifts slightly away from telling them not to get hurt again - `"Very well. I'll respect your initiative, Hizel. Just be careful not to get hurt again.`
+- [ ] `mob:498` - みんなドレ…… - Uses ASCII `--` instead of the ellipsis/dash style elsewhere - `Someday, when I conquer the world, every woman on Earth will be my sla..."`
+- [ ] kimika_bat_befor:37 - ミもフタもない理由で (blunt/unvarnished reason) - drops the narrator's dry jab at Hizel's flimsy rationale - "And with a rationale that blunt, we were off to investigate the Tea Ceremony Club room."
+- [ ] kimika_bat_befor:47 - 学園長 (Principal) - lowercased `principal` against glossary entry `Principal` - "The Principal gave us the go-ahead to investigate any trouble involving Knight-senpai."
+- [ ] kimika_bat_befor:147 - 完璧超人 (perfect superwoman/superhuman) - `perfect young lady` softens the exaggerated label echoed later at kimika_bat_after:355 (`superwoman`) - "Senpai played the part of the flawless superwoman both at home and at school."
+- [ ] kimika_bat_after:468 - 八雲先輩がやったことにして (pin it on Yakumo-senpai) - mirrors JP third-person reference while Hizel speaks directly to Kimika (456, 478), which reads slightly stiff in EN - "He'll just pin the whole thing on you and walk away."
+- [ ] date_kim_03:186 - 残念な事 (pathetic/unfortunate things) - `pretty questionable things` slightly mutes the playful sting of the callback to her yaoi books - "Sure, you've done some pretty pathetic things. Like writing a yaoi book based on Satsuki and me!?"
+- [ ] rei_03:360 - 「最近疲れが取れなくて、時折凄く眠たくなるのよ」 - Drops Rei's clipped cadence and feels slightly stiff ("fatigue", "incredibly sleepy"), though JP also uses a full sentence here - "I can't shake how tired I am lately. Sometimes I get so sleepy..."
+- [ ] rei_03:183 - 呆れた表情でハイゼルに突っ込みを入れた。 - Repeats "disbelief" right before rei_03:205 ("shook her head in disbelief") - "She gave Hizel an exasperated look."
+- [ ] rei_03:216 - もう授業の時間過ぎていますと - "Class should've started by now." softens 過ぎて ("already past") slightly - "We're already past the bell."
+- [ ] rei_04:148 - 宇宙生物だよね - "extraterrestrial life-forms" reads slightly stiff for Hizel's casual teasing - "They're obviously aliens... Huh?"
+- [ ] rei_bat_after:236 - 後でSETを確認しておこう… - Leaves "SET" untranslated; confirm it matches the localized UI menu label during fit/UI checks - Keep or match the localized menu name.
+- [ ] `rei_04:70` - `休日の電気街` (the electronics district on a day off / weekend) - "on a holiday" reads like a public holiday rather than a weekend/day off (unlike `rei_04:17`) - "on a day off" or "on a weekend".
+- [ ] `mob_bat_after:11` - `豪腕で知られる学園長` - narrows `豪腕` (mighty arm/formidable strength) to `sword arm` - `The Principal certainly lived up to her reputation. Brains, athletic prowess and fearsome strength.`
+- [ ] `mob_bat_after:93` - `一番可能性が高いのは、上半身から落ちてきたものが帯留めで止まるパターンだ` - `Maybe` drops `一番可能性が高い` (most likely) - `The most likely spot was her sash clasp, catching anything that slipped down. I eased the Principal onto my lap and lifted her up. Nothing.`
+- [ ] `mob_bat_after:198` - `はい。宇宙人のアイテムとは思えませんが…入手経路は、はっきりさせておきたいです` - switches singular (`it's alien technology`) to plural (`got them`), and `"Right."` is slightly casual for polite `はい` to the Principal - `"Yes. I doubt they're alien tech, but the effect is incredible. I'd like to find out exactly where he got them."`
+- [ ] `mob_bat_befor:107` - `…き、きさま！` - `"Y-you little..."` softens the Principal's stern `きさま` - `"...Y-you scoundrel! Do you want to get expelled!? Let go of me this instant or you'll regret it..."`
+- [ ] `mob_bat_befor:225` - `…ハイゼル……@p…君` - `@p... kun` drops the hyphen required by the honorific ruling - `"...Hizel... @p...-kun. I'm sorry, but the rest is up to you!"`
+- [ ] nana_02:36 - JP says Hachioji and Haruka argued in the courtyard (`中庭`) - source-script mismatch with `nana_01:208` (`教室前`, classroom); translation is faithful, flag only if checking JP continuity - leave as `"Haruka-chan and Hachioji-san were arguing in the courtyard?"`
+- [ ] nana_02:401 - JP `那々はお散歩してただけにゃ。旧校舎になんか用はないにゃ` - Nana shifts from third-person `Nana` to `I` across two adjacent sentences - `"Nana was just out for a walk, meow. Nana doesn't have any business at the old school building."`
+- [ ] nana_03:59 - JP says the old school building (`旧校舎`) is haunted - source-script conflation with `nana_02:392`, where Nana warned about the hills (`裏山`); faithful to JP - leave as is
+- [ ] nana_05:471 - JP `最初に旧校舎を調べた時に` - source-script mismatch: Anton and Kotetsu were first named during the second trip (`nana_03:368`), not the first (`nana_02`); faithful to JP - leave as is
+- [ ] date_ros_01:60 - 学園長 (principal) - glossary decision specifies capitalized `Principal` - `the Principal`
+- [ ] date_ros_01:143 - 準備は万端だ (preparations complete) - "ready for anything" shifts the meaning slightly from having the surprise all set - `Everything was set.`
+- [ ] date_ros_01:415 - クリスマスだからって、いちゃいちゃしてんじゃねぇぞ！？ - `いちゃいちゃ` is acting lovey-dovey/cozy, not "make out," "in public" is added inside a shuttered shop, and `！？` drops `?` - `"Just 'cause it's Christmas doesn't mean you get to act all lovey-dovey!?"`
+- [ ] date_ros_01:419 - 店内に不穏な空気が流れる (uneasy atmosphere) - adds "silence" when the JP describes uneasy tension - `An uneasy tension fell over the shop.`
+- [ ] date_ros_01:617 - でも見なおしたで、自分 (new respect for you) - drops `見なおした` nuance and Rosanna's direct `自分` address - `"Gotta say, though, I've got a new respect for ya."`
+- [ ] `nana_bat_after:611` - これよこれ！かわいい制服！ - "I wanted" implies Hizel previously requested this specific uniform when she is seeing it for the first time - `"Eeee! Yes, this is it! What a cute uniform!"`
+- [ ] `date_nan_01:6` - `date_nan_01` - Raw script-ID placeholder copied verbatim; confirm the scene is an unreachable stub - Confirm unused or replace if reachable
+- [ ] `date_nan_03:34-36` - ―― rehearsed greeting lines - Dropping the JP `――` markers makes the three imagined openers blend into straight narration - Put each rehearsed line in quotes (e.g., `"Hey, long time no see."`)
+- [ ] `youko_bat_after:132` - about to peel off the undergarment covering her chest - "underwear" reads primarily as bottoms in English rather than a chest garment - `I was about to pull her undershirt aside, but Yoko's voice stopped me.`
+- [ ] `date_you_01:158` - smiling warmly as Yoko excitedly says "we match" - unattributed quote opening an `I` narration line reads momentarily as the protagonist speaking - `I couldn't help smiling as Yoko cheered, "We match! We match!"`
+- [ ] `date_you_03:63` - feelings for her haven't changed even now - adding "as I did back then" creates minor continuity friction with `youko_03:35`/`88` (he didn't remember her) and `date_you_02:118` (first saw her like a little sister) - `"I still love you just as much as ever.`
+- [ ] date_ros_02:186 - 一日休んだら、大分元気になったわ。明日からは学校行けるかな？ ("much better; wonder if I can go to school tomorrow") - "Reckon" and "loads better" introduce a regional stereotype contrary to Rosanna's style-reference note - `"A day in bed and I'm feeling a lot better. Think I'll be able to make it to school tomorrow?"`
+- [ ] date_ros_02:249 - やれやれといった表情をする。 ("an exasperated/good-grief look") - "pity" shifts the nuance from exasperation - `She gave me an exasperated look.`
+- [ ] date_ros_02:378 - あばれる彼女を制して、首筋をなでる。 ("restraining her as she thrashed") - "steadied her" sounds like helping her balance rather than holding her still - `I held her down as she squirmed and stroked the side of her neck.`
+- [ ] `mob:266` - 俺がどうやって盗撮の犯人だって証拠だよ！ - redundant phrasing ("proof that proves") - `"Heeey, hey, hey! ...Where's your proof I took those sneak shots!?"`
+- [ ] `rosanna_05:36` - 「そんなハイテクなモノは扱えないと思う！」 (couldn't handle something that high-tech) - Mid-clause continuation after `...` in `rosanna_05:34` is capitalized - `couldn't possibly handle anything that high-tech!`
+- [ ] `rosanna_bat_after:412` - 「醜態さらしてたのを止めてくれたんはあんたらや」 (you stopped me from disgracing myself) - Adds "even bigger" not implied by the JP - `"Yeah. You guys stopped me from making a fool of myself. Thanks a bunch."`
+- [ ] `rosanna_bat_after:422` - 「操ってた奴はシバかんと気がすまん！」 (the one manipulating me) - Mid-clause continuation after `and...` in `rosanna_bat_after:416` is capitalized - `made me do all that, I won't rest till I've given 'em a good thrashing!`
+- [ ] `date_hiz_03:162` - muffled "I'm an alien" (`ぅち……んなの`) - `"an a...en"` only hides two letters and is readable right before `03:165` calls it too faint to make out - `"My secret is... I'm... an ...n..."`
+- [ ] `date_hiz_01:133` - continuation of Player speech `01:132` ending with `」` - inherits JP `I | narration` tag, which may drop the speaker nameplate mid-sentence (verify in-game; EN text is fine) - keep EN
+- [ ] `date_hiz_03:262` - continuation of Hizel speech `03:258` ending with `」` - inherits JP `I | narration` tag, which may drop the speaker nameplate mid-sentence (verify in-game; EN text is fine) - keep EN
+- [ ] kimika_01:470 - わたしはこの年齢になるまで喫茶店へ入ったことがなかったのだ - Capitalized after mid-sentence "but..." in kimika_01:468 - "in all my years, I'd never set foot in a cafe until today."
+- [ ] kimika_01:548 - 食い気だもんね - Replaces general appetite/food with "fries" (not ordered in this scene) solely to rhyme with "guys" - "...in food, right?"
+- [ ] kimika_02:175 - 先生たちの～記事 - Renders 先生たち as "your teacher and your friends", overstating Haruka's classmates/rivals as the player's friends - "That's riiight. You're writing about me and the others, after all. Be a good boy and let us censor it."
+- [ ] kimika_02:365 - 面白いなキミは - "young man" sounds overly elderly for a third-year high school girl addressing an underclassman - "Ha ha! You really are an interesting one."
+- [ ] `main_start:607` - 髪飾りのことだけど……？ (hair accessory) - Replaces `髪飾り` with "antennae", smoothing over the jump to `アンテナ` at `main_start:623` (which could be either a JP slip or a hint) - `"Hey, about that thing Hizel-san wears in her hair...?"`
+- [ ] mob:266 - demand for proof Knight took the photos - redundant phrasing "proof that proves" - `"Heeey, hey, hey! ...Where's your proof I took those sneak shots!?"`
+- [ ] mob:628 - diary title "The Dragon Takes Wing" - speaker tag is `I` while the opening quote carries into `Knight`'s diary lines (`mob:630-636`) - change speaker tag to `Knight` (or close quote on `mob:628` and open on `mob:630`)
+- [ ] mob_bat_befor:225 - Principal gasping player's name with pause - `"@p... kun"` drops the required hyphen before `kun` - `"...Hizel... @p...-kun. I'm sorry, but the rest is up to you!"`
+- [ ] `date_rei_00:55` - `事件の疲れは……取れた……` (fatigue from the incident is gone) - Drops `事件の` ("from the incident") - `"...I'm not tired from the incident anymore... Too bad it burned up and disappeared when we broke it..."`
+- [ ] `date_rei_01:238` - `あとは、スカート以外の場所だけだ。` (only non-skirt spots left) - Paraphrasing as `"Her skirt was clear."` reads slightly oddly after non-skirt branches (`205:1`/`205:3`) - `"All that's left are the spots other than her skirt."`
+- [ ] `date_rei_03:140` - `……ごめんなさい……つき合わせちゃった…` (sorry for keeping you) - Capitalizes `For` mid-clause after the ellipsis - `"...Sorry... for taking up your time..."`
+- [ ] date_ros_02:186 - "Feeling much better after a day's rest; can I go to school tomorrow?" - "Reckon" beside "loads better" mixes rural/UK regionalisms against Rosanna's no-regional-stereotype voice rule - `"A day in bed and I'm feeling way better. Think I can make it to school tomorrow?"`
+- [ ] date_ros_02:386 - "I tried to calm her down." - Source tags this unquoted narration line as Player | speech - Reassign tag to narration if editable; keep `I tried to calm her down.`
+- [ ] date_ros_03:87 - "Think I can hear the same confession here next year?" - Source tags Rosanna's spoken line as I | narration - Reassign tag to Rosanna if editable; keep `"Think I could hear you say that again next year? Right here?"`
+- [ ] date_ros_04:6, date_ros_05:6, date_ros_06:6 - Placeholder strings "date_ros_05" / "date_ros_05" / "date_ros_06" - Unfinished source stubs passed through unchanged (date_ros_04:6 repeats date_ros_05) - Confirm these entries are unreachable stubs.
+- [ ] `rosanna_01:137` - "Who are you two?" - Neutral delivery right before the Kansai-accent callout at `rosanna_01:138` (and `rosanna_01:94`, `109` stay neutral before "ya" appears at `153`) - Keep stereotype-free, or add light chatty cadence like `"...Who're you two, anyway?"`
+- [ ] `rosanna_bat_befor:259` - Polite Kansai "Brace yourselves!" - Loses the faux-ojousama/Kansai mix carried in `rosanna_bat_befor:213-249` - `"Kindly brace yourselves!"`
+- [ ] mob:266 - Where's the proof I took those photos - slightly tautological wording ("proof that proves") - "Where's your proof I took those sneak shots!?"
+- [ ] date_mob_03:256 - A teacher and student in romance is unacceptable... - opening quote is not closed before the separate quoted box at `date_mob_03:258` - close the quote with `..."` to match the JP boxing
+- [ ] `youko_01:145` - `…ちょ、まっ…` - Uses `--` instead of the ellipsis `...` used for cut-off speech elsewhere (e.g., `youko_03:140`) - `"...Hey, wai..."`
+- [ ] `youko_03:115` - `「大学卒業＝大人」` - Maps `「」` to single quotes instead of the glossary's `"..."` rule - `I wasn't sure "college graduate" equaled "grown-up," but apparently it did in her book.`
+- [ ] `youko_04:143` - `「自作自演」` - "inside job" suggests an internal conspiracy rather than staging a stunt yourself, slightly softening the gag in `youko_04:144` - `The first words that came to mind were "staged stunt."`
+- [ ] `youko_bat_after:123` - `下の服をひざまでずりさげる` - Uses "clothes" right after choice `youko_bat_after:111:1` rendered the same JP phrase `下の服` as "skirt" - `I braced myself and pulled her skirt down to her knees.`
+- [ ] date_ros_02:386 - 嫌がる彼女を僕はなだめた。 - Source speaker tag is `Player` (`"speaker": "12"` in `script/rosanna/date_ros_02.json`) on a narration line, which may display his name over narration - Set speaker tag to narration (`"0"`) if the engine shows it; keep `I tried to calm her down.`
+- [ ] date_ros_03:87 - 「来年も、またここで。同じ告白きけるかな？」 - Source speaker tag is `I` / narration (`"speaker": "0"` in `script/rosanna/date_ros_03.json`) on Rosanna's spoken line - Reassign speaker tag to Rosanna (`"7"`) if desired; keep `"Think I could hear you say that again next year? Right here?"`

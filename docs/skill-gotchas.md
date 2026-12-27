@@ -11,3 +11,6 @@
 - `references/pipeline.md` — A PSP window can measure half-width letters as full-width even when the glyph renderer advances correctly. Test a full choice and a confirmation prompt separately.
 - `references/emulator-qa.md` — Extending the first line changes how long Circle completes text instead of advancing. Wait for the whole typewriter effect before saving the common branch.
 - `references/emulator-qa.md` — Import the local scene driver before psp.py from the skill. Otherwise the skill's scene_states module can shadow the local one on Windows.
+- `references/translation.md` — A changed translator output can supersede the canonical script in a pairs file by mtime. Compare reviewed target lines with the merged rows before passing the gate.
+- `references/translation.md` — Check for Japanese names used as second-person pronouns. Enforcing a vocative in every line can flatten an entire confession.
+- `references/graphics.md` — For numbered texture previews use an explicit PNG glob with sheet.py. Folder mode can omit images whose names do not follow emulator frame conventions.

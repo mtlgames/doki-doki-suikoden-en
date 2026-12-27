@@ -1,8 +1,10 @@
 # Fonts
 
-The marker build leaves the UMD fonts and the PSP firmware fonts intact. No
-font file is added or distributed. Record the source, version, licence, permitted
-uses and modifications here before adding any graphics or subtitle font.
+The marker build leaves the UMD fonts and the PSP firmware fonts intact.
+For graphic labels we use the unmodified [Liberation Sans Bold](https://github.com/liberationfonts/liberation-fonts)
+2.1.5 from the local translation font collection. The
+[SIL Open Font License 1.1](../fonts/LICENSE-Liberation.txt) allows embedding,
+redistribution with the licence and rasterized text.
 
 Use the stock half-width Latin glyphs. Measured advances range from 5 px in
 details to 9 px in the credits. The same dialogue face handles narration and
