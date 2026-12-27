@@ -58,6 +58,33 @@ def pairs():
     print(len(checked), "current pairs reviewed")
 
 
+def check_redraws():
+    """Guard each label separately on the multi-label textures from review."""
+    import rectcover
+
+    regions = {
+        "signs/0390": [(1, 6, 31, 12), (0, 18, 32, 10)],
+        "signs/1157": [(286, 30, 16, 54), (363, 0, 117, 11)],
+        "signs/1202": [(207, 0, 114, 50), (362, 39, 117, 73)],
+        "inspect/1204": [(90, 135, 62, 33), (201, 179, 17, 30), (180, 228, 48, 16)],
+        "battle/0056": [
+            (4, 3, 73, 12), (429, 3, 50, 12), (80, 19, 48, 12), (303, 19, 74, 12),
+            (13, 170, 52, 12), (300, 170, 42, 12), (97, 170, 42, 12), (383, 170, 42, 12),
+            (13, 187, 42, 12), (299, 187, 42, 12), (97, 187, 42, 12), (383, 187, 42, 12),
+        ],
+    }
+    for key, boxes in regions.items():
+        _, _, old = rectcover.load(gfx.OUT/"jp"/(key+".png"))
+        _, _, new = rectcover.load(gfx.OUT/"en"/(key+".png"))
+        reports = []
+        require(not rectcover.check(old, boxes, diff=36, out=reports.append), (key, reports))
+        require(not rectcover.outside(old, new, boxes), key+" changed outside labels")
+        for x, y, w, h in boxes:
+            require(any(old[j][x:x+w] != new[j][x:x+w] for j in range(y, y+h)),
+                    f"{key} unchanged label at {x},{y}")
+    print(sum(map(len, regions.values())), "redraw regions checked")
+
+
 def graphics():
     inventory = gfx.survey()
     groups = {places[0][0] for places in inventory.values()}
@@ -81,6 +108,7 @@ def graphics():
         require(skipped | result.keys() == ids and not skipped & result.keys(), group)
         total["redrawn"] += len(result)
         total["nontext or English"] += len(skipped)
+    check_redraws()
     gfx.movie()
     require(len(list(gfx.rows("gfx/movie.tsv"))) == 8, "movie cast")
     print("Graphics", dict(total), "plus eight opening name plates")

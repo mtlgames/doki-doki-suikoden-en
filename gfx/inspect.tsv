@@ -34,7 +34,7 @@
 1156	SKIP	Fishing shop packages have no readable words
 1168	SKIP	Infirmary poster headings dissolve into blobs
 1184	SKIP	Office background papers lack readable ink
-1204	Moburun	Monthly
+1204	Moburun	Monthly	Weekly	Irem News
 1205	Moburun
 1217	SKIP	Fishing shop shelves and blank price tags
 1248	SKIP	Backlit pictures with no legible words

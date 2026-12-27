@@ -49,3 +49,4 @@ Use Rei, Satsuki, Haruka Seki and Yu for 礼, 五月, 関遥 and 由羽 when nam
 Use @p for family name and @pl for given name. Keep both in Western order when paired.
 梁山新聞 = Ryozan Times. 梁山桜 = Ryozan Cherry. Use Lake Sui, Club Wing, School Store, School Mode, Forest Park, Irem Academy, mind control patch, Outfit Skill and Newspaper Club Handbook.
 Use Spirit, Gear, Durability, Woo, Hand, EXP and Focus for 熱意, 装備, 耐久力, 口説き, 手札, 経験値 and 集中力 in battle. Spell out experience in prose.
+The battle mockup pairs あいれむ (Irem) with いんぐろーぶ (IN-GLOVE). Follow the company spelling in the ending credits.

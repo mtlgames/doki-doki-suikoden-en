@@ -21,4 +21,12 @@ The [survey](graphics.tsv) has 484 locations. The phase check regenerates 271 un
 
 The eight movie cast plates are under work/gfx/en/movie. The approximate seconds in gfx/movie.tsv are from quarter-second filmstrips of the original opening. Verify frame boundaries and moving text before compositing in phase 7. The original opening and closing logos remain. Check for additional captions or spoken lines. No movie audio is distributed.
 
-Uncertain readings include the small signs, the battle mockup, the 文 badge, legacy tutorial examples, and several staff names. Check these and the smaller card labels at native game scale. Source discrepancies include committee bottoms vs skirt, green vs blue beret and the Class 3-D / 3-B switch. The compact terms are listed in the [translator brief](../translator-brief.md).
+Uncertain readings include the small signs, the 文 badge, legacy tutorial examples, and several staff names. Check these and the smaller card labels at native game scale. Source discrepancies include committee bottoms vs skirt, green vs blue beret and the Class 3-D / 3-B switch. The compact terms are listed in the [translator brief](../translator-brief.md).
+
+### Phase 6 graphics review
+
+* **0390, 1157 and 1202.** The map packs the two halves of a long plaque on separate rows. The office background crops the top of the lettering. The Principal's hair obscures the middle in the event illustration. Comparing all three with the independent reading in `work/qa/reading6.md` supports an opening 大和. The next two characters cannot be resolved confidently. “Yamato's Sun” is an interpretation based on the existing Amaterasu reading of the second half. Keep the red seal and the separate “FORM IS VOID” scroll.
+* **1204.** The orange 週刊 badge belongs to the green magazine. It reads “Weekly”. “Monthly” now sits under Moburun on the blue cover. The green cover's lower ribbon is too small to transcribe independently at 480×272. “Irem News” follows the review's reading of アイレム通信.
+* **0056.** The black labels on the transparent battle overlay are developer names. “Irem” ends before all four stars. “IN-GLOVE” follows the production credit in `script/main/ending.json`.
+
+The phase check runs `rectcover` on 21 regions across these five decoded replacements. Each region must change and all pixels outside the regions must match. Visually checked joins include the map seal, the scroll border, hair and frame, and the magazine illustrations. OCR mistakes the unchanged battle stars for 青. Verify the art again at its in-game scale during the cold-boot tour.

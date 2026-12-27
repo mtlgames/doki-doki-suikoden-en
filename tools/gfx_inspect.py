@@ -1,7 +1,22 @@
 """Tiny headings on the timetable, fruit crate and magazines."""
 from PIL import Image
 from tools.gfx import label
-from tools.gfx_signs import clean, small
+from tools.gfx_signs import WIDTHS, clean, small
+
+
+def cover_tag(im, word, pos, slope, paper, ink, vertical=False):
+    # Step by whole letters. Rotating the 5px type loses individual strokes.
+    advance = 0
+    for letter in word.upper():
+        width = WIDTHS.get(letter, 3)
+        tile = Image.new("RGBA", (width+2, 7), paper)
+        small(tile, letter, 1+width//2, 1, ink)
+        dx, dy = advance, round(advance*slope)
+        if vertical:
+            tile = tile.transpose(Image.Transpose.ROTATE_270)
+            dx, dy = dy, dx
+        im.alpha_composite(tile, (pos[0]+dx, pos[1]+dy))
+        advance += width+1
 
 
 def draw(num, src, text):
@@ -26,11 +41,13 @@ def draw(num, src, text):
             clean(im, [(97, 136), (151, 153), (147, 162), (91, 145)])
             center, angle, size = (121, 149), -17, (55, 11)
             edge, fill = "#eeeef2", "#152997"
-            # The orange monthly tag sits beside the unreadable pink logo.
-            clean(im, [(202, 180), (213, 182), (215, 199), (205, 197)])
-            tag = Image.new("RGBA", (30, 7), "#b02316")
-            small(tag, text[1].upper(), 15, 1, "#ffdd55")
-            im.alpha_composite(tag.rotate(-86, expand=True), (205, 180))
+            # Follow the slanted masthead strip on the blue issue and the
+            # vertical orange badge and bottom ribbon on the green issue.
+            cover_tag(im, text[1], (102, 151), .3, "#132339", "#ffcb62")
+            clean(im, [(202, 180), (213, 182), (216, 199), (205, 198)])
+            cover_tag(im, text[2], (204, 181), .15, "#b02316", "#ffdd55", vertical=True)
+            clean(im, [(181, 229), (225, 235), (226, 242), (181, 236)])
+            cover_tag(im, text[3], (184, 229), .14, "#22234a", "#ffcaeb")
         else:
             clean(im, [(280, 105), (304, 99), (315, 108), (277, 119)])
             center, angle, size = (296, 108), 12, (38, 10)
