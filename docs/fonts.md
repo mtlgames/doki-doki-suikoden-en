@@ -1,9 +1,17 @@
 # Fonts
 
-Every font or glyph sheet the build reads ends up inside the released patch, so its licence must allow that. One row
-per file; a font with no known licence doesn't go into a release.
+The marker build leaves the UMD fonts and the PSP firmware fonts intact. No
+font file is added or distributed. Record the source, version, licence, permitted
+uses and modifications here before adding any graphics or subtitle font.
 
-| File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
-|---|---|---|---|---|---|
-| <fonts/vwf_8px.png> | <drawn for this project> | <MIT, same as repo> | yes | <dialogue VWF> | <-> |
-| <fonts/Title.ttf> | <url, v1.2> | <OFL 1.1> | <yes, as rendered glyphs> | <typeset.py title cards> | <-> |
+Use the stock half-width Latin glyphs. Measured advances range from 5 px in
+details to 9 px in the credits. The same dialogue face handles narration and
+speech, about 6.5 px per ASCII cell. The UTF-16 keyboard and system notices
+use firmware rendering. See [measured windows](boxes.tsv) and the
+[marker notes](re/marker.md). The exact PGF behind each face remains unproven.
+
+The alphabet, digits, punctuation and repeated spaces are exercised in
+`main_start.png` and `mode.png`. Use ASCII straight quotes. CP932 5c draws
+a yen sign here. Use ＼ for a literal backslash and ＠ for a literal at sign.
+In scenario fields write ， for a comma to keep the seven-argument grammar.
+These substitutes take two cells. The pack defaults require wide Latin letters.

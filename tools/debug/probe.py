@@ -7,6 +7,8 @@ import sys
 
 sys.path.append(str(Path(__file__).resolve().parents[1]))
 from recon import ISO
+from skill import SCRIPTS
+sys.path.append(SCRIPTS)
 import psp
 
 EMU = Path("tools/ppsspp-headless/PPSSPPHeadless.exe").resolve()

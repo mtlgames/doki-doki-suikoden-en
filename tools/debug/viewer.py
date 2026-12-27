@@ -80,7 +80,7 @@ def preview(r, item, source, load, shot, path):
     require(len(command) < 512 and len(text) < 256, "oversized VM line")
     old = r.ws.mem(ptr+pc, len(command))
     write(r, ptr+pc, command)
-    play(r, psp.parse_route(f"5 circle;{max(180, len(text)*4+60)} -"))
+    play(r, psp.parse_route(f"5 circle;{max(180, len(text)*7+60)} -"))
     require(struct.unpack("<I", r.ws.mem(VM+0xa8, 4))[0] == pc+len(command), "viewer PC")
     if op != 6:
         actual = r.ws.mem(VM+0x1b4, 256).split(b"\0")[0]

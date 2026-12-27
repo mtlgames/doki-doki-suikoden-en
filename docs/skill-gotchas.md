@@ -7,3 +7,7 @@
 - `references/emulator-qa.md` — When reusing psp.Run after game.state.load, reset Run.base from cpu.status.us and clear Run.keys. Without these the next branch can skip frames or keep the prior input.
 - `references/platform-psp.md` — A single run_to can exceed the default 30-second WebSocket timeout on a busy Windows host. The local driver allows 180 seconds per stop.
 - `references/platform-psp.md` — Check whether a candidate literal starts on an R_MIPS_32 word. B4 has three jump table words that decode as short CP932 strings. Some real messages begin at odd offsets or directly after binary data.
+- `references/platform-psp.md` — The B4 pack-name initializer uses a byte string copy on a UTF-16LE prefix. ASCII truncates after one letter. Full-width Latin survives.
+- `references/pipeline.md` — A PSP window can measure half-width letters as full-width even when the glyph renderer advances correctly. Test a full choice and a confirmation prompt separately.
+- `references/emulator-qa.md` — Extending the first line changes how long Circle completes text instead of advancing. Wait for the whole typewriter effect before saving the common branch.
+- `references/emulator-qa.md` — Import the local scene driver before psp.py from the skill. Otherwise the skill's scene_states module can shadow the local one on Windows.

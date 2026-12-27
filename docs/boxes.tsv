@@ -1,0 +1,46 @@
+# group	wrap	line_max	shot	lines	Measurement in 480 x 272 output. Limits in half cells.
+narration	px	48	work/qa/marker/main_start.png	3	x80 to 399, 6.5 px advance, last row 45 before arrow
+speech	px	48	work/qa/marker/view_date_har_01_40.png	3	x80 to 399, same baseline with speaker, last row 45
+reply	stored	48	work/qa/marker/view_date_har_01_97.png	3	Conditional speech preview, same inset and arrow
+speaker	none	20	work/qa/marker/view_date_har_01_40.png	1	x88 on top strip, 7 px advance, reserve to midpoint
+choice	none	42	work/qa/marker/view_date_har_01_93_1.png	1	x72 to 408 at 8 px, 48 px margins inside panel
+credits	px	46	work/qa/marker/ending.png	6	Centered x240, 9 px advance, keep x32 to 448
+member	none	16	work/qa/marker/members.png	1	x64 to 160 next to Lv, 6 px
+battle-name	none	20	work/qa/marker/turn.png	1	Name strip to x128 at 6 px
+versus	none	16	work/qa/marker/target.png	1	x120 to 232 before arrow at 7 px
+item	px	18	work/qa/marker/shop.png	1	x56 to icon at 173, 6 px
+detail-name	px	16	work/qa/marker/details.png	1	x104 to icon at 210 at 6 px
+reward	px	18	work/qa/marker/rewards.png	1	x144 to icon at 273 at 7 px
+description	stored	52	work/qa/marker/equipment.png	2	x116 to 376 at 5 px, y114 and 128
+category	none	18	work/qa/marker/details.png	1	x112 to 208 in brown pill, 5 px
+effect	px	38	work/qa/marker/garment.png	1	x112 to 306 before cost, 5 px
+skill-info	stored	36	work/qa/marker/skills.png	3	x272 to 452 at 5 px, y186 to 228
+skill	none	20	work/qa/marker/members.png	1	Card footer centered at 96 in x32 to 160
+skill-list	none	14	work/qa/marker/look_other.png	1	x198 to 282 before cost, 6 px
+skill-narrow	stored	22	work/qa/marker/look_other.png	6	x328 to 439 at 5 px, y48 to 115
+battle-note	stored	40	work/qa/marker/initiative.png	2	Center banner grows around x240 at 7 px
+command	none	18	work/qa/marker/turn.png	1	Right panel x360 to 472 at 5.5 px
+damage	none	40	work/qa/marker/target.png	1	Lower row x120 to 370 at 5.5 px
+question	px	38	work/qa/marker/quit.png	3	Centered, x88 to 392, 8 px plus built-in answer row
+yes-no	px	14	work/qa/marker/confirm.png	1	Answer row centered at 240, minimum panel plus margins
+hint	px	12	work/qa/marker/gear.png	1	Shared footer, 6 px. Budget applies per caption and check whole row
+tab	none	10	work/qa/marker/shop.png	1	x120 to 198 at 7 px
+sort	px	8	work/qa/marker/filter_tab.png	1	48 px selector at 6 px
+column	none	6	work/qa/marker/gear.png	1	x192 to 224 before DT at 5 px
+counts	none	16	work/qa/marker/gear.png	1	x288 to 368 at 5 px
+subtotal	none	10	work/qa/marker/gear.png	1	Last header x382 to 432 at 5 px
+term	none	10	work/qa/marker/school.png	1	x50 to 116 after sun, 6 px
+mode	none	18	work/qa/marker/mode.png	1	Unselected tab centered at 100, 7 px
+blurb	stored	34	work/qa/marker/mode.png	3	x240 to 448 at 6 px on photo
+setting	none	18	work/qa/marker/options.png	1	x50 to 180 before value, 7 px
+value	none	10	work/qa/marker/options.png	1	x160 to 236 before slider, 7 px
+cost	none	10	work/qa/marker/gear.png	1	x312 to 376 before total, 6 px
+pack-row	none	16	work/qa/marker/packs.png	1	x112 to mascot at 225, 7 px
+pack-help	none	52	work/qa/marker/packs.png	1	x44 to 436 in footer strip, 7 px
+pack-name	none	16	work/qa/marker/packs.png	1	x112 to first icon at 240 at 7 px, default prefix four wide characters
+result-name	none	24	work/qa/marker/results.png	1	Card header from x256 to 454 at 7 px
+pause	none	16	work/qa/marker/pause.png	1	x164 to 300 at 7 px
+location	none	12	work/qa/marker/school.png	1	Map strip x304 to 384 at 6 px
+keyboard	none	32	work/qa/marker/rename.png	1	Firmware heading centered above text input, keep within keyboard
+system	self	34	work/qa/marker/install.png	4	Firmware message x78 to 400, allow 9 px per Latin glyph
+system-notice	px	38	work/qa/marker/quit.png	3	Game popup safe area, reserve margins and answer row

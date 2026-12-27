@@ -118,8 +118,10 @@ def scenario(r, out, name, item):
             if pc >= line.end():
                 break
         require(pc == line.end(), f"{name}: PC {pc}, want {line.end()}")
-        r.run_to(f+80)
         text = line[0].split(b",")[1]
+        # One ASCII byte can take a full typewriter tick. Let the first
+        # message finish so the next Circle advances instead of completing it.
+        r.run_to(f+max(80, len(text.decode("cp932"))*5+40))
         actual = r.ws.mem(VM+0x1b4, 256).split(b"\0")[0]
         require(actual == text, f"{name}: text {actual!r} expected {text!r}")
     snapshot(r, out, name)
