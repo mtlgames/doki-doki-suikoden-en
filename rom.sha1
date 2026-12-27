@@ -1,2 +1,2 @@
 # SHA-1 of the supported dump, in sha1sum format (`sha1sum -c rom.sha1` works too). One line per file for discs.
-<sha1>  rom/<file>
+907b15ce85f92f6cf19974475cd56feaca91a085  rom/Doki Doki Suikoden.iso
