@@ -1,0 +1,30 @@
+[
+ {
+  "id": "youko_02_op:6",
+  "offset": 74,
+  "max": 10,
+  "encoding": "cp932",
+  "jp": "……朝か。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "youko_02_op:7",
+  "offset": 95,
+  "max": 24,
+  "encoding": "cp932",
+  "jp": "なんだかお腹が痛いや……",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ }
+]

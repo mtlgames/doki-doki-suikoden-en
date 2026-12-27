@@ -1,0 +1,44 @@
+[
+ {
+  "id": "rei_05_op:6",
+  "offset": 74,
+  "max": 10,
+  "encoding": "cp932",
+  "jp": "……朝か。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "rei_05_op:7",
+  "offset": 95,
+  "max": 46,
+  "encoding": "cp932",
+  "jp": "今日はなんだか胸騒ぎがして早起きしてしまった。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "rei_05_op:8",
+  "offset": 151,
+  "max": 22,
+  "encoding": "cp932",
+  "jp": "そろそろ学校へ行くか…",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ }
+]

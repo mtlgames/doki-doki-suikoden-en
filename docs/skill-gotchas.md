@@ -6,3 +6,4 @@
 - `references/emulator-qa.md` — A busy shared emulator pool can make a 1,430-frame PSP route exceed 300 seconds. The complete 3,374-frame survey used --timeout 1800.
 - `references/emulator-qa.md` — When reusing psp.Run after game.state.load, reset Run.base from cpu.status.us and clear Run.keys. Without these the next branch can skip frames or keep the prior input.
 - `references/platform-psp.md` — A single run_to can exceed the default 30-second WebSocket timeout on a busy Windows host. The local driver allows 180 seconds per stop.
+- `references/platform-psp.md` — Check whether a candidate literal starts on an R_MIPS_32 word. B4 has three jump table words that decode as short CP932 strings. Some real messages begin at odd offsets or directly after binary data.

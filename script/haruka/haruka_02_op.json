@@ -1,0 +1,58 @@
+[
+ {
+  "id": "haruka_02_op:6",
+  "offset": 74,
+  "max": 10,
+  "encoding": "cp932",
+  "jp": "……朝か。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "haruka_02_op:7",
+  "offset": 95,
+  "max": 26,
+  "encoding": "cp932",
+  "jp": "少し早く目が覚めたようだ。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "haruka_02_op:8",
+  "offset": 131,
+  "max": 30,
+  "encoding": "cp932",
+  "jp": "こういうのも、たまにはいいか。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "haruka_02_op:9",
+  "offset": 171,
+  "max": 42,
+  "encoding": "cp932",
+  "jp": "早朝の空気を吸いながら、学校へと向かった。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "id": "youko_01_op:6",
+  "offset": 74,
+  "max": 32,
+  "encoding": "cp932",
+  "jp": "ここのところ何か視線を感じる……",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "youko_01_op:7",
+  "offset": 117,
+  "max": 28,
+  "encoding": "cp932",
+  "jp": "僕にもモテ期がきたのかなあ？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "youko_01_op:8",
+  "offset": 155,
+  "max": 34,
+  "encoding": "cp932",
+  "jp": "…なんて期待してるとガッカリする。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "youko_01_op:9",
+  "offset": 199,
+  "max": 36,
+  "encoding": "cp932",
+  "jp": "信じる者はすくわれる（足元を）、だ。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "youko_01_op:10",
+  "offset": 245,
+  "max": 40,
+  "encoding": "cp932",
+  "jp": "…なんてバカなことを考えつつ、家を出た。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ }
+]

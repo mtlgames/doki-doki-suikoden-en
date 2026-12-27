@@ -1,0 +1,72 @@
+[
+ {
+  "id": "nana_03_op:6",
+  "offset": 74,
+  "max": 26,
+  "encoding": "cp932",
+  "jp": "「……うーんムニュムニュ…",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "12"
+ },
+ {
+  "id": "nana_03_op:7",
+  "offset": 112,
+  "max": 40,
+  "encoding": "cp932",
+  "jp": "カリカリがいいかな……缶がいいかな…？」",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "12"
+ },
+ {
+  "id": "nana_03_op:11",
+  "offset": 201,
+  "max": 24,
+  "encoding": "cp932",
+  "jp": "―――はっ！？　夢か！？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "nana_03_op:12",
+  "offset": 235,
+  "max": 48,
+  "encoding": "cp932",
+  "jp": "ベッドから転がり落ちるとは、どんな夢だったんだ…",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "nana_03_op:13",
+  "offset": 293,
+  "max": 55,
+  "encoding": "cp932",
+  "jp": "しあわせな夢だった気もするが……{lf}とりあえず登校しよう…",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ }
+]

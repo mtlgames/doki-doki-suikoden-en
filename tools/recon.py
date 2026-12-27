@@ -7,9 +7,12 @@ import re
 import struct
 import tempfile
 
-import check_rom
-import iso9660
-import xap
+if __package__:
+    from . import check_rom, iso9660, xap
+else:
+    import check_rom
+    import iso9660
+    import xap
 
 DOC = Path("docs/re")
 DATA = "/PSP_GAME/USRDIR/data/"
@@ -94,7 +97,7 @@ def script(path, data, chars, counts):
     return len(labels), len(records)
 
 
-def executable(data, files):
+def plain_elf(data):
     import pyeboot
     with tempfile.TemporaryDirectory() as tmp:
         src = Path(tmp) / "EBOOT.BIN"
@@ -103,6 +106,11 @@ def executable(data, files):
         pyeboot.decrypt(str(src), str(dst))
         elf = dst.read_bytes()
     require(elf.startswith(b"\x7fELF") and len(elf) == 2191497, "unexpected ELF")
+    return elf
+
+
+def executable(data, files):
+    elf = plain_elf(data)
     for ptr, addr, label in [(0x1a30d4, 0x173328, "学園モード"), (0x1a73b0, 0x1905f4, "ハイゼル")]:
         require(struct.unpack_from("<I", elf, ptr)[0] + 192 == addr, label)
         require(elf.startswith(label.encode("cp932") + b"\0", addr), label)

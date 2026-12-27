@@ -1,0 +1,72 @@
+[
+ {
+  "id": "kimika_03_op:6",
+  "offset": 74,
+  "max": 24,
+  "encoding": "cp932",
+  "jp": "「……うーんヤメロ五月…",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "12"
+ },
+ {
+  "id": "kimika_03_op:7",
+  "offset": 110,
+  "max": 36,
+  "encoding": "cp932",
+  "jp": "そんなところに棒は入らないから……」",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "12"
+ },
+ {
+  "id": "kimika_03_op:11",
+  "offset": 195,
+  "max": 18,
+  "encoding": "cp932",
+  "jp": "はっ！？　夢か！？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "kimika_03_op:12",
+  "offset": 223,
+  "max": 48,
+  "encoding": "cp932",
+  "jp": "ベッドから転がり落ちるとは、どんな夢だったんだ…",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "kimika_03_op:13",
+  "offset": 281,
+  "max": 38,
+  "encoding": "cp932",
+  "jp": "寝汗がひどいが、とりあえず登校しよう…",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ }
+]

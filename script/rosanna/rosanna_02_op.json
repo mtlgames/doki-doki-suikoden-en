@@ -1,0 +1,58 @@
+[
+ {
+  "id": "rosanna_02_op:6",
+  "offset": 74,
+  "max": 10,
+  "encoding": "cp932",
+  "jp": "……朝か。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "rosanna_02_op:7",
+  "offset": 95,
+  "max": 32,
+  "encoding": "cp932",
+  "jp": "昨日ちょっと夜更かししすぎたな…",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "rosanna_02_op:8",
+  "offset": 137,
+  "max": 40,
+  "encoding": "cp932",
+  "jp": "遅刻したら学園長にランニングさせられる。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "rosanna_02_op:9",
+  "offset": 187,
+  "max": 40,
+  "encoding": "cp932",
+  "jp": "トーストを頬張りながら学校へと向かった。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ }
+]

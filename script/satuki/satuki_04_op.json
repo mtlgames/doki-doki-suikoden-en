@@ -1,0 +1,44 @@
+[
+ {
+  "id": "satuki_04_op:6",
+  "offset": 74,
+  "max": 10,
+  "encoding": "cp932",
+  "jp": "……朝か。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "satuki_04_op:7",
+  "offset": 95,
+  "max": 42,
+  "encoding": "cp932",
+  "jp": "まだ眠いけど、そろそろ起きないと遅刻する。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "satuki_04_op:8",
+  "offset": 147,
+  "max": 61,
+  "encoding": "cp932",
+  "jp": "…朝ご飯の目玉焼きをトーストと一緒にほおばり、{lf}僕は家を出た。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ }
+]

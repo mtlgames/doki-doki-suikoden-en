@@ -1,0 +1,44 @@
+[
+ {
+  "id": "mob_op:6",
+  "offset": 74,
+  "max": 14,
+  "encoding": "cp932",
+  "jp": "……もう朝か。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "mob_op:7",
+  "offset": 99,
+  "max": 28,
+  "encoding": "cp932",
+  "jp": "今朝はなんだか胸騒ぎがする。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "mob_op:8",
+  "offset": 137,
+  "max": 24,
+  "encoding": "cp932",
+  "jp": "何事もなければいいが……",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ }
+]

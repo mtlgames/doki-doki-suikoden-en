@@ -1,0 +1,9527 @@
+[
+ {
+  "id": "elf:16acdc",
+  "offset": 1486044,
+  "max": 36,
+  "encoding": "cp932",
+  "jp": "AI:リーダーフェイズのカード使用開始{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     23264,
+     23276
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16ad04",
+  "offset": 1486084,
+  "max": 31,
+  "encoding": "cp932",
+  "jp": "AIのターン%sの移動設定フェイズ{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     23400,
+     23412
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16af08",
+  "offset": 1486600,
+  "max": 17,
+  "encoding": "cp932",
+  "jp": "キャラ送信[%d]%s{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     39492,
+     39508
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16af1c",
+  "offset": 1486620,
+  "max": 17,
+  "encoding": "cp932",
+  "jp": "カード番号送信%s{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     39936,
+     39952
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16af30",
+  "offset": 1486640,
+  "max": 40,
+  "encoding": "cp932",
+  "jp": "%s(%d) のパラメータ送信 LeaderLife = %d{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     40280,
+     40284
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16af5c",
+  "offset": 1486684,
+  "max": 36,
+  "encoding": "cp932",
+  "jp": "========受信したデッキデータ======={lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     41336,
+     41368
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16af84",
+  "offset": 1486724,
+  "max": 20,
+  "encoding": "cp932",
+  "jp": "キャラ[%d]:[%d], %s{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     41372,
+     41388
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16afac",
+  "offset": 1486764,
+  "max": 69,
+  "encoding": "cp932",
+  "jp": "装備カード予約コマンドを送信(PlayerID = %d, UnitNo=%d, HandIndex=%d){lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     42956,
+     42976
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16b00c",
+  "offset": 1486860,
+  "max": 69,
+  "encoding": "cp932",
+  "jp": "装備カード予約コマンドを受信(PlayerID = %d, UnitNo=%d, HandIndex=%d){lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     45492,
+     45512
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16b054",
+  "offset": 1486932,
+  "max": 47,
+  "encoding": "cp932",
+  "jp": "イベントカード予約コマンドを受信(HandIndex=%d){lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     45648,
+     45660
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16b084",
+  "offset": 1486980,
+  "max": 68,
+  "encoding": "cp932",
+  "jp": "手札使用フェイズ用捨て札コマンドを受信(PlayerID = %d, HandIndex=%d){lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     45952,
+     45968
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16b0cc",
+  "offset": 1487052,
+  "max": 35,
+  "encoding": "cp932",
+  "jp": "%dPのユニット%s(%d)を(%d,%d)に移動{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     46216,
+     46232
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16b0f0",
+  "offset": 1487088,
+  "max": 13,
+  "encoding": "cp932",
+  "jp": "%sは%dを防御{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     46536,
+     46548
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16b100",
+  "offset": 1487104,
+  "max": 57,
+  "encoding": "cp932",
+  "jp": "対戦相手のパーツ%dに装備された装備品のスキルを発動します{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     46964,
+     46992
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16b13c",
+  "offset": 1487164,
+  "max": 22,
+  "encoding": "cp932",
+  "jp": "対戦相手の攻撃箇所:%d{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     47160,
+     47172
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16b154",
+  "offset": 1487188,
+  "max": 28,
+  "encoding": "cp932",
+  "jp": "対戦相手のカウンター箇所:%d{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     47228,
+     47240
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16b174",
+  "offset": 1487220,
+  "max": 22,
+  "encoding": "cp932",
+  "jp": "Comm:キャラ受信[%d]%s{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     48048,
+     48060
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16b18c",
+  "offset": 1487244,
+  "max": 32,
+  "encoding": "cp932",
+  "jp": "Comm:キャラパラメータ受信[%d]%s{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     48352,
+     48356
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16b1b0",
+  "offset": 1487280,
+  "max": 33,
+  "encoding": "cp932",
+  "jp": "リーダーフェイズ終了コマンド受信{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     49388,
+     49396
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16b278",
+  "offset": 1487480,
+  "max": 26,
+  "encoding": "cp932",
+  "jp": "GameSimMainのメンバを解放{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     50340,
+     50348
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16b294",
+  "offset": 1487508,
+  "max": 25,
+  "encoding": "cp932",
+  "jp": "SLG で使ったResource解放{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     50376,
+     50384
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16b448",
+  "offset": 1487944,
+  "max": 51,
+  "encoding": "cp932",
+  "jp": "(PhaseActionSingle) %dPのユニット%sを(%d,%d)に移動{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     59344,
+     59368
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16b47c",
+  "offset": 1487996,
+  "max": 51,
+  "encoding": "cp932",
+  "jp": "PhaseActionMove 現在位置と変化が無いので移動を省略{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     59452,
+     59460
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16b4f4",
+  "offset": 1488116,
+  "max": 35,
+  "encoding": "cp932",
+  "jp": "%dP %s が %sを攻撃します(Parts=%d){lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     60180,
+     60188
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16b5a8",
+  "offset": 1488296,
+  "max": 21,
+  "encoding": "cp932",
+  "jp": "ループサウンド１再生{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     64804,
+     64812
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16b5c0",
+  "offset": 1488320,
+  "max": 20,
+  "encoding": "cp932",
+  "jp": "ループサウンド2再生{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     64792,
+     64856
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16b690",
+  "offset": 1488528,
+  "max": 28,
+  "encoding": "cp932",
+  "jp": "攻撃する場所を選んでください",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     71268,
+     71292
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16b6b0",
+  "offset": 1488560,
+  "max": 20,
+  "encoding": "cp932",
+  "jp": "対戦相手が選択中です",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     71952,
+     71972
+    ],
+    [
+     73324,
+     73344
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16b6c8",
+  "offset": 1488584,
+  "max": 21,
+  "encoding": "cp932",
+  "jp": "カウンター選択不可能{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     72128,
+     72136
+    ],
+    [
+     72932,
+     72940
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16b6e0",
+  "offset": 1488608,
+  "max": 20,
+  "encoding": "cp932",
+  "jp": "カウンターしますか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     72208,
+     72228
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16b768",
+  "offset": 1488744,
+  "max": 28,
+  "encoding": "cp932",
+  "jp": "使用可能なスキルがありません",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     75384,
+     75404
+    ],
+    [
+     75600,
+     75620
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16b7d0",
+  "offset": 1488848,
+  "max": 26,
+  "encoding": "cp932",
+  "jp": "対戦相手がスキル選択中です",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     76300,
+     76320
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16b7ec",
+  "offset": 1488876,
+  "max": 36,
+  "encoding": "cp932",
+  "jp": "スキル実行に必要な集中力がありません",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     76864,
+     76868
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16b814",
+  "offset": 1488916,
+  "max": 28,
+  "encoding": "cp932",
+  "jp": "このスキルは封印されています",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     76872,
+     76880
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16b834",
+  "offset": 1488948,
+  "max": 28,
+  "encoding": "cp932",
+  "jp": "戦闘中には使えないスキルです",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     76884,
+     76888
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16b854",
+  "offset": 1488980,
+  "max": 30,
+  "encoding": "cp932",
+  "jp": "攻撃を受けた時専用のスキルです",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     76896,
+     76912
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16b95c",
+  "offset": 1489244,
+  "max": 34,
+  "encoding": "cp932",
+  "jp": "着替えさせる生徒を選択してください",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     80528,
+     80548
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16b980",
+  "offset": 1489280,
+  "max": 26,
+  "encoding": "cp932",
+  "jp": "この生徒でよろしいですか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     82384,
+     82396
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16b99c",
+  "offset": 1489308,
+  "max": 40,
+  "encoding": "cp932",
+  "jp": "着替え中に新たな装備アイテムは使えません",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     82804,
+     82824
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16b9c8",
+  "offset": 1489352,
+  "max": 32,
+  "encoding": "cp932",
+  "jp": "既にその場所には装備品があります",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     82844,
+     82864
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16b9ec",
+  "offset": 1489388,
+  "max": 34,
+  "encoding": "cp932",
+  "jp": "敵に対して装備することはできません",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     82884,
+     82904
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16ba10",
+  "offset": 1489424,
+  "max": 30,
+  "encoding": "cp932",
+  "jp": "着替えることができない状態です",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     82924,
+     82944
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16ba30",
+  "offset": 1489456,
+  "max": 38,
+  "encoding": "cp932",
+  "jp": "このアイテムの使用先を選択してください",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     84172,
+     84192
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16ba9c",
+  "offset": 1489564,
+  "max": 30,
+  "encoding": "cp932",
+  "jp": "攻撃範囲内にリーダーがいません",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     86652,
+     86672
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16babc",
+  "offset": 1489596,
+  "max": 38,
+  "encoding": "cp932",
+  "jp": "このアイテムを使用してよろしいですか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     87284,
+     87320
+    ],
+    [
+     87308,
+     87320
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16bae4",
+  "offset": 1489636,
+  "max": 22,
+  "encoding": "cp932",
+  "jp": "これでよろしいですか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     87292,
+     87712
+    ],
+    [
+     87304,
+     87712
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16bc1c",
+  "offset": 1489948,
+  "max": 36,
+  "encoding": "cp932",
+  "jp": "左右どちらかのカードを選んでください",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     93032,
+     93052
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16bc80",
+  "offset": 1490048,
+  "max": 31,
+  "encoding": "cp932",
+  "jp": "敵のデッキ設定 キャラクタ%d:%s{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     96812,
+     96816
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16bd04",
+  "offset": 1490180,
+  "max": 16,
+  "encoding": "cp932",
+  "jp": "リーダーへの攻撃",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     99116,
+     99136
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16bd4c",
+  "offset": 1490252,
+  "max": 17,
+  "encoding": "cp932",
+  "jp": "経験値を追加 %d {lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     100168,
+     100180
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16bd60",
+  "offset": 1490272,
+  "max": 25,
+  "encoding": "cp932",
+  "jp": "%dP リーダーライフ残り%d{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     100188,
+     100196
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16bd84",
+  "offset": 1490308,
+  "max": 26,
+  "encoding": "cp932",
+  "jp": "%dPのリーダーフェイズ開始{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     100576,
+     100584
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16bde4",
+  "offset": 1490404,
+  "max": 12,
+  "encoding": "cp932",
+  "jp": "アイテム使用",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     101616,
+     101632
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16bdf4",
+  "offset": 1490420,
+  "max": 8,
+  "encoding": "cp932",
+  "jp": "行動終了",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     101636,
+     101652
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16be00",
+  "offset": 1490432,
+  "max": 14,
+  "encoding": "cp932",
+  "jp": "終了しますか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     101904,
+     101916
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16be10",
+  "offset": 1490448,
+  "max": 22,
+  "encoding": "cp932",
+  "jp": "アイテムを使いますか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     103592,
+     103604
+    ],
+    [
+     105580,
+     105592
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16be28",
+  "offset": 1490472,
+  "max": 28,
+  "encoding": "cp932",
+  "jp": "%dPの手札使用が終わりました{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     107732,
+     107740
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16be48",
+  "offset": 1490504,
+  "max": 24,
+  "encoding": "cp932",
+  "jp": "%dPのリーダーを移動開始{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     107860,
+     107868
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16be64",
+  "offset": 1490532,
+  "max": 28,
+  "encoding": "cp932",
+  "jp": "対戦相手がリーダー移動中です",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     107956,
+     107976
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16be84",
+  "offset": 1490564,
+  "max": 24,
+  "encoding": "cp932",
+  "jp": "移動先を指定してください",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     108156,
+     108176
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16bea0",
+  "offset": 1490592,
+  "max": 20,
+  "encoding": "cp932",
+  "jp": "対戦相手が選択中です",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     109404,
+     109424
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16beb8",
+  "offset": 1490616,
+  "max": 47,
+  "encoding": "cp932",
+  "jp": "対戦相手がリーダーフェイズで何かを決定しました{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     109640,
+     109648
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16bee8",
+  "offset": 1490664,
+  "max": 26,
+  "encoding": "cp932",
+  "jp": "%dPのリーダーフェイズ終了{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     109900,
+     109908
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16bf04",
+  "offset": 1490692,
+  "max": 20,
+  "encoding": "cp932",
+  "jp": "必要なIPがありません",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     111376,
+     111396
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16bfa8",
+  "offset": 1490856,
+  "max": 21,
+  "encoding": "cp932",
+  "jp": "移動設定フェイズ終了{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     111896,
+     111904
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c020",
+  "offset": 1490976,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "移動",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715072
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c028",
+  "offset": 1490984,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "攻撃",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715076
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c030",
+  "offset": 1490992,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "スキル",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715080
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c038",
+  "offset": 1491000,
+  "max": 8,
+  "encoding": "cp932",
+  "jp": "行動終了",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715084
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c044",
+  "offset": 1491012,
+  "max": 23,
+  "encoding": "cp932",
+  "jp": "%sのキャラクタフェイズ{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     113520,
+     113532
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c0a0",
+  "offset": 1491104,
+  "max": 17,
+  "encoding": "cp932",
+  "jp": "%sの行動選択開始{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     115400,
+     115408
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c0b4",
+  "offset": 1491124,
+  "max": 10,
+  "encoding": "cp932",
+  "jp": "%s を選択{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     115904,
+     115912
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c0c0",
+  "offset": 1491136,
+  "max": 24,
+  "encoding": "cp932",
+  "jp": "移動先を指定してください",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     116184,
+     116204
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c0dc",
+  "offset": 1491164,
+  "max": 32,
+  "encoding": "cp932",
+  "jp": "対象となるスキルを選んでください",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     118440,
+     118460
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c100",
+  "offset": 1491200,
+  "max": 18,
+  "encoding": "cp932",
+  "jp": "スキルがありません",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     118564,
+     118584
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c114",
+  "offset": 1491220,
+  "max": 26,
+  "encoding": "cp932",
+  "jp": "攻撃しなくてもいいですか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     120480,
+     120504
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c130",
+  "offset": 1491248,
+  "max": 28,
+  "encoding": "cp932",
+  "jp": "戦闘中にのみ使えるスキルです",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     123568,
+     123588
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c150",
+  "offset": 1491280,
+  "max": 36,
+  "encoding": "cp932",
+  "jp": "スキル実行に必要な集中力がありません",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     123704,
+     123724
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c178",
+  "offset": 1491320,
+  "max": 36,
+  "encoding": "cp932",
+  "jp": "攻撃したターンには使えないスキルです",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     123840,
+     123860
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c1a0",
+  "offset": 1491360,
+  "max": 28,
+  "encoding": "cp932",
+  "jp": "このスキルは封印されています",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     123976,
+     123996
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c1c0",
+  "offset": 1491392,
+  "max": 20,
+  "encoding": "cp932",
+  "jp": "対象を選んでください",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     124324,
+     124344
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c1d8",
+  "offset": 1491416,
+  "max": 28,
+  "encoding": "cp932",
+  "jp": "攻撃する相手を選んでください",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     125032,
+     125052
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c2c4",
+  "offset": 1491652,
+  "max": 34,
+  "encoding": "cp932",
+  "jp": "%dP (%d,%d)にはユニットがいません{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     126156,
+     126168
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c2e8",
+  "offset": 1491688,
+  "max": 32,
+  "encoding": "cp932",
+  "jp": "%dP (%d,%d)のユニットを表示開始{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     126252,
+     126268
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c370",
+  "offset": 1491824,
+  "max": 22,
+  "encoding": "cp932",
+  "jp": "スキルを持っていません",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     127380,
+     127400
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c398",
+  "offset": 1491864,
+  "max": 16,
+  "encoding": "cp932",
+  "jp": "残り%dターンです",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     129620,
+     129632
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c410",
+  "offset": 1491984,
+  "max": 12,
+  "encoding": "cp932",
+  "jp": "ユニット配置",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     130832,
+     130856
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c440",
+  "offset": 1492032,
+  "max": 19,
+  "encoding": "cp932",
+  "jp": "ローテーション開始{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     131660,
+     131668
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c498",
+  "offset": 1492120,
+  "max": 27,
+  "encoding": "cp932",
+  "jp": "ターゲットランダム選出開始{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     133060,
+     133104
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c4b4",
+  "offset": 1492148,
+  "max": 28,
+  "encoding": "cp932",
+  "jp": "ランダム候補に%dPの%sを追加{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     133108,
+     133120
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c4d4",
+  "offset": 1492180,
+  "max": 58,
+  "encoding": "cp932",
+  "jp": "ターゲットランダム選出失敗 誰も条件に当てはまっていません{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     133244,
+     133252
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c510",
+  "offset": 1492240,
+  "max": 31,
+  "encoding": "cp932",
+  "jp": "ターゲットランダム選出終了=>%s{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     133324,
+     133328
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c530",
+  "offset": 1492272,
+  "max": 36,
+  "encoding": "cp932",
+  "jp": "%s RunTiming 発動失敗！ State = %d {lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     133828,
+     133892
+    ],
+    [
+     133880,
+     133892
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c558",
+  "offset": 1492312,
+  "max": 24,
+  "encoding": "cp932",
+  "jp": "%s RunTiming 発動！ %d {lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     133832,
+     133844
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c574",
+  "offset": 1492340,
+  "max": 55,
+  "encoding": "cp932",
+  "jp": "暗殺の劇毒の発生確率増加量取得 %dPは対象じゃありません{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     136256,
+     136272
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c5d8",
+  "offset": 1492440,
+  "max": 27,
+  "encoding": "cp932",
+  "jp": "フィールド特技：ループ開始{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     137340,
+     137348
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c5f4",
+  "offset": 1492468,
+  "max": 34,
+  "encoding": "cp932",
+  "jp": "フィールド特技 RunBeforeEffect %d{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     137544,
+     137552
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c618",
+  "offset": 1492504,
+  "max": 28,
+  "encoding": "cp932",
+  "jp": "フィールド特技 RunTiming %d{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     137648,
+     137656
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c65c",
+  "offset": 1492572,
+  "max": 49,
+  "encoding": "cp932",
+  "jp": "%dP のカード補充枚数を%d枚追加して%d枚にしました{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     140300,
+     140308
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c6c0",
+  "offset": 1492672,
+  "max": 15,
+  "encoding": "cp932",
+  "jp": "スキル%dを封印{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     142240,
+     142244
+    ],
+    [
+     142620,
+     142632
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c780",
+  "offset": 1492864,
+  "max": 54,
+  "encoding": "cp932",
+  "jp": "%sのパラメータを設定 Life=%d, Attack = %d, Defence=%d{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     147512,
+     147516
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c7b8",
+  "offset": 1492920,
+  "max": 31,
+  "encoding": "cp932",
+  "jp": "%dP の通信用の初期化を行います{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     147764,
+     147776
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c7d8",
+  "offset": 1492952,
+  "max": 25,
+  "encoding": "cp932",
+  "jp": "[%d]キャラクタ %s を追加{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     147784,
+     147804
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c7f4",
+  "offset": 1492980,
+  "max": 29,
+  "encoding": "cp932",
+  "jp": "[%d]アイテムor装備 %s を追加{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     147916,
+     147928
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c814",
+  "offset": 1493012,
+  "max": 29,
+  "encoding": "cp932",
+  "jp": "%dP の通常の初期化を行います{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     148044,
+     148052
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c834",
+  "offset": 1493044,
+  "max": 27,
+  "encoding": "cp932",
+  "jp": "%s を %dP のリーダーに設定{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     152136,
+     152156
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c850",
+  "offset": 1493072,
+  "max": 29,
+  "encoding": "cp932",
+  "jp": "SlgDeck デッキシャッフル %dP{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     152368,
+     152384
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c870",
+  "offset": 1493104,
+  "max": 27,
+  "encoding": "cp932",
+  "jp": "イベントカードコマンド送信{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     154360,
+     154372
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c88c",
+  "offset": 1493132,
+  "max": 12,
+  "encoding": "cp932",
+  "jp": "手札補充 %s{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     156720,
+     156728
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c89c",
+  "offset": 1493148,
+  "max": 9,
+  "encoding": "cp932",
+  "jp": "補充失敗{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     156844,
+     156856
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16c8a8",
+  "offset": 1493160,
+  "max": 26,
+  "encoding": "cp932",
+  "jp": "%dPの%sを捨て札(index=%d){lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     156976,
+     156992
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16cfe4",
+  "offset": 1495012,
+  "max": 27,
+  "encoding": "cp932",
+  "jp": "計略対象決定(%s) Type = %d{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     158084,
+     158092
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d000",
+  "offset": 1495040,
+  "max": 31,
+  "encoding": "cp932",
+  "jp": "ユニット単体計略の対象に設定%s{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     158256,
+     158268
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d020",
+  "offset": 1495072,
+  "max": 31,
+  "encoding": "cp932",
+  "jp": "ユニット単体計略の対象に追加%s{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     158296,
+     158312
+    ],
+    [
+     158548,
+     158556
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d040",
+  "offset": 1495104,
+  "max": 18,
+  "encoding": "cp932",
+  "jp": "%s の攻撃力を増減{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     160068,
+     160076
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d054",
+  "offset": 1495124,
+  "max": 18,
+  "encoding": "cp932",
+  "jp": "%s の防御力を増減{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     160236,
+     160256
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d068",
+  "offset": 1495144,
+  "max": 25,
+  "encoding": "cp932",
+  "jp": "リーダーのライフを%d回復{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     160804,
+     160812
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d084",
+  "offset": 1495172,
+  "max": 16,
+  "encoding": "cp932",
+  "jp": "%dPの手札を補充{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     161004,
+     161028
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d098",
+  "offset": 1495192,
+  "max": 26,
+  "encoding": "cp932",
+  "jp": "%s と %s の位置を入れ替え{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     163252,
+     163260
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d0b4",
+  "offset": 1495220,
+  "max": 28,
+  "encoding": "cp932",
+  "jp": "%s と %s の着替えを入れ替え{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     164116,
+     164124
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d0d4",
+  "offset": 1495252,
+  "max": 12,
+  "encoding": "cp932",
+  "jp": "失敗しました",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     165656,
+     165676
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d0e4",
+  "offset": 1495268,
+  "max": 42,
+  "encoding": "cp932",
+  "jp": "%dP 反計ID %d(cardNo:%d %s)の特殊効果発動{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     169604,
+     169612
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d110",
+  "offset": 1495312,
+  "max": 29,
+  "encoding": "cp932",
+  "jp": "反計%d(ID:%d) により計略停止{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     169764,
+     169776
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d130",
+  "offset": 1495344,
+  "max": 33,
+  "encoding": "cp932",
+  "jp": "カード番号%dを反計で停止しました{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     170020,
+     170032
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d154",
+  "offset": 1495380,
+  "max": 28,
+  "encoding": "cp932",
+  "jp": "計略%sを実行(LocalIndex=%d){lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     169988,
+     169996
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d174",
+  "offset": 1495412,
+  "max": 41,
+  "encoding": "cp932",
+  "jp": "%dP 計略 %s 座標１(%d,%d) 座標２ (%d,%d){lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     170168,
+     170172
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d1b8",
+  "offset": 1495480,
+  "max": 47,
+  "encoding": "cp932",
+  "jp": "対象となる武将がいないため、計略%sの発動失敗!!{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     170324,
+     170400
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d2a8",
+  "offset": 1495720,
+  "max": 15,
+  "encoding": "cp932",
+  "jp": "反計登録失敗？{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     172680,
+     172692
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d2b8",
+  "offset": 1495736,
+  "max": 30,
+  "encoding": "cp932",
+  "jp": "%d は反計停止で反計使えません{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     172988,
+     172996
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d2d8",
+  "offset": 1495768,
+  "max": 26,
+  "encoding": "cp932",
+  "jp": "%d は看破で反計使えません{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     172960,
+     172968
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d2f4",
+  "offset": 1495796,
+  "max": 40,
+  "encoding": "cp932",
+  "jp": "%d は反計停止がないので反計使用できます{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     172956,
+     173020
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d358",
+  "offset": 1495896,
+  "max": 14,
+  "encoding": "cp932",
+  "jp": "%sを使いました",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     179776,
+     179780
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d368",
+  "offset": 1495912,
+  "max": 37,
+  "encoding": "cp932",
+  "jp": "%sに装備品%sを装備しました _parts=%d{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     180468,
+     180484
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d390",
+  "offset": 1495952,
+  "max": 25,
+  "encoding": "cp932",
+  "jp": "%sに%dの属性がつきました{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     180564,
+     180572
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d3ac",
+  "offset": 1495980,
+  "max": 50,
+  "encoding": "cp932",
+  "jp": "%sに装備品%sを装備予約しました _parts=%d, Turn=%d{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     180708,
+     180724
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d414",
+  "offset": 1496084,
+  "max": 29,
+  "encoding": "cp932",
+  "jp": "%sのグッドコーデが消えました{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     185448,
+     185460
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d434",
+  "offset": 1496116,
+  "max": 35,
+  "encoding": "cp932",
+  "jp": "%sにグッドコーデ(%s)が発動しました{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     185528,
+     185540
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d458",
+  "offset": 1496152,
+  "max": 25,
+  "encoding": "cp932",
+  "jp": "%sの着替えが終わりました{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     190644,
+     190652
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d4b0",
+  "offset": 1496240,
+  "max": 42,
+  "encoding": "cp932",
+  "jp": "%s は無効な装備箇所 %d が設定されています{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     199172,
+     199180
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d4dc",
+  "offset": 1496284,
+  "max": 20,
+  "encoding": "cp932",
+  "jp": "寝返り：謎の失敗:%d{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     205784,
+     205792
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d4f4",
+  "offset": 1496308,
+  "max": 37,
+  "encoding": "cp932",
+  "jp": "着替え中ユニットの寝返り FileID = %d{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     205896,
+     205912
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d51c",
+  "offset": 1496348,
+  "max": 25,
+  "encoding": "cp932",
+  "jp": "%sの座標を(%d,%d)に変更){lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     206384,
+     206396
+    ],
+    [
+     206464,
+     206476
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d57c",
+  "offset": 1496444,
+  "max": 22,
+  "encoding": "cp932",
+  "jp": "決着：%dPリーダーキル{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     210536,
+     210576
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d594",
+  "offset": 1496468,
+  "max": 15,
+  "encoding": "cp932",
+  "jp": "決着：味方全滅{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     210792,
+     210836
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d5a4",
+  "offset": 1496484,
+  "max": 35,
+  "encoding": "cp932",
+  "jp": "%sは消費アイテムでは無いのでスルー{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     211796,
+     211800
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d5c8",
+  "offset": 1496520,
+  "max": 17,
+  "encoding": "cp932",
+  "jp": "%sを消費しました{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     211804,
+     211812
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d630",
+  "offset": 1496624,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "攻撃",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715280
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d728",
+  "offset": 1496872,
+  "max": 49,
+  "encoding": "cp932",
+  "jp": "%sのアイドルモーションがState:%dで中断されました{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     221400,
+     221408
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d780",
+  "offset": 1496960,
+  "max": 18,
+  "encoding": "cp932",
+  "jp": "@c1予想ダメージ %d",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     226180,
+     226212
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d948",
+  "offset": 1497416,
+  "max": 22,
+  "encoding": "cp932",
+  "jp": "スキル選択を終了します",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     241604,
+     241624
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16d960",
+  "offset": 1497440,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "決定",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     243788,
+     243816
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16e208",
+  "offset": 1499656,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "決定",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     264480,
+     264492
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16e3f8",
+  "offset": 1500152,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "決定",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715352
+    ],
+    [
+     1715412
+    ],
+    [
+     1715432
+    ],
+    [
+     1715452
+    ],
+    [
+     1715472
+    ],
+    [
+     1715512
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16e400",
+  "offset": 1500160,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "調査",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715356
+    ],
+    [
+     1715436
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16e408",
+  "offset": 1500168,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "戻る",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715376
+    ],
+    [
+     1715456
+    ],
+    [
+     1715476
+    ],
+    [
+     1715516
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:16e410",
+  "offset": 1500176,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "詳細",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715384
+    ],
+    [
+     1715424
+    ],
+    [
+     1715524
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:171e14",
+  "offset": 1515028,
+  "max": 8,
+  "encoding": "cp932",
+  "jp": "%sを使用",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     350184,
+     350200
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1721e0",
+  "offset": 1516000,
+  "max": 31,
+  "encoding": "cp932",
+  "jp": "泣け！わめけ！{lf}そして…死ね！！",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715616
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172200",
+  "offset": 1516032,
+  "max": 14,
+  "encoding": "cp932",
+  "jp": "修正してやる！",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715620
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172210",
+  "offset": 1516048,
+  "max": 18,
+  "encoding": "cp932",
+  "jp": "これは主人公の分！",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715624
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172324",
+  "offset": 1516324,
+  "max": 38,
+  "encoding": "cp932",
+  "jp": "%dPの攻撃をカウンター失敗攻撃にします{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     379608,
+     379612
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:17237c",
+  "offset": 1516412,
+  "max": 26,
+  "encoding": "cp932",
+  "jp": "平成生まれはダテじゃない！",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     382656,
+     382732
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1723a8",
+  "offset": 1516456,
+  "max": 81,
+  "encoding": "cp932",
+  "jp": "GetBtlSkillTargetParam で取得する場合、TARGET_SELF_ENEMYは使えません(SkillID=%d){lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     392268,
+     392272
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1723fc",
+  "offset": 1516540,
+  "max": 74,
+  "encoding": "cp932",
+  "jp": "GetBtlSkillTargetParam で取得する場合、Targetに%dは使えません(SkillID=%d){lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     392212,
+     392216
+    ],
+    [
+     392264,
+     392216
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1724f4",
+  "offset": 1516788,
+  "max": 19,
+  "encoding": "cp932",
+  "jp": "%s 発動チェック...{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     396184,
+     396196
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172508",
+  "offset": 1516808,
+  "max": 36,
+  "encoding": "cp932",
+  "jp": "%s 条件を満たしていないので発動失敗{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     396336,
+     396340
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172530",
+  "offset": 1516848,
+  "max": 16,
+  "encoding": "cp932",
+  "jp": "%s 発動しました{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     396464,
+     396468
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172634",
+  "offset": 1517108,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "攻撃系",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715696
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:17263c",
+  "offset": 1517116,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "補助系",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715700
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172644",
+  "offset": 1517124,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "回復系",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715704
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:17264c",
+  "offset": 1517132,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "換金系",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715708
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172708",
+  "offset": 1517320,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "全体",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715720
+    ],
+    [
+     1715768
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172710",
+  "offset": 1517328,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "セット",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715724
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172718",
+  "offset": 1517336,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "購入",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715728
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172720",
+  "offset": 1517344,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "売却",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715732
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172728",
+  "offset": 1517352,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "ソート",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715736
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172730",
+  "offset": 1517360,
+  "max": 8,
+  "encoding": "cp932",
+  "jp": "五十音順",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715740
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:17273c",
+  "offset": 1517372,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "番号順",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715744
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172744",
+  "offset": 1517380,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "属性",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715748
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:17274c",
+  "offset": 1517388,
+  "max": 8,
+  "encoding": "cp932",
+  "jp": "コスト順",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715752
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172758",
+  "offset": 1517400,
+  "max": 7,
+  "encoding": "cp932",
+  "jp": "DT/IP順",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715756
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172760",
+  "offset": 1517408,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "価格",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715760
+    ],
+    [
+     1715820
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172768",
+  "offset": 1517416,
+  "max": 10,
+  "encoding": "cp932",
+  "jp": "フィルター",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715764
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172774",
+  "offset": 1517428,
+  "max": 8,
+  "encoding": "cp932",
+  "jp": "アクセ上",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715772
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172780",
+  "offset": 1517440,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "上服",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715776
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172788",
+  "offset": 1517448,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "下服",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715780
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172790",
+  "offset": 1517456,
+  "max": 8,
+  "encoding": "cp932",
+  "jp": "アクセ下",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715784
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:17279c",
+  "offset": 1517468,
+  "max": 8,
+  "encoding": "cp932",
+  "jp": "アイテム",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715788
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1727a8",
+  "offset": 1517480,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "コスト",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715792
+    ],
+    [
+     1715808
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1727b8",
+  "offset": 1517496,
+  "max": 15,
+  "encoding": "cp932",
+  "jp": "装備数 / 所持数",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715800
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1727c8",
+  "offset": 1517512,
+  "max": 10,
+  "encoding": "cp932",
+  "jp": "小計コスト",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715804
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1727d4",
+  "offset": 1517524,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "所持数",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715816
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172818",
+  "offset": 1517592,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "決定",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715824
+    ],
+    [
+     1715872
+    ],
+    [
+     1715920
+    ],
+    [
+     1715944
+    ],
+    [
+     1715992
+    ],
+    [
+     1716016
+    ],
+    [
+     1716040
+    ],
+    [
+     1716088
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172824",
+  "offset": 1517604,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "戻る",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715848
+    ],
+    [
+     1715876
+    ],
+    [
+     1715924
+    ],
+    [
+     1715948
+    ],
+    [
+     1715972
+    ],
+    [
+     1715996
+    ],
+    [
+     1716020
+    ],
+    [
+     1716044
+    ],
+    [
+     1716068
+    ],
+    [
+     1716092
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:17282c",
+  "offset": 1517612,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "次へ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715896
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172834",
+  "offset": 1517620,
+  "max": 8,
+  "encoding": "cp932",
+  "jp": "メニュー",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715928
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172840",
+  "offset": 1517632,
+  "max": 12,
+  "encoding": "cp932",
+  "jp": "パック名変更",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715952
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172850",
+  "offset": 1517648,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "追加",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715968
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172858",
+  "offset": 1517656,
+  "max": 12,
+  "encoding": "cp932",
+  "jp": "詳細情報表示",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715976
+    ],
+    [
+     1716000
+    ],
+    [
+     1716048
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172868",
+  "offset": 1517672,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "解除",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715980
+    ],
+    [
+     1716096
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172870",
+  "offset": 1517680,
+  "max": 12,
+  "encoding": "cp932",
+  "jp": "タブ切り替え",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715984
+    ],
+    [
+     1716052
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172880",
+  "offset": 1517696,
+  "max": 17,
+  "encoding": "cp932",
+  "jp": "ソート/フィルター",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1715988
+    ],
+    [
+     1716004
+    ],
+    [
+     1716056
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172894",
+  "offset": 1517716,
+  "max": 18,
+  "encoding": "cp932",
+  "jp": "テキストプレビュー",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716024
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1728a8",
+  "offset": 1517736,
+  "max": 8,
+  "encoding": "cp932",
+  "jp": "選択終了",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716064
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1728b4",
+  "offset": 1517748,
+  "max": 10,
+  "encoding": "cp932",
+  "jp": "スキル選択",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716072
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1728c0",
+  "offset": 1517760,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "選択",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716076
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1728c8",
+  "offset": 1517768,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "一学期",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716112
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1728d0",
+  "offset": 1517776,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "二学期",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716116
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1728d8",
+  "offset": 1517784,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "三学期",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716120
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172950",
+  "offset": 1517904,
+  "max": 91,
+  "encoding": "utf-8",
+  "jp": "記録メディアの容量を空けるために{lf}セーブデータを削除しますか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     418196,
+     418216
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172a20",
+  "offset": 1518112,
+  "max": 8,
+  "encoding": "cp932",
+  "jp": "通信画面",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716128
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172a2c",
+  "offset": 1518124,
+  "max": 10,
+  "encoding": "cp932",
+  "jp": "アドホック",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716132
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172a38",
+  "offset": 1518136,
+  "max": 22,
+  "encoding": "cp932",
+  "jp": "インフラストラクチャー",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716136
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172a50",
+  "offset": 1518160,
+  "max": 14,
+  "encoding": "cp932",
+  "jp": "アドホック対戦",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716140
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172a60",
+  "offset": 1518176,
+  "max": 26,
+  "encoding": "cp932",
+  "jp": "インフラストラクチャー対戦",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716144
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172a7c",
+  "offset": 1518204,
+  "max": 10,
+  "encoding": "cp932",
+  "jp": "カード交換",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716148
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172a88",
+  "offset": 1518216,
+  "max": 8,
+  "encoding": "cp932",
+  "jp": "部屋選択",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716152
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172a94",
+  "offset": 1518228,
+  "max": 43,
+  "encoding": "cp932",
+  "jp": "@c1ネットワークに接続します{lf}よろしいですか?",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716156
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172ac0",
+  "offset": 1518272,
+  "max": 46,
+  "encoding": "cp932",
+  "jp": "@c1%s{lf}{lf}このプレイヤーと接続してよろしいですか?",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716160
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172af0",
+  "offset": 1518320,
+  "max": 30,
+  "encoding": "cp932",
+  "jp": "子機の入室を待っています・・・",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716164
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172b10",
+  "offset": 1518352,
+  "max": 24,
+  "encoding": "cp932",
+  "jp": "接続エラーが発生しました",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716168
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172b2c",
+  "offset": 1518380,
+  "max": 30,
+  "encoding": "cp932",
+  "jp": "親機により通信を切断されました",
+  "en": "",
+  "status": "new",
+  "notes": "Check indexed accesses before moving or modifying",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716172
+    ]
+   ],
+   "21": [
+    [
+     72932,
+     72976
+    ],
+    [
+     72932,
+     73004
+    ],
+    [
+     75384,
+     75468
+    ],
+    [
+     75600,
+     75732
+    ],
+    [
+     75600,
+     75832
+    ],
+    [
+     75600,
+     75872
+    ],
+    [
+     75600,
+     75892
+    ]
+   ],
+   "22": [
+    [
+     96812,
+     97040
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172be8",
+  "offset": 1518568,
+  "max": 46,
+  "encoding": "cp932",
+  "jp": "@c1%s{lf}{lf}このプレイヤーと接続してよろしいですか?",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716176
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172c18",
+  "offset": 1518616,
+  "max": 33,
+  "encoding": "cp932",
+  "jp": "@c1子機の入室を待っています・・・",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716180
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172c3c",
+  "offset": 1518652,
+  "max": 27,
+  "encoding": "cp932",
+  "jp": "@c1接続エラーが発生しました",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716184
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172c58",
+  "offset": 1518680,
+  "max": 33,
+  "encoding": "cp932",
+  "jp": "@c1親機により通信を切断されました",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716188
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172c7c",
+  "offset": 1518716,
+  "max": 8,
+  "encoding": "cp932",
+  "jp": "IP Max40",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716192
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172c88",
+  "offset": 1518728,
+  "max": 8,
+  "encoding": "cp932",
+  "jp": "IP Max80",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716196
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172c94",
+  "offset": 1518740,
+  "max": 8,
+  "encoding": "cp932",
+  "jp": "40 Start",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716200
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172ca0",
+  "offset": 1518752,
+  "max": 11,
+  "encoding": "cp932",
+  "jp": "Lv Limit 10",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716204
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172cac",
+  "offset": 1518764,
+  "max": 11,
+  "encoding": "cp932",
+  "jp": "Lv Limit 20",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716208
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172cb8",
+  "offset": 1518776,
+  "max": 13,
+  "encoding": "cp932",
+  "jp": "Lv Limit None",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716212
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172cc8",
+  "offset": 1518792,
+  "max": 11,
+  "encoding": "cp932",
+  "jp": "Item Use On",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716216
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172cd4",
+  "offset": 1518804,
+  "max": 12,
+  "encoding": "cp932",
+  "jp": "Item Use Off",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716220
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172d44",
+  "offset": 1518916,
+  "max": 43,
+  "encoding": "cp932",
+  "jp": "ネットワークに接続します。{lf}よろしいですか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716228
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172d70",
+  "offset": 1518960,
+  "max": 69,
+  "encoding": "cp932",
+  "jp": "PlayStation@p10(R)@p15Network への{lf}サインインがキャンセルされました。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716232
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172db8",
+  "offset": 1519032,
+  "max": 26,
+  "encoding": "cp932",
+  "jp": "サーバーに接続しています。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716236
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172dd4",
+  "offset": 1519060,
+  "max": 34,
+  "encoding": "cp932",
+  "jp": "マッチングサーバーの接続エラーです",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716240
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172df8",
+  "offset": 1519096,
+  "max": 30,
+  "encoding": "cp932",
+  "jp": "対戦相手の入室を待っています。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716244
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172e18",
+  "offset": 1519128,
+  "max": 30,
+  "encoding": "cp932",
+  "jp": "対戦相手の応答を待っています。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716248
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172e38",
+  "offset": 1519160,
+  "max": 28,
+  "encoding": "cp932",
+  "jp": "{lf}@c0この相手と対戦しますか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716252
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172e58",
+  "offset": 1519192,
+  "max": 32,
+  "encoding": "cp932",
+  "jp": "対戦相手との通信が切断しました。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716256
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172e7c",
+  "offset": 1519228,
+  "max": 113,
+  "encoding": "cp932",
+  "jp": "ご利用のPlayStation@p10(R)@p15Network の{lf}アカウントは使用者年齢制限が{lf}設定されています。{lf}接続する事ができません。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716264
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172ef0",
+  "offset": 1519344,
+  "max": 26,
+  "encoding": "cp932",
+  "jp": "参加可能な部屋はありません",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716268
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172f0c",
+  "offset": 1519372,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "決定",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716272
+    ],
+    [
+     1716352
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172f14",
+  "offset": 1519380,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "戻る",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716276
+    ],
+    [
+     1716292
+    ],
+    [
+     1716332
+    ],
+    [
+     1716356
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172f1c",
+  "offset": 1519388,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "退室",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716312
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172f24",
+  "offset": 1519396,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "再検索",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716336
+    ],
+    [
+     1716360
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:172f80",
+  "offset": 1519488,
+  "max": 8,
+  "encoding": "cp932",
+  "jp": "通信対戦",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     430556,
+     430564
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1730e0",
+  "offset": 1519840,
+  "max": 31,
+  "encoding": "cp932",
+  "jp": "@c1対戦相手を待っています・・・",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716376
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:173100",
+  "offset": 1519872,
+  "max": 35,
+  "encoding": "cp932",
+  "jp": "@c1通信を切断します{lf}よろしいですか?",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716380
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:173124",
+  "offset": 1519908,
+  "max": 37,
+  "encoding": "cp932",
+  "jp": "@c1対戦相手により通信を切断されました",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716384
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:173328",
+  "offset": 1520424,
+  "max": 10,
+  "encoding": "cp932",
+  "jp": "学園モード",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716436
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:173334",
+  "offset": 1520436,
+  "max": 10,
+  "encoding": "cp932",
+  "jp": "オプション",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716440
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:173340",
+  "offset": 1520448,
+  "max": 45,
+  "encoding": "cp932",
+  "jp": "学園生活を送りバトルと恋愛を{lf}楽しむモードです",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716444
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:173370",
+  "offset": 1520496,
+  "max": 82,
+  "encoding": "cp932",
+  "jp": "データインストールやサウンドの{lf}ボリューム変更、テキストの表示速度{lf}の変更が行えます",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716448
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1733c4",
+  "offset": 1520580,
+  "max": 31,
+  "encoding": "cp932",
+  "jp": "@c1あなたの名字を入力して下さい",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716452
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1733e4",
+  "offset": 1520612,
+  "max": 31,
+  "encoding": "cp932",
+  "jp": "@c1あなたの名前を入力して下さい",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716456
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:173404",
+  "offset": 1520644,
+  "max": 41,
+  "encoding": "cp932",
+  "jp": "@c1%s　%s{lf}{lf}で開始します。よろしいですか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716460
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:173430",
+  "offset": 1520688,
+  "max": 97,
+  "encoding": "cp932",
+  "jp": "@c1タイトル画面に戻ると{lf}セーブしていない内容が全て失われます{lf}タイトル画面に戻ってよろしいですか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716464
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:173568",
+  "offset": 1521000,
+  "max": 48,
+  "encoding": "cp932",
+  "jp": "@c1選択したスキルを設定します。{lf}よろしいですか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716472
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:17359c",
+  "offset": 1521052,
+  "max": 33,
+  "encoding": "cp932",
+  "jp": "@c1このメンバーでよろしいですか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716476
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:173758",
+  "offset": 1521496,
+  "max": 10,
+  "encoding": "cp932",
+  "jp": "オプション",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716560
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:173764",
+  "offset": 1521508,
+  "max": 12,
+  "encoding": "cp932",
+  "jp": "サウンド設定",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716564
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:173774",
+  "offset": 1521524,
+  "max": 12,
+  "encoding": "cp932",
+  "jp": "テキスト設定",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716568
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:173784",
+  "offset": 1521540,
+  "max": 18,
+  "encoding": "cp932",
+  "jp": "データインストール",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716572
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:173798",
+  "offset": 1521560,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "ＯＮ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716576
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1737a0",
+  "offset": 1521568,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "ＯＦＦ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716580
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1737a8",
+  "offset": 1521576,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "ＢＧＭ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716584
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1737b0",
+  "offset": 1521584,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "ＳＥ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716588
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1737b8",
+  "offset": 1521592,
+  "max": 10,
+  "encoding": "cp932",
+  "jp": "ＶＯＩＣＥ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716592
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1737c4",
+  "offset": 1521604,
+  "max": 8,
+  "encoding": "cp932",
+  "jp": "スピード",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716596
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1737d0",
+  "offset": 1521616,
+  "max": 8,
+  "encoding": "cp932",
+  "jp": "一括表示",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716600
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1737dc",
+  "offset": 1521628,
+  "max": 45,
+  "encoding": "cp932",
+  "jp": "あいうえお　かきくけこ{lf}さしすせそ　たちつてと",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716604
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1738b0",
+  "offset": 1521840,
+  "max": 9,
+  "encoding": "cp932",
+  "jp": "@c1コスト",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716628
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1738bc",
+  "offset": 1521852,
+  "max": 15,
+  "encoding": "cp932",
+  "jp": "@c1メンバー選択",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716632
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1738cc",
+  "offset": 1521868,
+  "max": 48,
+  "encoding": "cp932",
+  "jp": "バトルに参加するメンバーを選択することが出来ます",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716636
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:173900",
+  "offset": 1521920,
+  "max": 22,
+  "encoding": "cp932",
+  "jp": "このパックを編集します",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716640
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:173918",
+  "offset": 1521944,
+  "max": 36,
+  "encoding": "cp932",
+  "jp": "このパックを使用してバトルを始めます",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716644
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:173940",
+  "offset": 1521984,
+  "max": 43,
+  "encoding": "cp932",
+  "jp": "@c1このパックを選択します。よろしいですか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716648
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:173a68",
+  "offset": 1522280,
+  "max": 2,
+  "encoding": "cp932",
+  "jp": "Ｘ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716768
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:173a6c",
+  "offset": 1522284,
+  "max": 10,
+  "encoding": "cp932",
+  "jp": "スキル習得",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716772
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:173b70",
+  "offset": 1522544,
+  "max": 7,
+  "encoding": "cp932",
+  "jp": "@c1＋%d",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     504296,
+     504328
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:173b78",
+  "offset": 1522552,
+  "max": 10,
+  "encoding": "cp932",
+  "jp": "合計コスト",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716776
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:173b84",
+  "offset": 1522564,
+  "max": 31,
+  "encoding": "cp932",
+  "jp": "@c1セットアップを終了しますか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716780
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:173ba4",
+  "offset": 1522596,
+  "max": 74,
+  "encoding": "cp932",
+  "jp": "@c1セットアップコストをオーバーしています。{lf}結果を保存せずに終了しますか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716784
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:173bf0",
+  "offset": 1522672,
+  "max": 46,
+  "encoding": "cp932",
+  "jp": "@c1このアイテムを使用します。{lf}よろしいですか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716788
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:173c30",
+  "offset": 1522736,
+  "max": 5,
+  "encoding": "cp932",
+  "jp": "@c1Ｘ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     506864,
+     506872
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:173d20",
+  "offset": 1522976,
+  "max": 13,
+  "encoding": "cp932",
+  "jp": "@c1はじめから",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716820
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:173d30",
+  "offset": 1522992,
+  "max": 13,
+  "encoding": "cp932",
+  "jp": "@c1つづきから",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1716824
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1744d8",
+  "offset": 1524952,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "セーブ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1717312
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1744e0",
+  "offset": 1524960,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "ロード",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1717316
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1744e8",
+  "offset": 1524968,
+  "max": 10,
+  "encoding": "cp932",
+  "jp": "オプション",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1717320
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1744f4",
+  "offset": 1524980,
+  "max": 10,
+  "encoding": "cp932",
+  "jp": "ゲーム終了",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1717324
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:174c6c",
+  "offset": 1526892,
+  "max": 97,
+  "encoding": "cp932",
+  "jp": "@c1タイトル画面に戻ると{lf}セーブしていない内容が全て失われます{lf}タイトル画面に戻ってよろしいですか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1717328
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:174cd0",
+  "offset": 1526992,
+  "max": 50,
+  "encoding": "cp932",
+  "jp": "@c1怪しげな雰囲気が・・・{lf}スクープの匂いがする！！",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1717332
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:174f80",
+  "offset": 1527680,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "所持金",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1717492
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:174f88",
+  "offset": 1527688,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "@c1\\",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1717496
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:174f90",
+  "offset": 1527696,
+  "max": 5,
+  "encoding": "cp932",
+  "jp": "@c1Ｘ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     546564,
+     546572
+    ],
+    [
+     1717500
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:174f98",
+  "offset": 1527704,
+  "max": 5,
+  "encoding": "cp932",
+  "jp": "@c1＝",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1717504
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1750d8",
+  "offset": 1528024,
+  "max": 37,
+  "encoding": "cp932",
+  "jp": "@c1空白文字のみの名前は使用できません",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     561952,
+     561976
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:175100",
+  "offset": 1528064,
+  "max": 31,
+  "encoding": "cp932",
+  "jp": "@c1不適切な表現が含まれています",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     562016,
+     562040
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:175f80",
+  "offset": 1531776,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "　　",
+  "en": "",
+  "status": "data",
+  "notes": "Fullwidth spacing constant",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     571564,
+     571584
+    ],
+    [
+     572564,
+     572584
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:175f90",
+  "offset": 1531792,
+  "max": 48,
+  "encoding": "utf-8",
+  "jp": "対戦相手との通信が切断しました。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     574104,
+     574120
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:176020",
+  "offset": 1531936,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "教　室",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721504
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:176028",
+  "offset": 1531944,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "屋　上",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721508
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:176030",
+  "offset": 1531952,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "校　庭",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721512
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:176038",
+  "offset": 1531960,
+  "max": 8,
+  "encoding": "cp932",
+  "jp": "校 舎 裏",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721516
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:176044",
+  "offset": 1531972,
+  "max": 10,
+  "encoding": "cp932",
+  "jp": "文化部校舎",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721520
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:176050",
+  "offset": 1531984,
+  "max": 8,
+  "encoding": "cp932",
+  "jp": "職 員 室",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721524
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:17605c",
+  "offset": 1531996,
+  "max": 8,
+  "encoding": "cp932",
+  "jp": "第二校舎",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721528
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:176068",
+  "offset": 1532008,
+  "max": 8,
+  "encoding": "cp932",
+  "jp": "更 衣 室",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721532
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:176074",
+  "offset": 1532020,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "プール",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721536
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:17607c",
+  "offset": 1532028,
+  "max": 8,
+  "encoding": "cp932",
+  "jp": "体 育 館",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721540
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:176088",
+  "offset": 1532040,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "中　庭",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721544
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:176090",
+  "offset": 1532048,
+  "max": 12,
+  "encoding": "cp932",
+  "jp": "テニスコート",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721548
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1760a0",
+  "offset": 1532064,
+  "max": 2,
+  "encoding": "cp932",
+  "jp": "湖",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721552
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1760a4",
+  "offset": 1532068,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "校　門",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721556
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1760ac",
+  "offset": 1532076,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "帰　宅",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721560
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1760b4",
+  "offset": 1532084,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "購買部",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721564
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1760bc",
+  "offset": 1532092,
+  "max": 12,
+  "encoding": "cp932",
+  "jp": "セットアップ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721568
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:176168",
+  "offset": 1532264,
+  "max": 76,
+  "encoding": "cp932",
+  "jp": "ダウンロード用データを書き込んでいます。{lf}{lf}記録メディアを抜かないでください。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721800
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1761b8",
+  "offset": 1532344,
+  "max": 68,
+  "encoding": "cp932",
+  "jp": "セーブデータを書き込んでいます。{lf}{lf}記録メディアを抜かないでください。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721804
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:176200",
+  "offset": 1532416,
+  "max": 56,
+  "encoding": "cp932",
+  "jp": "オートセーブ中です。{lf}{lf}記録メディアを抜かないでください。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721808
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:17623c",
+  "offset": 1532476,
+  "max": 68,
+  "encoding": "cp932",
+  "jp": "セーブデータを読み込んでいます。{lf}{lf}記録メディアを抜かないでください。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721812
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:176284",
+  "offset": 1532548,
+  "max": 253,
+  "encoding": "cp932",
+  "jp": "このゲームのデータをセーブするには、%dKB以上の{lf}空き容量がある記録メディアが必要です。{lf}{lf}またこのゲームは起動時のみロードを行いますので{lf}ゲームを開始した後に別の記録メディアから{lf}ロードするためには再起動が必要になります。{lf}{lf}このまま開始してもよろしいですか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721816
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:176384",
+  "offset": 1532804,
+  "max": 220,
+  "encoding": "cp932",
+  "jp": "セーブデータのロードができませんでした。{lf}{lf}このゲームは起動時のみロードを行いますので{lf}ゲームを開始した後に別の記録メディアから{lf}ロードするためには再起動が必要になります。{lf}{lf}このままロードを行わずに開始してもよろしいですか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721820
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:176464",
+  "offset": 1533028,
+  "max": 189,
+  "encoding": "cp932",
+  "jp": "このゲームはオートセーブ対応しています。{lf}{lf}オートセーブ中には{lf}メモリースティック@p10TM@p16アクセスランプが点滅しますので{lf}その間は記録メディアを{lf}抜いたり、本体の電源を切ったりしないで下さい。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721824
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:176550",
+  "offset": 1533264,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "決定",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721832
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:176558",
+  "offset": 1533272,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "戻る",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721836
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:176594",
+  "offset": 1533332,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "はい",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     587224,
+     587240
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:17659c",
+  "offset": 1533340,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "いいえ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     587244,
+     587260
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:176610",
+  "offset": 1533456,
+  "max": 15,
+  "encoding": "cp932",
+  "jp": "%sはい %sいいえ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     606688,
+     606700
+    ],
+    [
+     606748,
+     606760
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:176650",
+  "offset": 1533520,
+  "max": 30,
+  "encoding": "cp932",
+  "jp": "セーブします。よろしいですか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721856
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:176670",
+  "offset": 1533552,
+  "max": 123,
+  "encoding": "cp932",
+  "jp": "このゲームのデータをセーブするには、%dKB以上の{lf}空き容量がある記録メディアが必要です。{lf}{lf}記録メディアのデータを消去しますか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721860
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1766ec",
+  "offset": 1533676,
+  "max": 97,
+  "encoding": "cp932",
+  "jp": "セーブデータを新規に作成します、よろしいですか？{lf}{lf}「いいえ」を選ぶと{lf}このままゲームを開始します。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721864
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:176750",
+  "offset": 1533776,
+  "max": 30,
+  "encoding": "cp932",
+  "jp": "破損したデータを削除しますか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721868
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:176770",
+  "offset": 1533808,
+  "max": 22,
+  "encoding": "cp932",
+  "jp": "セーブが完了しました。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721872
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1767ac",
+  "offset": 1533868,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "決定",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721876
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1767b4",
+  "offset": 1533876,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "戻る",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721880
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1767e0",
+  "offset": 1533920,
+  "max": 9,
+  "encoding": "utf-8",
+  "jp": "一学期",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     1721908
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1767ec",
+  "offset": 1533932,
+  "max": 9,
+  "encoding": "utf-8",
+  "jp": "二学期",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     1721912
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1767f8",
+  "offset": 1533944,
+  "max": 9,
+  "encoding": "utf-8",
+  "jp": "三学期",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     1721916
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:176868",
+  "offset": 1534056,
+  "max": 10,
+  "encoding": "cp932",
+  "jp": "%s%s %s%2d",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     610396,
+     610416
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:176874",
+  "offset": 1534068,
+  "max": 12,
+  "encoding": "utf-8",
+  "jp": "レベル：",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     610400,
+     610420
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:176884",
+  "offset": 1534084,
+  "max": 5,
+  "encoding": "cp932",
+  "jp": "%2d%s",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     610532,
+     610548
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:17688c",
+  "offset": 1534092,
+  "max": 9,
+  "encoding": "utf-8",
+  "jp": "年目☆",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     610536,
+     610556
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:17689c",
+  "offset": 1534108,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "%d%s",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     610592,
+     610604
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1768a4",
+  "offset": 1534116,
+  "max": 6,
+  "encoding": "utf-8",
+  "jp": "時間",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     610596,
+     610612
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1768ac",
+  "offset": 1534124,
+  "max": 26,
+  "encoding": "cp932",
+  "jp": "%s%s{lf}%s%10d%s{lf}%s%s%d%s%d%s",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     610620,
+     610632
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1768c8",
+  "offset": 1534152,
+  "max": 12,
+  "encoding": "utf-8",
+  "jp": "所持金：",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     610732,
+     610760
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1768d8",
+  "offset": 1534168,
+  "max": 3,
+  "encoding": "utf-8",
+  "jp": "円",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     610736,
+     610768
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1768dc",
+  "offset": 1534172,
+  "max": 18,
+  "encoding": "utf-8",
+  "jp": "プレイ時間：",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     610684,
+     610692
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1768f0",
+  "offset": 1534192,
+  "max": 3,
+  "encoding": "utf-8",
+  "jp": "分",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     610700,
+     610708
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1768f4",
+  "offset": 1534196,
+  "max": 3,
+  "encoding": "utf-8",
+  "jp": "秒",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     610720,
+     610728
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1768f8",
+  "offset": 1534200,
+  "max": 27,
+  "encoding": "utf-8",
+  "jp": "どきどきすいこでん",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     610772,
+     610776
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:176914",
+  "offset": 1534228,
+  "max": 24,
+  "encoding": "utf-8",
+  "jp": "新規セーブデータ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     610800,
+     610804
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1769a8",
+  "offset": 1534376,
+  "max": 8,
+  "encoding": "utf-16le",
+  "jp": "パック名",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     613396,
+     613792
+    ],
+    [
+     613512,
+     613792
+    ],
+    [
+     613776,
+     613792
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1769b4",
+  "offset": 1534388,
+  "max": 2,
+  "encoding": "utf-16le",
+  "jp": "１",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     613796,
+     613812
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1769b8",
+  "offset": 1534392,
+  "max": 2,
+  "encoding": "utf-16le",
+  "jp": "２",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     613816,
+     613832
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1769bc",
+  "offset": 1534396,
+  "max": 2,
+  "encoding": "utf-16le",
+  "jp": "３",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     613836,
+     613852
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1772b8",
+  "offset": 1536696,
+  "max": 49,
+  "encoding": "cp932",
+  "jp": "勝利条件{lf}敵の大将を倒す または 士気をゼロにする。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721952
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1772ec",
+  "offset": 1536748,
+  "max": 106,
+  "encoding": "cp932",
+  "jp": "勝利条件{lf}敵の大将を倒す または 士気をゼロにする。{lf}ターン終了時に敵陣の城砦上に自軍の武将カードを配置する。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721956
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:177358",
+  "offset": 1536856,
+  "max": 36,
+  "encoding": "cp932",
+  "jp": "タイトルに戻ります。よろしいですか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721960
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:177380",
+  "offset": 1536896,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "目的",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721988
+    ],
+    [
+     1722004
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:177388",
+  "offset": 1536904,
+  "max": 14,
+  "encoding": "cp932",
+  "jp": "タイトルへ戻る",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721992
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:177398",
+  "offset": 1536920,
+  "max": 12,
+  "encoding": "cp932",
+  "jp": "状態アイコン",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1721996
+    ],
+    [
+     1722012
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1773a8",
+  "offset": 1536936,
+  "max": 8,
+  "encoding": "cp932",
+  "jp": "兵種説明",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1722000
+    ],
+    [
+     1722016
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1773b4",
+  "offset": 1536948,
+  "max": 12,
+  "encoding": "cp932",
+  "jp": "ゲームへ戻る",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1722008
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:177f68",
+  "offset": 1539944,
+  "max": 47,
+  "encoding": "utf-8",
+  "jp": "戦国絵札遊戯{lf}不如帰－HOTOTOGISU－乱",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     1540096
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:177f98",
+  "offset": 1539992,
+  "max": 18,
+  "encoding": "utf-8",
+  "jp": "ゲームデータ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     1540100
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:177fac",
+  "offset": 1540012,
+  "max": 80,
+  "encoding": "utf-8",
+  "jp": "戦国絵札遊戯　不如帰－HOTOTOGISU－乱の{lf}セーブデータです。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     1540104
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:17800c",
+  "offset": 1540108,
+  "max": 33,
+  "encoding": "utf-8",
+  "jp": "処理が中断されました。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     692212,
+     692228
+    ],
+    [
+     1540144
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:178034",
+  "offset": 1540148,
+  "max": 42,
+  "encoding": "utf-8",
+  "jp": "セーブデータが壊れています。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     692252,
+     692268
+    ],
+    [
+     1540192
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:178120",
+  "offset": 1540384,
+  "max": 2,
+  "encoding": "cp932",
+  "jp": "？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     693924,
+     693928
+    ],
+    [
+     1436468,
+     1436476
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:190558",
+  "offset": 1639768,
+  "max": 16,
+  "encoding": "cp932",
+  "jp": "メッセージテスト",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1733540
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1905ec",
+  "offset": 1639916,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "主人公",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733548
+    ],
+    [
+     1733680
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1905f4",
+  "offset": 1639924,
+  "max": 8,
+  "encoding": "cp932",
+  "jp": "ハイゼル",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733552
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:190600",
+  "offset": 1639936,
+  "max": 2,
+  "encoding": "cp932",
+  "jp": "礼",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733556
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:190604",
+  "offset": 1639940,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "五月",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733560
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19060c",
+  "offset": 1639948,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "由羽",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733564
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:190614",
+  "offset": 1639956,
+  "max": 2,
+  "encoding": "cp932",
+  "jp": "遥",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733568
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:190618",
+  "offset": 1639960,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "公佳",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733572
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:190620",
+  "offset": 1639968,
+  "max": 8,
+  "encoding": "cp932",
+  "jp": "ロザンナ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733576
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19062c",
+  "offset": 1639980,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "よう子",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733580
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:190634",
+  "offset": 1639988,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "那々",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733584
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19063c",
+  "offset": 1639996,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "騎士",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733588
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:190644",
+  "offset": 1640004,
+  "max": 2,
+  "encoding": "cp932",
+  "jp": "梢",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733592
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:190648",
+  "offset": 1640008,
+  "max": 2,
+  "encoding": "cp932",
+  "jp": "！",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733596
+    ],
+    [
+     1733728
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19064c",
+  "offset": 1640012,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "！！",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733600
+    ],
+    [
+     1733732
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:190654",
+  "offset": 1640020,
+  "max": 2,
+  "encoding": "cp932",
+  "jp": "？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733604
+    ],
+    [
+     1733736
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:190658",
+  "offset": 1640024,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "？？？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733608
+    ],
+    [
+     1733740
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:190660",
+  "offset": 1640032,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "学園長",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733612
+    ],
+    [
+     1733744
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:190668",
+  "offset": 1640040,
+  "max": 8,
+  "encoding": "cp932",
+  "jp": "女子生徒",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733616
+    ],
+    [
+     1733748
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:190674",
+  "offset": 1640052,
+  "max": 12,
+  "encoding": "cp932",
+  "jp": "釣具屋の主人",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733620
+    ],
+    [
+     1733752
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:190684",
+  "offset": 1640068,
+  "max": 2,
+  "encoding": "cp932",
+  "jp": "客",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733624
+    ],
+    [
+     1733756
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:190688",
+  "offset": 1640072,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "金髪",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733628
+    ],
+    [
+     1733760
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:190690",
+  "offset": 1640080,
+  "max": 12,
+  "encoding": "cp932",
+  "jp": "サンタ強盗Ａ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733632
+    ],
+    [
+     1733764
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1906a0",
+  "offset": 1640096,
+  "max": 12,
+  "encoding": "cp932",
+  "jp": "サンタ強盗Ｂ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733636
+    ],
+    [
+     1733768
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1906b0",
+  "offset": 1640112,
+  "max": 12,
+  "encoding": "cp932",
+  "jp": "サンタ強盗Ｃ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733640
+    ],
+    [
+     1733772
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1906c0",
+  "offset": 1640128,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "部員Ａ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733644
+    ],
+    [
+     1733776
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1906c8",
+  "offset": 1640136,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "部員Ｂ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733648
+    ],
+    [
+     1733780
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1906d0",
+  "offset": 1640144,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "部員Ｃ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733652
+    ],
+    [
+     1733784
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1906d8",
+  "offset": 1640152,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "ダンナ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733656
+    ],
+    [
+     1733788
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1906e0",
+  "offset": 1640160,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "店員",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733660
+    ],
+    [
+     1733792
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1906e8",
+  "offset": 1640168,
+  "max": 8,
+  "encoding": "cp932",
+  "jp": "茶道部員",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733664
+    ],
+    [
+     1733796
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1906f4",
+  "offset": 1640180,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "購買部",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733668
+    ],
+    [
+     1733800
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1906fc",
+  "offset": 1640188,
+  "max": 12,
+  "encoding": "cp932",
+  "jp": "セットアップ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733672
+    ],
+    [
+     1733804
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19070c",
+  "offset": 1640204,
+  "max": 13,
+  "encoding": "cp932",
+  "jp": "ハイゼル 祐子",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733684
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19071c",
+  "offset": 1640220,
+  "max": 7,
+  "encoding": "cp932",
+  "jp": "江口 礼",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733688
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:190724",
+  "offset": 1640228,
+  "max": 9,
+  "encoding": "cp932",
+  "jp": "小川 五月",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733692
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:190730",
+  "offset": 1640240,
+  "max": 9,
+  "encoding": "cp932",
+  "jp": "清里 由羽",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733696
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19073c",
+  "offset": 1640252,
+  "max": 5,
+  "encoding": "cp932",
+  "jp": "関 遥",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733700
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:190744",
+  "offset": 1640260,
+  "max": 9,
+  "encoding": "cp932",
+  "jp": "八雲 公佳",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733704
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:190750",
+  "offset": 1640272,
+  "max": 17,
+  "encoding": "cp932",
+  "jp": "ロザンナ グラント",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733708
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:190764",
+  "offset": 1640292,
+  "max": 11,
+  "encoding": "cp932",
+  "jp": "星野 よう子",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733712
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:190770",
+  "offset": 1640304,
+  "max": 11,
+  "encoding": "cp932",
+  "jp": "八王子 那々",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733716
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19077c",
+  "offset": 1640316,
+  "max": 11,
+  "encoding": "cp932",
+  "jp": "佐保志 騎士",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733720
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:190788",
+  "offset": 1640328,
+  "max": 7,
+  "encoding": "cp932",
+  "jp": "甲斐 梢",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "name",
+  "ptr": {
+   "0": [
+    [
+     1733724
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:190790",
+  "offset": 1640336,
+  "max": 5,
+  "encoding": "cp932",
+  "jp": "%s %s",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     729320,
+     729340
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1908d8",
+  "offset": 1640664,
+  "max": 38,
+  "encoding": "cp932",
+  "jp": "ダウンロードアイテムが追加されました。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     737440,
+     737460
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1908ff",
+  "offset": 1640703,
+  "max": 120,
+  "encoding": "cp932",
+  "jp": "所持アイテムにライセンスを必要{lf}とするものが含まれています。{lf}{lf}ライセンスを確認できる記録メディアを{lf}正しく挿入して下さい。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     739212,
+     739240
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1909e8",
+  "offset": 1640936,
+  "max": 39,
+  "encoding": "cp932",
+  "jp": "攻撃対象がいなくなったので攻撃しません{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     742152,
+     742160
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:190b94",
+  "offset": 1641364,
+  "max": 8,
+  "encoding": "cp932",
+  "jp": "ＮＵＬＬ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     748716,
+     748724
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:190cc4",
+  "offset": 1641668,
+  "max": 51,
+  "encoding": "utf-8",
+  "jp": "対戦相手により通信を切断されました",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     757820,
+     757836
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:190e28",
+  "offset": 1642024,
+  "max": 35,
+  "encoding": "utf-8",
+  "jp": "戦国絵札遊戯{lf}不如帰 大乱",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     1642148
+    ],
+    [
+     1642264
+    ],
+    [
+     1642388
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:190e4c",
+  "offset": 1642060,
+  "max": 18,
+  "encoding": "utf-8",
+  "jp": "ゲームデータ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     1642152
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:190e60",
+  "offset": 1642080,
+  "max": 66,
+  "encoding": "utf-8",
+  "jp": "戦国絵札遊戯 不如帰 大乱の{lf}セーブデータです。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     1642156
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:190eb0",
+  "offset": 1642160,
+  "max": 27,
+  "encoding": "utf-8",
+  "jp": "インストールデータ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     1642268
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:190ecc",
+  "offset": 1642188,
+  "max": 75,
+  "encoding": "utf-8",
+  "jp": "戦国絵札遊戯 不如帰 大乱の{lf}インストールデータです。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     1642272
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:190f24",
+  "offset": 1642276,
+  "max": 30,
+  "encoding": "utf-8",
+  "jp": "ダウンロード用データ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     1642392
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:190f44",
+  "offset": 1642308,
+  "max": 78,
+  "encoding": "utf-8",
+  "jp": "戦国絵札遊戯 不如帰 大乱の{lf}ダウンロード用データです。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     1642396
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:190fa0",
+  "offset": 1642400,
+  "max": 72,
+  "encoding": "utf-8",
+  "jp": "セーブデータを新規に作成します。よろしいですか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     1642880
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:190fec",
+  "offset": 1642476,
+  "max": 66,
+  "encoding": "utf-8",
+  "jp": "セーブデータを上書きします。よろしいですか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     1642884
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:191030",
+  "offset": 1642544,
+  "max": 83,
+  "encoding": "utf-8",
+  "jp": "インストールデータを新規に作成します。\\nよろしいですか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     1642888
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:191084",
+  "offset": 1642628,
+  "max": 77,
+  "encoding": "utf-8",
+  "jp": "インストールデータを上書きします。\\nよろしいですか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     1642892
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1910d4",
+  "offset": 1642708,
+  "max": 86,
+  "encoding": "utf-8",
+  "jp": "ダウンロード用データを新規に作成します。\\nよろしいですか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     1642896
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19112c",
+  "offset": 1642796,
+  "max": 80,
+  "encoding": "utf-8",
+  "jp": "ダウンロード用データを上書きします。\\nよろしいですか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     1642900
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:191198",
+  "offset": 1642904,
+  "max": 42,
+  "encoding": "utf-8",
+  "jp": "セーブデータが壊れています。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     782536,
+     782552
+    ],
+    [
+     1642948
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1911c8",
+  "offset": 1642952,
+  "max": 51,
+  "encoding": "utf-8",
+  "jp": "インストールデータが壊れています。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     782572,
+     782588
+    ],
+    [
+     1643004
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:191200",
+  "offset": 1643008,
+  "max": 267,
+  "encoding": "utf-8",
+  "jp": "インストールデータが壊れています。\\nインストール機能を終了し\"ＵＭＤ\"からの読み込みに切り替えます。\\n{lf}再インストールを行うためには、\\n一度インストールデータを削除する必要があります。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     782608,
+     782624
+    ],
+    [
+     1643276
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:191310",
+  "offset": 1643280,
+  "max": 142,
+  "encoding": "utf-8",
+  "jp": "インストールデータがありません。\\nインストール機能を終了し\"ＵＭＤ\"からの読み込みに切り替えます。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     782644,
+     782660
+    ],
+    [
+     1643424
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1913a4",
+  "offset": 1643428,
+  "max": 51,
+  "encoding": "utf-8",
+  "jp": "ダウンロードデータが壊れています。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     782680,
+     782696
+    ],
+    [
+     1643480
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1913dc",
+  "offset": 1643484,
+  "max": 45,
+  "encoding": "utf-8",
+  "jp": "セーブデータを読み込みました。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     774900,
+     774908
+    ],
+    [
+     1643532
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:191410",
+  "offset": 1643536,
+  "max": 33,
+  "encoding": "utf-8",
+  "jp": "セーブが完了しました。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     774844,
+     774872
+    ],
+    [
+     1643572
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:191438",
+  "offset": 1643576,
+  "max": 42,
+  "encoding": "utf-8",
+  "jp": "インストールが完了しました。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     774784,
+     774792
+    ],
+    [
+     1643620
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:191468",
+  "offset": 1643624,
+  "max": 63,
+  "encoding": "utf-8",
+  "jp": "ダウンロード用データの作成が完了しました。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     774812,
+     774820
+    ],
+    [
+     1643688
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1914ac",
+  "offset": 1643692,
+  "max": 33,
+  "encoding": "utf-8",
+  "jp": "処理が中断されました。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     782500,
+     782516
+    ],
+    [
+     1643728
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1914d4",
+  "offset": 1643732,
+  "max": 60,
+  "encoding": "utf-8",
+  "jp": "記録メディアの空き容量が不足しています。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     782464,
+     782480
+    ],
+    [
+     1643796
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:191e93",
+  "offset": 1646227,
+  "max": 2,
+  "encoding": "cp932",
+  "jp": "　",
+  "en": "",
+  "status": "data",
+  "notes": "Fullwidth spacing constant",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     825840,
+     825848
+    ],
+    [
+     825840,
+     826012
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:192070",
+  "offset": 1646704,
+  "max": 147,
+  "encoding": "utf-8",
+  "jp": "インストールデータが壊れています。 {lf}インストール機能を終了し {lf}\"ＵＭＤ\"からの読み込みに切り替えます。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     853348,
+     853360
+    ],
+    [
+     853376,
+     853388
+    ],
+    [
+     853404,
+     853416
+    ],
+    [
+     853432,
+     853444
+    ],
+    [
+     853488,
+     853500
+    ],
+    [
+     853516,
+     853528
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:192104",
+  "offset": 1646852,
+  "max": 160,
+  "encoding": "utf-8",
+  "jp": "インストールデータのバージョンが不正です。\\nインストール機能を終了し\"ＵＭＤ\"からの読み込みに切り替えます。\\n{lf}",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     853460,
+     853472
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1921a5",
+  "offset": 1647013,
+  "max": 144,
+  "encoding": "utf-8",
+  "jp": "インストールデータがありません。 {lf}インストール機能を終了し{lf} \"ＵＭＤ\"からの読み込みに切り替えます。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     853228,
+     853240
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:192236",
+  "offset": 1647158,
+  "max": 146,
+  "encoding": "utf-8",
+  "jp": "インストールデータが読み込めません{lf}インストール機能を終了し{lf} \"ＵＭＤ\"からの読み込みに切り替えます。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     853224,
+     853280
+    ],
+    [
+     853264,
+     853280
+    ],
+    [
+     853268,
+     853280
+    ],
+    [
+     853544,
+     853556
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1922c9",
+  "offset": 1647305,
+  "max": 42,
+  "encoding": "utf-8",
+  "jp": "インストール状態の確認中です",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     850508,
+     850524
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1922f4",
+  "offset": 1647348,
+  "max": 167,
+  "encoding": "utf-8",
+  "jp": "インストールには25分程度かかります。 {lf}バッテリーを十分に充電するか、ACアダプターを {lf}使用して行う事をお勧めします。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     850636,
+     850660
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19239c",
+  "offset": 1647516,
+  "max": 91,
+  "encoding": "utf-8",
+  "jp": "記録メディアの容量を空けるために{lf}セーブデータを削除しますか？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     851028,
+     851052
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1923f8",
+  "offset": 1647608,
+  "max": 109,
+  "encoding": "utf-8",
+  "jp": "インストール中にスリープモードになったために{lf}インストールが中断されました",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     854252,
+     854272
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19dd30",
+  "offset": 1695024,
+  "max": 26,
+  "encoding": "cp932",
+  "jp": "ユーティリティの状態が不正",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1695780
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19dd4c",
+  "offset": 1695052,
+  "max": 30,
+  "encoding": "cp932",
+  "jp": "パラメタ構造体のアドレスが不正",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1695788
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19dd6c",
+  "offset": 1695084,
+  "max": 28,
+  "encoding": "cp932",
+  "jp": "未知なユーティリティのタイプ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1695796
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19dd8c",
+  "offset": 1695116,
+  "max": 28,
+  "encoding": "cp932",
+  "jp": "パラメタ構造体のサイズが不正",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1695804
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19ddac",
+  "offset": 1695148,
+  "max": 44,
+  "encoding": "cp932",
+  "jp": "実行中のユーティリティと呼ばれた関数が不整合",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1695812
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19dddc",
+  "offset": 1695196,
+  "max": 46,
+  "encoding": "cp932",
+  "jp": "ユーティリティ用のモジュールがオープンできない",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1695820
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19de0c",
+  "offset": 1695244,
+  "max": 60,
+  "encoding": "cp932",
+  "jp": "ユーティリティ用のモジュールが待ち状態なのでUpdateできません",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1695828
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19de4c",
+  "offset": 1695308,
+  "max": 22,
+  "encoding": "cp932",
+  "jp": "予期しないパラメタの型",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1695836
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19de64",
+  "offset": 1695332,
+  "max": 26,
+  "encoding": "cp932",
+  "jp": "予期しないパラメタのサイズ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1695844
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19de80",
+  "offset": 1695360,
+  "max": 16,
+  "encoding": "cp932",
+  "jp": "パラメタIDが不正",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1695852
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19de94",
+  "offset": 1695380,
+  "max": 8,
+  "encoding": "cp932",
+  "jp": "値が不正",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1695860
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19dea0",
+  "offset": 1695392,
+  "max": 35,
+  "encoding": "cp932",
+  "jp": "Memory Stickが 挿入されていなかった",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1695868
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19dec4",
+  "offset": 1695428,
+  "max": 53,
+  "encoding": "cp932",
+  "jp": "セーブデータのアクセス中 にMemory Stickが引き抜かれた",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1695876
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19defc",
+  "offset": 1695484,
+  "max": 50,
+  "encoding": "cp932",
+  "jp": "Memory Stickに セーブに必要な空き容量がなかった   ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1695884
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19df30",
+  "offset": 1695536,
+  "max": 68,
+  "encoding": "cp932",
+  "jp": "Memory Stickが  書き込み保護されてセーブデータにアクセスできなかった",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1695892
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19df78",
+  "offset": 1695608,
+  "max": 38,
+  "encoding": "cp932",
+  "jp": "Memory Stickのアクセスエラーが発生した",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1695900
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19dfa0",
+  "offset": 1695648,
+  "max": 26,
+  "encoding": "cp932",
+  "jp": "UMDRが挿入されていなかった",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1695908
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19dfbc",
+  "offset": 1695676,
+  "max": 18,
+  "encoding": "cp932",
+  "jp": "UMDRが引き抜かれた",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1695916
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19dfd0",
+  "offset": 1695696,
+  "max": 45,
+  "encoding": "cp932",
+  "jp": "バッテリ残量が足りない(バッテリ残量が50%未満)",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1695924
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19e000",
+  "offset": 1695744,
+  "max": 16,
+  "encoding": "cp932",
+  "jp": "パラメータエラー",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1695932
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19e014",
+  "offset": 1695764,
+  "max": 10,
+  "encoding": "cp932",
+  "jp": "内部エラー",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1695940
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19e0e4",
+  "offset": 1695972,
+  "max": 27,
+  "encoding": "utf-8",
+  "jp": "どきどきすいこでん",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     850856,
+     850876
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19e100",
+  "offset": 1696000,
+  "max": 27,
+  "encoding": "utf-8",
+  "jp": "インストールデータ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     850880,
+     850900
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19e11c",
+  "offset": 1696028,
+  "max": 69,
+  "encoding": "utf-8",
+  "jp": "どきどきすいこでん　のインストールデータです。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     850904,
+     850924
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19e504",
+  "offset": 1697028,
+  "max": 24,
+  "encoding": "cp932",
+  "jp": "スタックのオーバーフロー",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     901512,
+     901524
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19f2f0",
+  "offset": 1700592,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "キャラ",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1775624
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19f2f8",
+  "offset": 1700600,
+  "max": 8,
+  "encoding": "cp932",
+  "jp": "アクセ１",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1775628
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19f304",
+  "offset": 1700612,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "上服",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1775632
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19f30c",
+  "offset": 1700620,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "下服",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1775636
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19f314",
+  "offset": 1700628,
+  "max": 8,
+  "encoding": "cp932",
+  "jp": "アクセ２",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1775640
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19f320",
+  "offset": 1700640,
+  "max": 6,
+  "encoding": "cp932",
+  "jp": "スキル",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1775644
+    ],
+    [
+     1775648
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19f328",
+  "offset": 1700648,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "(攻)",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1775652
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19f330",
+  "offset": 1700656,
+  "max": 4,
+  "encoding": "cp932",
+  "jp": "(防)",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1775656
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19f360",
+  "offset": 1700704,
+  "max": 72,
+  "encoding": "cp932",
+  "jp": "上下で選択、左右で変更 R でプレイヤー切り換え、{lf}Lで攻守交代、STARTで終了",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     1775660
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:19f430",
+  "offset": 1700912,
+  "max": 8,
+  "encoding": "cp932",
+  "jp": "装備無し",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "literal",
+  "ptr": {
+   "0": [
+    [
+     986532,
+     986540
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1a30c0",
+  "offset": 1716416,
+  "max": 8,
+  "encoding": "utf-16le",
+  "jp": "名字入力",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     451984,
+     451988
+    ]
+   ]
+  }
+ },
+ {
+  "id": "elf:1a30ca",
+  "offset": 1716426,
+  "max": 8,
+  "encoding": "utf-16le",
+  "jp": "名前入力",
+  "en": "",
+  "status": "new",
+  "notes": "Second heading at first OSK heading + 10",
+  "box": "firmware",
+  "ptr": {}
+ },
+ {
+  "id": "elf:1a31ac",
+  "offset": 1716652,
+  "max": 12,
+  "encoding": "utf-16le",
+  "jp": "パック名入力",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "firmware",
+  "ptr": {
+   "0": [
+    [
+     483992,
+     484012
+    ]
+   ]
+  }
+ }
+]

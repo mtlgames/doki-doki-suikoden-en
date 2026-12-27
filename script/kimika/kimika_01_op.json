@@ -1,0 +1,58 @@
+[
+ {
+  "id": "kimika_01_op:6",
+  "offset": 74,
+  "max": 14,
+  "encoding": "cp932",
+  "jp": "……もう朝か。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "kimika_01_op:7",
+  "offset": 99,
+  "max": 40,
+  "encoding": "cp932",
+  "jp": "最近新聞部もデカいイベントをやってない。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "kimika_01_op:8",
+  "offset": 149,
+  "max": 46,
+  "encoding": "cp932",
+  "jp": "いや、事件が無いにこしたことはないんだけどね。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "kimika_01_op:9",
+  "offset": 205,
+  "max": 38,
+  "encoding": "cp932",
+  "jp": "そろそろ何か起こりそうな予感がする…！",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ }
+]

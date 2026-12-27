@@ -1,0 +1,58 @@
+[
+ {
+  "id": "haruka_03_op:6",
+  "offset": 74,
+  "max": 51,
+  "encoding": "cp932",
+  "jp": "雀の鳴き声が耳に飛び込んでくる。{lf}今日も良い天気だ…",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "haruka_03_op:7",
+  "offset": 135,
+  "max": 16,
+  "encoding": "cp932",
+  "jp": "―――しまった！",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "haruka_03_op:8",
+  "offset": 161,
+  "max": 40,
+  "encoding": "cp932",
+  "jp": "仮眠のつもりだったのに寝入ってしまった！",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "haruka_03_op:9",
+  "offset": 211,
+  "max": 30,
+  "encoding": "cp932",
+  "jp": "まずい。急いで学校に向かった。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ }
+]

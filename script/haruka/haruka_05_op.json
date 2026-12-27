@@ -1,0 +1,30 @@
+[
+ {
+  "id": "haruka_05_op:5",
+  "offset": 60,
+  "max": 47,
+  "encoding": "cp932",
+  "jp": "今夜がヤマか。{lf}…この台詞一度言ってみたかった。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "haruka_05_op:6",
+  "offset": 117,
+  "max": 47,
+  "encoding": "cp932",
+  "jp": "時刻は２３時半、気合いは十分。{lf}自宅を出発した。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ }
+]

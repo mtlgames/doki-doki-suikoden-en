@@ -1,0 +1,44 @@
+[
+ {
+  "id": "youko_05_op:6",
+  "offset": 74,
+  "max": 8,
+  "encoding": "cp932",
+  "jp": "はぁ……",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "youko_05_op:7",
+  "offset": 93,
+  "max": 38,
+  "encoding": "cp932",
+  "jp": "朝のTV番組で占いが最悪の運勢だった……",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "youko_05_op:8",
+  "offset": 141,
+  "max": 44,
+  "encoding": "cp932",
+  "jp": "こういう時に限って当たりそうな気がするんだ…",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ }
+]

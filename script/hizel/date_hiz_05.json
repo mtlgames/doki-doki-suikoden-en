@@ -1,0 +1,16 @@
+[
+ {
+  "id": "date_hiz_05:6",
+  "offset": 70,
+  "max": 11,
+  "encoding": "cp932",
+  "jp": "date_hiz_06",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ }
+]

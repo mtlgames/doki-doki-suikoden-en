@@ -1,6 +1,6 @@
 # Text, controls and addressing
 
-File offsets are hexadecimal unless shown in decimal. `python -X utf8 tools/recon.py check` validates the script map and table, BDPC references, and two ELF pointer examples against the pinned disc. Relative paths start at USRDIR/data.
+File offsets are hexadecimal unless shown in decimal. `python -X utf8 tools/recon.py check` validates the script map and table, BDPC references, and two ELF pointer examples against the pinned disc. Relative paths start at USRDIR/data. See [extraction](extraction.md) for the verified JSON ranges and further executable strings.
 
 ## Scenario VM (verified by parsing all 152 DATs)
 
@@ -40,7 +40,7 @@ Twelve loose `common/*.dat` tables plus five members of `system/system_load.xap`
 **Verified** in the plain B4 ELF and original PPSSPP mode and OSK screens. In segment zero, module address = file offset minus 0xc0. Two little-endian u32 pointers at file 0x1a30d4 and 0x1a73b0 contain 0x173268 and 0x190534, targeting CP932 学園モード at 0x173328 and ハイゼル at 0x1905f4. Use the relocation records described in [disc.md](disc.md), including split code references and interior pointers. Do not add 0xc0 to second-segment values.
 
 * Scan both load segments, especially [0x16a000,0x1b4cd4) and [0x1b4d00,0x1b6104). CP932 debug text and game text coexist. Mode options start at 0x173328, description 0x173340, name prompts 0x1733c4 and 0x1733e4, name confirmation 0x173404. Speaker names around 0x1905f4, full names from 0x19070c. Trace callers to sort out developer logs.
-* UTF-8 system messages include 0x172950, 0x175f90, 0x1768f8, 0x177f67–0x178034, 0x190cc4–0x190eb0 and install titles 0x19e0e4/0x19e100/0x19e11c. Some refer to 不如帰. UTF-16LE OSK headings 名字入力 and 名前入力 are at 0x1a30c0 and 0x1a30ca. The keyboard itself is firmware. See disc notes for PARAM.SFO.
+* UTF-8 system messages include 0x172950, 0x175f90, 0x1768f8, 0x177f68–0x178034, 0x190cc4–0x190eb0 and install titles 0x19e0e4/0x19e100/0x19e11c. Some refer to 不如帰. UTF-16LE OSK headings 名字入力, 名前入力 and パック名入力 are at 0x1a30c0, 0x1a30ca and 0x1a31ac. The keyboard itself is firmware. See disc notes for PARAM.SFO.
 * **Font leads, usage unconfirmed.** Horizontal text. The ELF references libfont.prx, two CCC conversion tables, and sizes 12 through 30 of df_gyosho5_72. Only 16, 22, 24 and 30 exist as font XAPs. Confirm by breaking at glyph submission for dialogue and menus separately before deciding widths or Latin coverage. No font license inferred from a filename.
 
 ## First dialogue in memory (verified)

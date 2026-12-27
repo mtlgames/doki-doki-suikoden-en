@@ -1,0 +1,30 @@
+[
+ {
+  "id": "kimika_02_op:6",
+  "offset": 74,
+  "max": 71,
+  "encoding": "cp932",
+  "jp": "昨日は五月にさんざん邪魔されたけども、{lf}それでもいい取材はできたと思う。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "kimika_02_op:7",
+  "offset": 155,
+  "max": 61,
+  "encoding": "cp932",
+  "jp": "まずは先輩の紹介記事を書きあげようと僕は{lf}原稿にとりかかった。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ }
+]

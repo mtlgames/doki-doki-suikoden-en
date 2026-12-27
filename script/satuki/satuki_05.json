@@ -1,0 +1,16 @@
+[
+ {
+  "id": "satuki_05:6",
+  "offset": 70,
+  "max": 33,
+  "encoding": "cp932",
+  "jp": "satuki_05　シナリオが存在しません",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ }
+]

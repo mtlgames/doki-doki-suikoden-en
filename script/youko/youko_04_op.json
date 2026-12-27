@@ -1,0 +1,44 @@
+[
+ {
+  "id": "youko_04_op:6",
+  "offset": 74,
+  "max": 14,
+  "encoding": "cp932",
+  "jp": "……もう朝か。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "youko_04_op:7",
+  "offset": 99,
+  "max": 34,
+  "encoding": "cp932",
+  "jp": "ハイゼルの特訓につきあわなくちゃ…",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "youko_04_op:8",
+  "offset": 143,
+  "max": 42,
+  "encoding": "cp932",
+  "jp": "まだ眠い目をこすりながら学校へと向かった。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ }
+]

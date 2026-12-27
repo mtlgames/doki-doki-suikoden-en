@@ -1,0 +1,72 @@
+[
+ {
+  "id": "haruka_04_op:6",
+  "offset": 74,
+  "max": 26,
+  "encoding": "cp932",
+  "jp": "「……うーんムニュムニュ…",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "12"
+ },
+ {
+  "id": "haruka_04_op:7",
+  "offset": 112,
+  "max": 36,
+  "encoding": "cp932",
+  "jp": "クンカクンカ……スーハースーハー…」",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "12"
+ },
+ {
+  "id": "haruka_04_op:11",
+  "offset": 197,
+  "max": 12,
+  "encoding": "cp932",
+  "jp": "おいーィ！？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "haruka_04_op:12",
+  "offset": 219,
+  "max": 63,
+  "encoding": "cp932",
+  "jp": "ベッドから転がり落ちるとは、{lf}我ながらアグレッシブな夢だったぜ…",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "haruka_04_op:13",
+  "offset": 292,
+  "max": 63,
+  "encoding": "cp932",
+  "jp": "ずっと夢を見続けていたかった気もするが、{lf}とりあえず登校しよう…",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ }
+]

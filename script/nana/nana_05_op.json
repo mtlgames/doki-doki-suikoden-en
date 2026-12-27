@@ -1,0 +1,44 @@
+[
+ {
+  "id": "nana_05_op:6",
+  "offset": 74,
+  "max": 28,
+  "encoding": "cp932",
+  "jp": "そろそろ待ち合わせの時間だ。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "nana_05_op:7",
+  "offset": 113,
+  "max": 42,
+  "encoding": "cp932",
+  "jp": "旧校舎なんて行きたくはないけど、仕方ない。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": ""
+ },
+ {
+  "id": "nana_05_op:8",
+  "offset": 164,
+  "max": 18,
+  "encoding": "cp932",
+  "jp": "学校へと向かおう。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ }
+]

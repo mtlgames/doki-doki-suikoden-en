@@ -1,0 +1,44 @@
+[
+ {
+  "id": "kimika_05_op:6",
+  "offset": 74,
+  "max": 10,
+  "encoding": "cp932",
+  "jp": "……朝か。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "kimika_05_op:7",
+  "offset": 95,
+  "max": 32,
+  "encoding": "cp932",
+  "jp": "昨日もまた夜更かししてしまった。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "kimika_05_op:8",
+  "offset": 137,
+  "max": 42,
+  "encoding": "cp932",
+  "jp": "原稿まだ書けてないし…ハイゼル怒るかなあ…",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ }
+]

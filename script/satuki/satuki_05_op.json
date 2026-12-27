@@ -1,0 +1,30 @@
+[
+ {
+  "id": "satuki_05_op:5",
+  "offset": 60,
+  "max": 34,
+  "encoding": "cp932",
+  "jp": "……そろそろ待ち合わせの時間だ…！",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "satuki_05_op:6",
+  "offset": 105,
+  "max": 20,
+  "encoding": "cp932",
+  "jp": "僕は学園へと急いだ。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "id": "rosanna_04_op:6",
+  "offset": 74,
+  "max": 10,
+  "encoding": "cp932",
+  "jp": "……朝か。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "rosanna_04_op:7",
+  "offset": 95,
+  "max": 57,
+  "encoding": "cp932",
+  "jp": "昨夜はためしに晩御飯を作ろうとして、{lf}大失敗してしまった。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "rosanna_04_op:8",
+  "offset": 162,
+  "max": 65,
+  "encoding": "cp932",
+  "jp": "ダシをとる…素材を煮込む…塩を入れる…{lf}最後の仕上げに化学調味料…",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "rosanna_04_op:9",
+  "offset": 237,
+  "max": 55,
+  "encoding": "cp932",
+  "jp": "最後の入れ過ぎたなあ…{lf}舌がピリピリして眠れなかった……",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "rosanna_04_op:10",
+  "offset": 302,
+  "max": 38,
+  "encoding": "cp932",
+  "jp": "眠い目をこすりながら学校へと向かった。",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ }
+]

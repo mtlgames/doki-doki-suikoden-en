@@ -1,0 +1,72 @@
+[
+ {
+  "id": "rosanna_03_op:6",
+  "offset": 74,
+  "max": 30,
+  "encoding": "cp932",
+  "jp": "「……うーん、ムニュムニュ…」",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "12"
+ },
+ {
+  "id": "rosanna_03_op:7",
+  "offset": 116,
+  "max": 38,
+  "encoding": "cp932",
+  "jp": "「金髪の人はそこも金色なんですか……」",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "12"
+ },
+ {
+  "id": "rosanna_03_op:11",
+  "offset": 203,
+  "max": 22,
+  "encoding": "cp932",
+  "jp": "ぶへぉっ！？　夢か！？",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "rosanna_03_op:12",
+  "offset": 235,
+  "max": 48,
+  "encoding": "cp932",
+  "jp": "ベッドから転がり落ちるとは、どんな夢だったんだ…",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ },
+ {
+  "id": "rosanna_03_op:13",
+  "offset": 293,
+  "max": 63,
+  "encoding": "cp932",
+  "jp": "ずっと夢を見続けていたかった気もするが、{lf}とりあえず登校しよう…",
+  "en": "",
+  "status": "new",
+  "notes": "",
+  "box": "dialogue",
+  "op": 5,
+  "arg": 1,
+  "speaker": "0"
+ }
+]
