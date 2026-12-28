@@ -9,7 +9,7 @@ This project produces a patch for your own Japanese UMD dump. No pre-patched dis
 
 ## Applying the English patch
 
-Extract the local v1.0 ZIP and run xdelta3 in the directory containing the patch and your clean ISO.
+Download the [v1.0 ZIP](https://github.com/mtlgames/doki-doki-suikoden-en/releases/tag/v1.0), extract it and run xdelta3 in the directory containing the patch and your clean ISO.
 Keep the original intact.
 
 ```sh

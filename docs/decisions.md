@@ -14,3 +14,4 @@ decision replaces one, mark the old one "replaced by D<n>" instead of deleting i
 | D6 | 2026-12-28 | Specs and plans | Review or pre-approve | Pre-approved for unattended work. Complete one phase per run and push to main. Stop at the verified local zip. |
 | D7 | 2026-12-28 | Starting saves | Existing saves or cold boots | None supplied. Build the scene tool from cold boot for reproducible QA. |
 | D8 | 2026-12-28 | Independent reviews | Default reviewer or harness selection | The harness selects `antigravity:gemini-helium-high` via `review_agent.py`. Follow its current selection on later runs. |
+| D9 | 2026-12-28 | Publication | Keep v1.0 local or publish | The owner asked to publish v1.0 and then clean up. The repository goes public with the verified ZIP. Replaces the local-only stop in D6. |
