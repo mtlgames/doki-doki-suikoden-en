@@ -31,6 +31,10 @@ def block_keys(rom, jobs):
             common.update(path.encode()+b"\0"+hashlib.sha256(f.read(size)).digest())
     paths = subprocess.check_output(["git","ls-files","-z"]).decode("utf8").split("\0")
     for name in sorted(paths):
+        # Packaging reads the finished disc. It has no part in rendering a VM
+        # preview. The disc contents and all producer scripts are still hashed.
+        if name == "tools/release.py":
+            continue
         if name and not name.startswith(("docs/","tests/","script/","work/",".")) and not name.endswith(".md"):
             common.update(name.encode()+b"\0"+hashlib.sha256(Path(name).read_bytes()).digest())
     # Reuse the scene driver's emulator, input and configuration fingerprint.

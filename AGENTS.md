@@ -10,7 +10,7 @@ Read the translate-retro-game skill before ROM, text or QA work. `python tools/s
 - Smoke: `python -X utf8 tools/smoke.py` boots the original. Pass the built ISO path explicitly to test changes.
 - Marker: `python -X utf8 -m tools.marker check` builds the signed diagnostic ISO and checks [measured windows](docs/re/marker.md).
 - Warp: `python -X utf8 tools/debug/scene_states.py regen tools/debug/scenes.tsv --resume`. See [scene names, viewer and limits](docs/re/debug.md). Never ask the user to play to a scene.
-- Release: `python -X utf8 tools/release.py --version 1.0` (planned for phase 9, local verification only). Never publish or change visibility.
+- Release: `python -X utf8 tools/release.py --version 1.0` (add `--force` for a repeat local verification). See [release](docs/re/release.md). Never publish or change visibility.
 - Clean: `python -X utf8 tools/skill.py clean.py` lists rebuildable files after publication.
 
 ## Paths

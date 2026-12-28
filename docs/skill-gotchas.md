@@ -22,3 +22,6 @@
 - `references/platform-psp.md` — On this host the IR CPU played all eight cast plates on both UMDs. The GLES backend returned an internal PNG encoding error.
 - `references/emulator-qa.md` — The full VM buffer can precede the visible text by hundreds of frames. Require the blue page arrow before reviewing a completed message.
 - `references/platform-psp.md` — Import the local scene driver before the psp helper. Its script directory also contains a scene_states.py that can shadow the PSP-specific driver.
+- `references/pipeline.md` — The local viewer hashed all tracked Python files, including a new packaging tool. Restrict the hash to inputs upstream of the disc and viewer. Refresh captures when changing the hash routine.
+- `references/emulator-qa.md` — qa_gate.py scope reports stale scenes on stdout and returns success. Check the output as well as the exit status.
+- `references/emulator-qa.md` — A play.py step can time out while competing with a full viewer sweep for shared emulator slots. Verify log.tsv and resume the last completed step after the queue clears.
