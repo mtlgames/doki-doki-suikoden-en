@@ -227,6 +227,12 @@ def main():
     check_rom.check()
     scripts = dict(scenarios(args.rom))
     scenes = manifest(args.manifest)
+    if args.rom.name == "english.iso":
+        # English confirmation and quit dialogs occupy fewer lines.
+        scenes["confirm"] = (*scenes["confirm"][:3],
+            "eeffffffffffccbbbefeefff778bdeeeddddeddeeeeeeedaedeefeefd868ededdbaa8426eddcc7444337eddccaa9aaac")
+        scenes["quit"] = (*scenes["quit"][:3],
+            "9abccbbbba88aaca986778549cdccccccca59cedddcdcec8adfeeeeeefd7ccdddddcddc7888a9988cb8877798799988a")
     strings = dict(index(scripts, records))
     require({"prologue", "battle", "school", "defeat", "results", "finale"} <= scenes.keys(),
             "incomplete scene manifest")

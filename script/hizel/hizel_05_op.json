@@ -173,7 +173,7 @@
   "max": 48,
   "encoding": "cp932",
   "jp": "ただし着替えには時間（ターン）がかかってしまう。",
-  "en": "Changing clothes takes time, though. It can cost you several turns.",
+  "en": "Changing clothes takes time, though. It costs you turns.",
   "status": "done",
   "notes": "",
   "box": "dialogue",

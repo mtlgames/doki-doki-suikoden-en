@@ -14,3 +14,8 @@
 - `references/translation.md` — A changed translator output can supersede the canonical script in a pairs file by mtime. Compare reviewed target lines with the merged rows before passing the gate.
 - `references/translation.md` — Check for Japanese names used as second-person pronouns. Enforcing a vocative in every line can flatten an entire confession.
 - `references/graphics.md` — For numbered texture previews use an explicit PNG glob with sheet.py. Folder mode can omit images whose names do not follow emulator frame conventions.
+- `references/platform-psp.md` — The OSK can index headings by a stride in instructions. Preserving literal pointers alone left the second heading ten bytes from the first.
+- `references/platform-psp.md` — A shared LUI can also serve a nontext pointer. Compare every relocation after moving the LO16 strings.
+- `references/platform-psp.md` — With this ffmpeg build, x264 constant QP clamps zone requests. CRF with per-frame q zones fit the original PSP access units.
+- `references/emulator-qa.md` — Shorter English popup text changes the 12 by 8 luma signature. Verify the frame and keep separate English references for those screens.
+- `references/platform-psp.md` — PPSSPPHeadless qa-4 skipped the first cast plate and held a later frame in both the source and English opening. Compare against both original playback and the decoded elementary stream.

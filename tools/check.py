@@ -17,3 +17,4 @@ if __name__ == "__main__":
     if (ROOT / "tools/batches.py").is_file():
         run("tools/batches.py", "check")
         run("tools/batches.py", "lint")
+        run("-m", "tools.fit")

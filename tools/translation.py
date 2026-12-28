@@ -87,6 +87,7 @@ def check_redraws():
 
 def graphics():
     inventory = gfx.survey()
+    images = {}
     groups = {places[0][0] for places in inventory.values()}
     require(len(inventory) == 326 and sum(map(len, inventory.values())) == 484, "survey changed")
     total = Counter()
@@ -104,6 +105,7 @@ def graphics():
             continue
         draw = getattr(gfx, group, None) or importlib.import_module("tools.gfx_"+group).draw
         result = gfx.render(group, draw)
+        images.update(result)
         skipped = {r[0] for r in specs if len(r) >= 3 and r[1] == "SKIP" and r[2].strip()}
         require(skipped | result.keys() == ids and not skipped & result.keys(), group)
         total["redrawn"] += len(result)
@@ -112,6 +114,8 @@ def graphics():
     gfx.movie()
     require(len(list(gfx.rows("gfx/movie.tsv"))) == 8, "movie cast")
     print("Graphics", dict(total), "plus eight opening name plates")
+    require(len(images)==270, "replacement count")
+    return images
 
 
 def check():

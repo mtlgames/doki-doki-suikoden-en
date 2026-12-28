@@ -25,7 +25,7 @@ def scenario(source, entries):
         changes[pos] = payload(e)
         if speaker_id(e) != e.get("speaker", ""):
             at = pos + e["max"]
-            if e["arg"] != 1 or source[at:at+4] != b",,"+e["speaker"].encode("ascii")+b",":
+            if e["arg"] != 1 or not source.startswith(b",,"+e["speaker"].encode("ascii")+b",", at):
                 raise ValueError(e["id"])
             changes[at+2] = speaker_id(e).encode("ascii")
     return rebuild(source, changes)

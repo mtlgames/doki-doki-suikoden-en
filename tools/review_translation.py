@@ -38,6 +38,11 @@ def assess(file, story):
     if report.exists() and verdict.exists() and "\tissue\t" in read(verdict):
         previous = ("This is a follow-up review. Determine whether the previous major issues are resolved. "
                     "Do not repeat Minor notes. Prior review follows.\n"+read(report).split("### Minor")[0])
+    elif report.exists() and digest.exists():
+        previous = ("Post-polish review. Check the complete revised text. Report all Critical/Important "
+                    "issues and any NEW minor errors. Earlier minor suggestions have been considered, "
+                    "including deliberate retentions. Do not repeat them. Previous Minor notes:\n"
+                    + read(report).partition("### Minor")[2].partition("### Assessment")[0])
     prompt = "\n".join([read(Path(SKILL)/"assets"/brief), read("glossary.md"), previous,
                         read("docs/style-reference.md"), read("docs/synopsis.md"), read("docs/translator-brief.md").split("Read glossary")[0],
                         """Doki Doki Suikoden PSP, JP to English. Read ALL target pairs below.
@@ -71,7 +76,8 @@ def run(args):
             lo, hi = map(int, span.split("-"))
             names = [f"b{i:03d}" for i in range(lo, hi+1)]
             file = REVIEW/(names[0]+".txt")
-            batches.pairs(names, file)
+            # An old translator output can be newer than the merged JSON after checkout.
+            batches.pairs(names, file, canonical=True)
             rows = read(file).splitlines()
             if any(not rows[i+1].strip() for i, s in enumerate(rows) if s.startswith(">> ")):
                 raise ValueError(f"missing English in {span}")

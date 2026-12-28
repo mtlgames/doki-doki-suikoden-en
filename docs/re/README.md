@@ -12,6 +12,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
+| [Insertion](insertion.md) | English UMD, text relocation, graphics, opening and polish | Binary checks and targeted cold boots. Full visual tour in phase 8. |
 | [Disc](disc.md) | Disc layout, install list, ELF, XapA, LZ and space | Verified structures, expanded scenario loaded |
 | [Marker](marker.md) | Stock Latin glyphs, popup sizing, screen measurements and exclusions | Signed diagnostic UMD, PPSSPPHeadless qa-4 |
 | [Translation](translation.md) | Script, artwork, review receipts and insertion rules | Phase 6 check, cold-boot opening pilot |

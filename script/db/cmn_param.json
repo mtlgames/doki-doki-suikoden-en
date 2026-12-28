@@ -5,7 +5,7 @@
   "max": 12,
   "encoding": "cp932",
   "jp": "無効なキャラ",
-  "en": "Invalid Student",
+  "en": "Invalid Unit",
   "status": "done",
   "notes": "",
   "box": "cmn_param.8"
@@ -5109,7 +5109,7 @@
   "max": 16,
   "encoding": "cp932",
   "jp": "ニーソックス：縞",
-  "en": "Tall Stripe Sock",
+  "en": "Striped Overknee",
   "status": "done",
   "notes": "",
   "box": "cmn_param.8"
@@ -5483,7 +5483,7 @@
   "max": 14,
   "encoding": "cp932",
   "jp": "リボン：新体操",
-  "en": "Gym Ribbon",
+  "en": "Rhythmic Ribbon",
   "status": "done",
   "notes": "",
   "box": "cmn_param.8"

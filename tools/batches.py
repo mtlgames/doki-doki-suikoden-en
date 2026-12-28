@@ -61,7 +61,9 @@ SPEAKERS = "I Hizel Rei Satsuki Yu Haruka Kimika Rosanna Yoko Nana Knight Kozue 
 def speaker_id(e):
     # The principal asks Hizel for clothes. The original labels this line Hizel.
     # Hizel teases the player in the next case, as the narration confirms.
-    return {"mob_bat_after:168":"14", "date_ros_02:118":"1"}.get(e["id"], e.get("speaker", ""))
+    return {"mob_bat_after:168":"14", "date_ros_02:118":"1",
+            "date_hiz_01:133":"12", "date_hiz_03:262":"1", "mob:628":"10",
+            "date_ros_02:386":"0", "date_ros_03:87":"7"}.get(e["id"], e.get("speaker", ""))
 
 
 def speaker(e):
@@ -534,7 +536,7 @@ def reviewed(name):
     return f"work/review/{max(hits, key=len)}.txt" if hits else None
 
 
-def pairs(names, out, lang2=None):
+def pairs(names, out, lang2=None, *, canonical=False):
     """Reviewer pairs file: `>> id | JP` / EN for each batch entry, neighbours within 2 lines as context.
     EN is the batch output until the script holds something newer: after a merge and fixes the output is old text."""
     want, new = set(), {}
@@ -547,7 +549,10 @@ def pairs(names, out, lang2=None):
         keys, edited = [entry_key(e) for e in entries], path.stat().st_mtime
         for k, e in zip(keys, entries):
             v, made = new.get(k, ("", 0))
-            english[k] = v if v and (made >= edited or not e.get("en")) else e.get("en") or ""
+            if canonical:
+                english[k] = e.get("en") or v
+            else:
+                english[k] = v if v and (made >= edited or not e.get("en")) else e.get("en") or ""
         show = sorted({j for n, k in enumerate(keys) if k in want for j in range(max(0, n - 2), min(len(keys), n + 3))})
         if show:
             text.append(f"## {path.relative_to(SCRIPT).as_posix()}")

@@ -943,7 +943,7 @@
   "max": 53,
   "encoding": "cp932",
   "jp": "「…ハイゼル……@p…君。{lf}すみませんが後は頼みます！」",
-  "en": "\"...Hizel... @p... kun. I'm sorry, but the rest is up to you!\"",
+  "en": "\"...Hizel... @p-kun... I'm sorry, but the rest is up to you!\"",
   "status": "done",
   "notes": "",
   "box": "dialogue",
