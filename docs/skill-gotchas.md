@@ -19,3 +19,6 @@
 - `references/platform-psp.md` — With this ffmpeg build, x264 constant QP clamps zone requests. CRF with per-frame q zones fit the original PSP access units.
 - `references/emulator-qa.md` — Shorter English popup text changes the 12 by 8 luma signature. Verify the frame and keep separate English references for those screens.
 - `references/platform-psp.md` — PPSSPPHeadless qa-4 skipped the first cast plate and held a later frame in both the source and English opening. Compare against both original playback and the decoded elementary stream.
+- `references/platform-psp.md` — On this host the IR CPU played all eight cast plates on both UMDs. The GLES backend returned an internal PNG encoding error.
+- `references/emulator-qa.md` — The full VM buffer can precede the visible text by hundreds of frames. Require the blue page arrow before reviewing a completed message.
+- `references/platform-psp.md` — Import the local scene driver before the psp helper. Its script directory also contains a scene_states.py that can shadow the PSP-specific driver.

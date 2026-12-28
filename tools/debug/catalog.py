@@ -1,5 +1,21 @@
 """Scene dependencies and field IDs, independent of the emulator."""
 import re
+import struct
+
+
+def resident(run, row):
+    """Follow a relocated pointer or LUI/ADDIU in the running PSP module."""
+    base = 0x8804000-0xc0
+    sites = row["ptr"]["0"][0]
+    if len(sites) == 1:
+        address, = struct.unpack("<I", run.ws.mem(base+sites[0], 4))
+    else:
+        high, = struct.unpack("<H", run.ws.mem(base+sites[0], 2))
+        low, = struct.unpack("<h", run.ws.mem(base+sites[1], 2))
+        address = (high << 16)+low
+    if not 0x16a000 <= address-base < 0x1b4cd4:
+        raise ValueError(f"{row['id']}: nonliteral at {address:#x}")
+    return address-base
 
 
 def manifest(path):

@@ -40,7 +40,13 @@ All numeric IDs below refer to [graphics.tsv](graphics.tsv). Each range covers a
 | Event illustrations | Candidates 1184, 1201–02, 1204–05, 1217, 1248–49, 1252, 1313 | Newspaper, framed plaque, magazines, shelf labels, posters and badge. Confirm legibility at native size. |
 | Legacy tactical tutorial | Nested sprites 1327–1341 | Six-step diagram, hand phase, stat and card text, tactical arrows, example labels, new badge and nine numeral badges. Reachability unknown. |
 
-## Movie and remaining screen checks
+## Phase 8 verification
+
+The [paired tour](qa.md) covers 326 unique survey entries and eight cast plates, indexed by work/qa/gallery/en/frames.tsv. The art sheets show complete textures through the live PSP background renderer. Use the native menu, scene, movie and staff roll sheets for actual layout. See the [redraw review](translation.md#phase-6-graphics-review) for source readings and uncertain details.
+
+At native size the chalkboard near the shopping arch in rei_04 and the red vertical sign in rosanna_05 contain decorative strokes too indistinct to transcribe. The visible RAN lettering reaches the edge of its sign and remains intact. No new legible Japanese label was identified in these scenes. The additional wrappers below and individual 3D camera angles remain limitations.
+
+## Movie and remaining screen checks at the initial survey
 
 * **Verified sample** of movie/opening.pmf (PSMF, 480×272, about 104 seconds). The work/recon/op.png filmstrip used ffmpeg filter `fps=1/2,scale=192:108,tile=6x9`. The opening and closing logos stay. Translate the eight cast name overlays in the middle, in order ハイゼル祐子, 江口礼, 八王子那々, ロザンナ, 関遥, 星野よう子, 小川五月, 八雲公佳. Check passing school signage, exact cuts and any voiced dialogue in the full movie before editing. A two-second sample cannot exclude brief captions.
 * **String candidates.** End credits are multiline opcode 80 text in main/ending.dat. Check menu_credit backdrops and the final logo. No separate identifiable game over or continued card in the reviewed sheets. Warp to defeat, retry, chapter transitions, save/load, options, communication, campaign map, tutorial, name entry, ending and credits. Check area labels, button legends, any remaining text on menu panels, and phase banners against markers. The Japanese opening is the only live route so far.

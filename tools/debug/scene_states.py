@@ -233,6 +233,10 @@ def main():
             "eeffffffffffccbbbefeefff778bdeeeddddeddeeeeeeedaedeefeefd868ededdbaa8426eddcc7444337eddccaa9aaac")
         scenes["quit"] = (*scenes["quit"][:3],
             "9abccbbbba88aaca986778549cdccccccca59cedddcdcec8adfeeeeeefd7ccdddddcddc7888a9988cb8877798799988a")
+        scenes["ready"] = (*scenes["ready"][:3],
+            "999887777766558999999632457cccccc532547eeeeee654568efeefe753667a9aa99753322333333223777777776656")
+        scenes["episode1"] = (*scenes["episode1"][:3],
+            "ddddecbccb9baacdcb999868abcb99bb9769dbc9988879aba88898898789dda9abaabcb9b88aaa89cb8ab99ba9abbcbc")
     strings = dict(index(scripts, records))
     require({"prologue", "battle", "school", "defeat", "results", "finale"} <= scenes.keys(),
             "incomplete scene manifest")

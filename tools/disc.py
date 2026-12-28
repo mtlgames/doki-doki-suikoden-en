@@ -166,8 +166,11 @@ def patch(files, output):
 
 
 def build(output=OUTPUT):
+    from . import tour_index
     WORK.mkdir(parents=True, exist_ok=True)
     patch(inventory(), output)
+    if output==OUTPUT:
+        tour_index.export()
 
 
 if __name__=="__main__":

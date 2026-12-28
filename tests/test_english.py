@@ -9,6 +9,39 @@ def test_western_order_and_separators():
     assert b"@p10TM@p16" in english.payload(notice)
 
 
+def test_save_slot_currency_spacing():
+    rows = batches.index()
+    title = english.payload(rows["elf:176868"]).decode("ascii")
+    assert title % ("Alex","West","Level: ",99) == "Alex West Level: 99"
+    template = english.payload(rows["elf:1768ac"]).decode("utf8")
+    unit = english.payload(rows["elf:1768d8"]).decode("utf8")
+    label = template % ("","Term 1","Money: ",76543,unit,"","",5,"m ",43,"s")
+    assert label.splitlines()[1].endswith("76543 yen")
+
+
+def test_credit_columns_and_solo_name():
+    index = batches.index()
+    for key in ("ending:29","ending:30","ending:31"):
+        rows = english.payload(index[key]).decode("cp932").split("\n")
+        assert list(map(len,rows)) == [39]*4
+        if key == "ending:30":
+            assert rows.pop() == "Tomoari Morooka".center(39)
+        assert all(row[18:21] == "   " for row in rows)
+
+
+def test_tour_inventory(tmp_path):
+    from tools import tour_index
+    ids = tour_index.export(tmp_path)
+    rows = (tmp_path/"text.tsv").read_text(encoding="utf8").splitlines()
+    assert rows[0] == "id\tgroup\tjp\ten"
+    fields = [row.split("\t") for row in rows[1:]]
+    assert all(len(row)==4 for row in fields)
+    assert [row[0] for row in fields] == sorted(ids)
+    assert len(set(ids.values())) == 9656
+    assert sum(bool(row[3]) for row in fields) == 9653
+    assert {row[0] for row in fields if not row[3]} >= {"rei_05:43","youko_01:69"}
+
+
 def test_english_fit():
     rows = batches.index()
     row = rows["main_start:23"]

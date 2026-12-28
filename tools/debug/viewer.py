@@ -1,7 +1,10 @@
 """Preview scenario text in the real message box. IDs are stem:record[:field], one-based."""
+import json
+from pathlib import Path
 import re
 import struct
 
+from catalog import resident
 from probe import VM, play, psp, write
 from recon import DATA, LAYOUT, iso9660, require, xap
 
@@ -9,8 +12,10 @@ from recon import DATA, LAYOUT, iso9660, require, xap
 def lookup(key, rom, r):
     """Resolve a table cell or resident segment-zero CP932 literal."""
     if key.startswith("elf:"):
-        offset = int(key.split(":")[1], 16)
-        require(0x16a000 <= offset < 0x1b4cd4, "expected CP932 segment-zero data")
+        rows = json.loads(Path("script/system/elf.json").read_text(encoding="utf8"))
+        row = next((e for e in rows if e["id"] == key), None)
+        require(row and row["encoding"] == "cp932", "expected CP932 segment-zero data")
+        offset = resident(r, row)
         raw = r.ws.mem(0x8804000+offset-0xc0, 256)
     else:
         prefix, name, row, col = key.split(":")
@@ -37,7 +42,8 @@ def lookup(key, rom, r):
         raw = data[offset:offset+256]
     require(b"\0" in raw, "unterminated literal")
     text = raw.split(b"\0")[0]
-    require(text and b"," not in text, "empty or unescaped field")
+    require(text, "empty field")
+    text = text.replace(b",", "，".encode("cp932"))
     text.decode("cp932")
     return 5, [b"5", text, b"", b"0"], 1, offset
 
