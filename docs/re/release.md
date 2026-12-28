@@ -39,5 +39,7 @@ The output directory is gitignored. Keep the original UMD and build/english.iso 
    It writes the audited patch and a checksum-filled README to a temporary ZIP, checks
    both entries by reading them back, then moves the archive into release/.
 
-Preserve work/qa, work/playtest, work/review, work/gim and work/tl for repeat runs.
+For repeat runs preserve work/playtest, work/review, work/tl, work/gim, work/gfx, the QA manifests with
+their sheets and text records, and the work/qa/cold states named in the playtest table. The skill's
+clean.py would delete work/playtest, work/gim, work/gfx and those states, so hold them back.
 The repository and a Japanese ISO alone do not contain the review evidence.
